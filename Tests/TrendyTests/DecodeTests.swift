@@ -199,4 +199,56 @@ final class DecodeTests: XCTestCase {
             XCTAssertFalse(first.map { pack.contains($0) } ?? false, "\(q) → \(first ?? "nil")")
         }
     }
+
+    // MARK: - Dec 2026 refresh (parity with web/tests/decode.test.mjs)
+
+    private static let dec26Want: [(String, String)] = [
+        ("word of the year 2026", "word of the year 2026"), ("what is the word of the year", "word of the year 2026"),
+        ("maxxing", "maxxing"), ("what does cozymaxxing mean", "maxxing"), ("slop", "slop"), ("what is ai slop", "slop"),
+        ("slopaganda", "slopaganda"), ("clanker", "clanker"), ("sludge content", "sludge"), ("doomerism", "doomerism"),
+        ("p(doom)", "p(doom)"), ("microdrama", "microdrama"), ("post-literate", "post-literate"), ("rage bait", "rage bait"),
+        ("parasocial", "parasocial"), ("vibe coding", "vibe coding"), ("ghost job", "ghost job"), ("friendslop", "friendslop"),
+        ("cuffing season", "cuffing season"), ("unc", "unc"), ("what does unc mean", "unc"), ("huss", "huss"), ("hussing", "huss"),
+        ("while they are out partying", "while they are out partying"), ("larp", "larp"), ("stop larping", "larp"),
+        ("quiet on the creek", "quiet on the creek"), ("i can't do nathan", "i can't do nathan"), ("scuba", "scuba"),
+        ("chopped", "chopped"), ("choppelganger", "chopped"), ("lowkenuinely", "lowkenuinely"), ("go play", "go play"),
+        ("fahh", "fah"), ("tweenslop", "tweenslop"), ("w chews", "w chews"), ("l nibbles", "w chews"),
+        ("i got so mad i", "i got so mad i"), ("ahh almost almost", "ahh almost almost"), ("cortisol-coded", "-coded"),
+        ("whimsy", "whimsy"), ("chud", "chud"), ("clock it", "clock it"), ("ai alligator dance", "ai alligator dance"),
+        ("jupiter incident 2011", "jupiter incident 2011"), ("what is the jupiter incident", "jupiter incident 2011"),
+        ("system reindeer", "system reindeer"), ("jason duval apples", "jason duval apples"),
+        ("jason duval method of conversation", "jason duval method of conversation"),
+        ("snow leopard paws at you", "snow leopard paws at you"), ("bicep heart", "bicep heart"), ("waist heart", "bicep heart"),
+        ("i hate chess", "i hate chess"), ("one day little viking", "one day little viking"),
+        ("pirate shop token", "pirate shop token"),
+    ]
+
+    func testDec2026PackDecodesAndStaysOutOfWordOfTheDay() {
+        for (q, first) in Self.dec26Want {
+            let hit = TestData.engine.findSlangEntry(q)
+            XCTAssertEqual(hit?.entry.terms.first, first, q)
+            XCTAssertEqual(hit?.entry.wotd, false, q)
+        }
+    }
+
+    func testDec2026PackDoesNotHijackOrdinarySentences() {
+        let pack = Set(Self.dec26Want.map { $0.1 })
+        for q in ["go play outside", "my job is boring", "the year was long", "I got so mad at my brother",
+                  "we saw a snow leopard at the zoo", "Rudolph is a reindeer", "that dance was fun", "I love apples",
+                  "it is almost done", "he clocked out early", "a ghost story", "can you play chess with me",
+                  "my heart hurts", "the system is down", "quiet please", "jupiter is a planet", "alligator", "reindeer",
+                  "viking", "chess", "heart", "token", "creek", "pirate", "cozy night in", "that was a drama",
+                  "a funny word", "friend", "season finale tonight"] {
+            let first = TestData.engine.findSlangEntry(q)?.entry.terms.first
+            XCTAssertFalse(first.map { pack.contains($0) } ?? false, "\(q) → \(first ?? "nil")")
+        }
+    }
+
+    func testUpdatedEntriesCarry2026Facts() {
+        let mog = TestData.engine.findSlangEntry("mogging")?.entry
+        XCTAssertTrue(mog?.explain.contains("Collins") ?? false)
+        XCTAssertTrue(mog?.explain.contains("210%") ?? false)
+        XCTAssertTrue(TestData.engine.findSlangEntry("6-7")?.entry.explain.contains("Banished Words") ?? false)
+        XCTAssertEqual(TestData.engine.findSlangEntry("crashout")?.entry.terms.first, "crash out")
+    }
 }

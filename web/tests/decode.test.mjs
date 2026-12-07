@@ -381,3 +381,82 @@ test("everyday-word reaction rows never take over ordinary sentences", () => {
     assert.ok(!pack.has(first), `${q} → ${first}`);
   }
 });
+
+// ---- Dec 2026 refresh: Words of the Year, memes and slang since mid-October ----
+const DEC26_WANT = {
+  "word of the year 2026": "word of the year 2026", "what is the word of the year": "word of the year 2026",
+  "maxxing": "maxxing", "what does cozymaxxing mean": "maxxing", "tokenmaxxing": "maxxing",
+  "slop": "slop", "what is ai slop": "slop", "slopaganda": "slopaganda", "clanker": "clanker",
+  "sludge content": "sludge", "doomerism": "doomerism", "p(doom)": "p(doom)", "microdrama": "microdrama",
+  "post-literate": "post-literate", "rage bait": "rage bait", "parasocial": "parasocial", "vibe coding": "vibe coding",
+  "ghost job": "ghost job", "friendslop": "friendslop", "cuffing season": "cuffing season",
+  "unc": "unc", "what does unc mean": "unc", "huss": "huss", "hussing": "huss", "while they are out partying": "while they are out partying",
+  "larp": "larp", "stop larping": "larp", "quiet on the creek": "quiet on the creek", "i can't do nathan": "i can't do nathan",
+  "scuba": "scuba", "chopped": "chopped", "choppelganger": "chopped", "lowkenuinely": "lowkenuinely", "go play": "go play",
+  "fahh": "fah", "tweenslop": "tweenslop", "w chews": "w chews", "l nibbles": "w chews", "i got so mad i": "i got so mad i",
+  "ahh almost almost": "ahh almost almost", "cortisol-coded": "-coded", "whimsy": "whimsy", "chud": "chud",
+  "clock it": "clock it", "ai alligator dance": "ai alligator dance", "jupiter incident 2011": "jupiter incident 2011",
+  "what is the jupiter incident": "jupiter incident 2011", "system reindeer": "system reindeer",
+  "jason duval apples": "jason duval apples", "jason duval method of conversation": "jason duval method of conversation",
+  "snow leopard paws at you": "snow leopard paws at you", "bicep heart": "bicep heart", "waist heart": "bicep heart",
+  "i hate chess": "i hate chess", "one day little viking": "one day little viking", "pirate shop token": "pirate shop token",
+};
+
+test("Dec 2026 slang/meme pack decodes (all wotd:false so the Word of the Day is unchanged)", () => {
+  for (const [q, first] of Object.entries(DEC26_WANT)) {
+    const hit = AI.findSlangEntry(slang, abbreve, q, null);
+    assert.equal(hit?.entry.terms[0], first, q);
+    assert.equal(hit.entry.wotd, false, q);
+    assert.ok(!hit.entry.wotdExample, q);
+    assert.ok(hit.entry.short && hit.entry.explain && hit.entry.origin && hit.entry.example, q);
+  }
+});
+
+test("Dec 2026 pack never takes over ordinary sentences or everyday words", () => {
+  const pack = new Set(Object.values(DEC26_WANT));
+  for (const q of ["go play outside", "my job is boring", "the year was long", "I got so mad at my brother",
+    "we saw a snow leopard at the zoo", "Rudolph is a reindeer", "that dance was fun", "I love apples", "it is almost done",
+    "he clocked out early", "a ghost story", "can you play chess with me", "my heart hurts", "the system is down",
+    "quiet please", "jupiter is a planet", "alligator", "reindeer", "viking", "chess", "heart", "token", "creek",
+    "pirate", "cozy night in", "that was a drama", "a funny word", "friend", "season finale tonight"]) {
+    const hit = AI.findSlangEntry(slang, abbreve, q, null);
+    const first = hit ? hit.entry.terms[0] : null;
+    assert.ok(!pack.has(first), `${q} → ${first}`);
+  }
+});
+
+test("Updated entries carry the 2026 facts (mogging, 6-7, crashout)", () => {
+  const mog = AI.findSlangEntry(slang, abbreve, "mogging", null).entry;
+  assert.match(mog.short + mog.explain, /Collins/);
+  assert.match(mog.explain, /210%/);
+  const six = AI.findSlangEntry(slang, abbreve, "6-7", null).entry;
+  assert.match(six.explain, /Merriam-Webster/);
+  assert.match(six.explain, /Banished Words/);
+  assert.equal(AI.findSlangEntry(slang, abbreve, "crashout", null)?.entry.terms[0], "crash out");
+  assert.equal(AI.findSlangEntry(slang, abbreve, "crash-out", null)?.entry.terms[0], "crash out");
+});
+
+test("Dec 2026 rows are well-formed: age band, confidence, date, exact flag for everyday words", () => {
+  const AGES = new Set(["Gen Alpha", "Gen Z", "Millennial", "Gen X+", "Mixed"]);
+  const fresh = slang.entries.filter((e) => String(e.updated_at || "") >= "2026-12-07");
+  assert.ok(fresh.length >= 45, `expected the Dec 2026 pack, got ${fresh.length}`);
+  for (const e of fresh) {
+    assert.ok(AGES.has(e.age), e.terms[0]);
+    assert.ok(["high", "medium", "low"].includes(e.confidence), e.terms[0]);
+    assert.equal(e.source, "curated", e.terms[0]);
+  }
+  for (const t of ["slop", "scuba", "chopped", "go play", "fah", "whimsy", "ghost job", "i got so mad i", "-coded"]) {
+    assert.equal(AI.findSlangEntry(slang, abbreve, t, null).entry.match, "exact", t);
+  }
+});
+
+test("Dec 2026 trends are present with lifecycle and recency fields", () => {
+  const byId = Object.fromEntries(trends.map((t) => [t.id, t]));
+  for (const id of ["dec26-huss", "dec26-jupiter-incident-2011", "dec26-maxxing", "dec26-slop-slopaganda", "dec26-unc"]) {
+    assert.ok(byId[id], id);
+    assert.equal(byId[id].lastSeenAt, "2026-12-07");
+  }
+  assert.equal(byId["trend-67-six-seven"].lifecycle, "cooling");
+  assert.equal(byId["tt-mogging"].lifecycle, "peaking");
+  assert.equal(new Set(trends.map((t) => t.id)).size, trends.length, "trend ids are unique");
+});

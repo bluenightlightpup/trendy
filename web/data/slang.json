@@ -207,7 +207,7 @@
         "hopium"
       ],
       "short": "Fake “medicine” for coping with loss — denial as a joke.",
-      "explain": "Esports/political meme: inhale copium when your team/fave is cooked.",
+      "explain": "Esports/political meme: inhale copium when your team/fave is cooked. Merriam-Webster added “copium” in September 2026.",
       "origin": "Twitch/esports Wojak “copium” memes → general internet.",
       "age": "Gen Z",
       "worlds": [
@@ -216,8 +216,11 @@
       ],
       "source": "curated",
       "confidence": "high",
-      "updated_at": "2026-09-14T21:45:44Z",
-      "wotd": false
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "sources": [
+        "https://www.globenewswire.com/news-release/2026/09/15/3361828/0/en/1-400-new-words-and-definitions-added-to-merriam-webster.html"
+      ]
     },
     {
       "terms": [
@@ -1545,9 +1548,9 @@
         "mog",
         "mogger"
       ],
-      "short": "Looking so much more attractive that you ‘mog’ someone else’s looks by comparison.",
-      "explain": "Looksmaxxing comparative slang. Can be joke or harsh ranking talk.",
-      "origin": "Looksmaxxing forum slang (AMOG / aesthetic mogging roots) → TikTok/brainrot speech.",
+      "short": "Looking so much more attractive that you ‘mog’ someone else — and Collins Dictionary’s 2026 Word of the Year.",
+      "explain": "Looksmaxxing comparative slang: outshining or upstaging someone, usually in looks, style or confidence. Can be a joke or harsh ranking talk. Collins says usage rose 210% in a year and picked it as its 2026 Word of the Year.",
+      "origin": "From manosphere/looksmaxxing forums, where AMOG meant the 'alpha male of a group' (BBC, Collins). It spread to TikTok and brainrot speech and broadened beyond that community.",
       "age": "Gen Z",
       "source": "curated",
       "confidence": "high",
@@ -1555,8 +1558,12 @@
         "TikTok",
         "Internet culture"
       ],
-      "updated_at": "2026-09-14T21:45:44Z",
-      "wotd": false
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "sources": [
+        "https://www.bbc.co.uk/news/articles/cve8rp085zzjo",
+        "https://www.bbc.com/culture/article/20261126-10-of-2026s-most-popular-gen-z-and-gen-a-words"
+      ]
     },
     {
       "terms": [
@@ -1566,8 +1573,8 @@
         "looks maxxing"
       ],
       "short": "Trying to optimize appearance with routines, tips, and sometimes extreme advice.",
-      "explain": "Forum-to-TikTok pipeline. Ranges from skincare to controversial “maxxing” subcultures.",
-      "origin": "Looksmaxxing forums → TikTok explainers; paired with mewing/mogging vocabulary.",
+      "explain": "Forum-to-TikTok pipeline. Ranges from skincare and haircuts to controversial “maxxing” subcultures. Merriam-Webster added it in September 2026, and it's the root of the 2026 'maxxing' wave.",
+      "origin": "Looksmaxxing forums (term dates to at least 2015) → TikTok explainers; paired with mewing/mogging vocabulary. Dictionary.com says searches jumped in early 2026.",
       "age": "Gen Z",
       "source": "curated",
       "confidence": "high",
@@ -1575,8 +1582,12 @@
         "TikTok",
         "Internet culture"
       ],
-      "updated_at": "2026-09-14T21:45:44Z",
-      "wotd": false
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "sources": [
+        "https://www.globenewswire.com/news-release/2026/09/15/3361828/0/en/1-400-new-words-and-definitions-added-to-merriam-webster.html",
+        "https://www.dictionary.com/word-of-the-year"
+      ]
     },
     {
       "terms": [
@@ -1641,7 +1652,7 @@
       ],
       "short": "Invisible cool-points — you gain or lose aura based on how a moment lands.",
       "explain": "“Aura farming” = doing things that look effortlessly cool. Losing aura = the moment was embarrassing.",
-      "origin": "Gaming/stream “aura” talk → TikTok scoring social moments like an RPG stat (2024–).",
+      "origin": "Gaming/stream “aura” talk → TikTok scoring social moments like an RPG stat (2024–). 'Aura farming' was on Oxford's 2025 Word of the Year shortlist and the BBC still lists 'aura' among the words of 2026.",
       "age": "Gen Z",
       "wotdExample": "He tripped, then turned it into a perfect spin. Plus 500 aura.",
       "source": "curated",
@@ -1650,7 +1661,11 @@
         "TikTok",
         "Gaming"
       ],
-      "updated_at": "2026-09-14T21:45:44Z"
+      "updated_at": "2026-12-07T17:00:00Z",
+      "sources": [
+        "https://www.bbc.com/culture/article/20261126-10-of-2026s-most-popular-gen-z-and-gen-a-words",
+        "https://corp.oup.com/news/the-oxford-word-of-the-year-2025-is-rage-bait/"
+      ]
     },
     {
       "terms": [
@@ -1682,11 +1697,12 @@
       ],
       "short": "Doomed, in trouble, or exhausted — the situation is already over.",
       "explain": "‘You’re cooked’ means you messed up or you’re about to. Opposite energy of ‘let him cook’ (let them cook = let them cook / they’re on a roll). Tone is usually playful panic.",
-      "origin": "Internet slang; sports and school chats use it constantly.",
+      "origin": "Internet slang; sports and school chats use it constantly. It also landed on Lake Superior State University's 2026 Banished Words list (as a word people are tired of).",
       "age": "Gen Z",
       "wotdExample": "I forgot the essay was due today. I’m cooked.",
       "source": "curated",
-      "confidence": "high"
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z"
     },
     {
       "terms": [
@@ -1712,10 +1728,12 @@
       "terms": [
         "crash out",
         "crashing out",
-        "crashed out"
+        "crashed out",
+        "crashout",
+        "crash-out"
       ],
       "short": "Lose composure — spiral, fight, or emotionally explode.",
-      "explain": "Can be literal drama or exaggerated “I almost crashed out.”",
+      "explain": "Can be literal drama or exaggerated “I almost crashed out.” Merriam-Webster added “crashout” in September 2026.",
       "origin": "AAVE → TikTok/Twitter mainstream.",
       "age": "Gen Z",
       "wotdExample": "Don’t crash out over one bad grade — you’ve got this.",
@@ -1725,7 +1743,10 @@
         "TikTok",
         "Twitter"
       ],
-      "updated_at": "2026-09-14T21:45:44Z"
+      "updated_at": "2026-12-07T17:00:00Z",
+      "sources": [
+        "https://lowkeytranslator.com/guides/gen-z-slang/"
+      ]
     },
     {
       "terms": [
@@ -1736,13 +1757,18 @@
         "six-seven",
         "six7"
       ],
-      "short": "Gen Alpha / TikTok brainrot catchphrase — yelled for the bit, not a literal code.",
-      "explain": "Kids shout ‘six seven’ with a hand gesture because the sound/meme is the joke. There isn’t a hidden dictionary meaning; participating in the noise is the point. You’re not late for asking.",
+      "short": "Gen Alpha / TikTok brainrot catchphrase — yelled for the bit, not a literal code. Past its peak now.",
+      "explain": "Kids shout ‘six seven’ with a hand gesture because the sound/meme is the joke. There isn’t a hidden dictionary meaning; Merriam-Webster calls it a “nonsensical expression used especially by teens and tweens.” It was Dictionary.com’s 2025 Word of the Year and topped Lake Superior State University’s 2026 Banished Words list, so the hype has cooled and it’s mostly little kids now. You’re not late for asking.",
       "origin": "TikTok sounds (notably Skrilla’s “Doot Doot (6 7)”) and hallway copycat energy.",
       "age": "Gen Alpha",
       "wotdExample": "My little brother yelled “six seven!” at dinner and the whole table lost it.",
       "source": "curated",
-      "confidence": "high"
+      "confidence": "high",
+      "sources": [
+        "https://www.dictionary.com/word-of-the-year",
+        "https://www.bbc.com/culture/article/20261126-10-of-2026s-most-popular-gen-z-and-gen-a-words"
+      ],
+      "updated_at": "2026-12-07T17:00:00Z"
     },
     {
       "terms": [
@@ -3261,7 +3287,7 @@
         "crine"
       ],
       "short": "“I’m crying (laughing)” — said when something is so funny you can’t handle it, like “I’m dead.” Also a joking “I’m a rule-breaker.”",
-      "explain": "1) Main TikTok/X use: a reaction to something hilarious or absurd. “I’m crime” is a playful respelling of “I’m crine,” which is slang for “I’m crying” (from laughter, not sadness). It sits with “I’m dead,” “I’m weak,” and “I’m crying,” usually in all caps with 😭: “WHY IS HE DANCING LIKE THAT 😭 IM CRIME.” 2) Older joke sense: a self-mocking “I’m a criminal” after a tiny misdeed (milk before cereal, skipping to the end), as in “hi, I’m crime.” Neither sense is about real crime.",
+      "explain": "1) Main TikTok/X use: a reaction to something hilarious or absurd. “I’m crime” is a playful respelling of “I’m crine,” which is slang for “I’m crying” (from laughter, not sadness). It sits with “I’m dead,” “I’m weak,” and “I’m crying,” usually in all caps with 😭: “WHY IS HE DANCING LIKE THAT 😭 IM CRIME.” 2) Older joke sense: a self-mocking “I’m a criminal” after a tiny misdeed (milk before cereal, skipping to the end), as in “hi, I’m crime.” Neither sense is about real crime. Google listed 'crine' among 2026's most-searched teen slang.",
       "origin": "Know Your Meme traces “I’m crine” (crine = crying, from AAVE-influenced online speech) to X posts from the Bronx in 2013. It blew up again in late 2025 TikTok comment sections alongside the “Son 😭😭😭” reaction meme, and the “I’m crime” spelling spread from there as a joke typo. No single creator is documented. The rule-breaker joke is older and tied to Shen’s (Owl Turd) 2017 “Crimes Johnson” comic.",
       "age": "Mixed",
       "worlds": [
@@ -3270,9 +3296,12 @@
       ],
       "source": "curated",
       "confidence": "medium",
-      "updated_at": "2026-10-15T00:00:00Z",
+      "updated_at": "2026-12-07T17:00:00Z",
       "wotd": false,
-      "example": "Him tripping over the cat mid-TikTok dance 😭 IM CRIME."
+      "example": "Him tripping over the cat mid-TikTok dance 😭 IM CRIME.",
+      "sources": [
+        "https://nypost.com/2026/09/24/lifestyle/the-most-confusing-gen-alpha-slang-of-2026-revealed-report/"
+      ]
     },
     {
       "terms": [
@@ -3823,6 +3852,1138 @@
       "confidence": "medium",
       "updated_at": "2026-10-15T00:00:00Z",
       "wotd": false,
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "word of the year 2026",
+        "2026 word of the year",
+        "words of the year 2026",
+        "woty 2026",
+        "word of the year",
+        "the word of the year",
+        "the word of the year 2026"
+      ],
+      "short": "2026 picks so far: maxxing (Dictionary.com), mogging (Collins), human (Cambridge), slopaganda (Oxford).",
+      "explain": "Dictionary.com chose maxxing (Oct 25), Collins chose mogging (Nov 3), Cambridge chose human (Nov 17) and Oxford chose slopaganda (Dec 1). Merriam-Webster had not announced a 2026 pick as of Dec 7, and its latest listed pick is slop (2025). Oxford's shortlist was doomerism, microdrama, post-literate and slopaganda. Collins' shortlist also had ghost job, friendslop, P(doom), bixie, carspreading, firewave, fricy, hydration break and Manchesterism.",
+      "origin": "Each dictionary picks its own winner using usage data (Collins saw mogging jump 210%; Oxford saw slopaganda up 1,300% in relative frequency).",
+      "age": "Mixed",
+      "worlds": [
+        "Internet culture",
+        "Pop culture"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "Dictionary.com picked maxxing as its 2026 word of the year.",
+      "sources": [
+        "https://www.dictionary.com/word-of-the-year",
+        "https://www.bbc.co.uk/news/articles/cve8rp085zzjo",
+        "https://www.cam.ac.uk/news/cambridge-dictionary-reveals-word-of-the-year-2026",
+        "https://corp.oup.com/word-of-the-year/",
+        "https://corp.oup.com/news/shortlist-unveiled-for-oxford-word-of-the-year-2026/",
+        "https://qz.com/collins-dictionary-word-of-the-year-shortlist-mogging-2026"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "maxxing",
+        "-maxxing",
+        "maxx",
+        "cozymaxxing",
+        "sleepmaxxing",
+        "tokenmaxxing",
+        "nonnamaxxing",
+        "moneymaxxing",
+        "statusmaxxing",
+        "proteinmaxxing"
+      ],
+      "short": "Pushing something to the max — add it to almost any word (looksmaxxing, sleepmaxxing, cozymaxxing).",
+      "explain": "Dictionary.com's 2026 Word of the Year. It can be earnest (really optimizing your sleep) or a joke (calling a movie night 'cozymaxxing'), and people now use 'maxxing' on its own as a verb: 'I'm maxxing everything I can.' Tokenmaxxing means using as much AI at work as possible; nonnamaxxing means living like an Italian grandmother.",
+      "origin": "Grew out of gaming's 'min-maxing' and the plain word 'max'; the double-x spelling took off in looksmaxxing forums on Reddit and similar sites before TikTok. Looksmaxxing dates back to at least 2015; searches for maxxing and its spinoffs surged in 2026.",
+      "age": "Gen Z",
+      "worlds": [
+        "TikTok",
+        "Internet culture"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "I'm sleepmaxxing this weekend, don't text me before noon.",
+      "sources": [
+        "https://www.dictionary.com/word-of-the-year",
+        "https://www.bbc.com/culture/article/20261126-10-of-2026s-most-popular-gen-z-and-gen-a-words"
+      ]
+    },
+    {
+      "terms": [
+        "slop",
+        "ai slop",
+        "ai-slop"
+      ],
+      "short": "Low-quality AI-made content (images, videos, text) churned out in bulk.",
+      "explain": "People call something 'slop' when it looks generated, repetitive and made just to farm views. It's not the same as sludge (split-screen story + gameplay videos) or clanker (an insult for the AI itself).",
+      "origin": "Merriam-Webster's 2025 Word of the Year (\"low-quality digital content usually produced in quantity by AI\"). The word is much older: it meant unappetizing mush or liquid waste.",
+      "age": "Mixed",
+      "worlds": [
+        "Internet culture",
+        "TikTok"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "My whole feed is AI slop now.",
+      "sources": [
+        "https://web.archive.org/web/20251217060851/https:/www.merriam-webster.com/wordplay/word-of-the-year",
+        "https://www.bbc.com/culture/article/20261126-10-of-2026s-most-popular-gen-z-and-gen-a-words"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "slopaganda"
+      ],
+      "short": "Low-quality propaganda made with generative AI and spread online.",
+      "explain": "A blend of slop + propaganda. Oxford's Word of the Year 2026; Oxford says its relative frequency rose about 1,300% in a year, often as 'AI slopaganda' or 'slopaganda videos'.",
+      "origin": "Oxford found older uses from the 1920s (when slop meant mush and the word meant sloppy work). In the AI sense, three academics used it at the end of 2025, and Oxford saw it on X as early as 2024.",
+      "age": "Mixed",
+      "worlds": [
+        "Internet culture",
+        "Twitter"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "That clip is pure slopaganda, nobody filmed it.",
+      "sources": [
+        "https://corp.oup.com/word-of-the-year/"
+      ]
+    },
+    {
+      "terms": [
+        "clanker",
+        "clankers"
+      ],
+      "short": "A mocking insult for robots and AI chatbots.",
+      "explain": "Used as a joke about AI that doesn't work or that people don't trust (like a self-checkout that charges you twice). Some people say it echoes real slurs, so tone matters; others say it's just a derogatory word.",
+      "origin": "From Star Wars: first in the 2005 game Republic Commando, then The Clone Wars, where troops use it for battle droids. It went mainstream online in 2025. Merriam-Webster added it in January 2026.",
+      "age": "Gen Z",
+      "worlds": [
+        "Internet culture",
+        "TikTok"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "The self-checkout clanker charged me twice.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Clanker",
+        "https://www.bbc.com/culture/article/20261126-10-of-2026s-most-popular-gen-z-and-gen-a-words"
+      ]
+    },
+    {
+      "terms": [
+        "sludge",
+        "sludge content",
+        "sludge videos"
+      ],
+      "short": "Split-screen videos that stack a story with gameplay or satisfying clips to keep you watching.",
+      "explain": "One screen plays a spoken story, podcast or show while another plays unrelated footage like gameplay, soap-cutting or ASMR. A language expert told the BBC it overlaps with slop but isn't the same; its key quality is how addictive it is.",
+      "origin": "NBC News covered 'sludge videos' on TikTok in April 2023; the BBC lists sludge among the words defining 2026.",
+      "age": "Gen Z",
+      "worlds": [
+        "TikTok",
+        "YouTube"
+      ],
+      "source": "curated",
+      "confidence": "medium",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "He watched sludge for an hour: a story on top, Subway Surfers on the bottom.",
+      "sources": [
+        "https://www.bbc.com/culture/article/20261126-10-of-2026s-most-popular-gen-z-and-gen-a-words",
+        "https://www.nbcnews.com/tech/sludge-content-tiktok-escapism-rcna77037"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "doomerism"
+      ],
+      "short": "Extreme pessimism that disaster is coming and can't be stopped.",
+      "explain": "Oxford's definition: the view that catastrophic damage to humanity from a threat such as AI or climate change is inevitable and impossible to prevent. It was on Oxford's 2026 Word of the Year shortlist.",
+      "origin": "Built from 'doomer'. Oxford says it has a colloquial feel but doesn't follow the in-group patterns of true slang.",
+      "age": "Mixed",
+      "worlds": [
+        "Internet culture",
+        "Twitter"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "Doomerism is just not wanting to try.",
+      "sources": [
+        "https://corp.oup.com/news/shortlist-unveiled-for-oxford-word-of-the-year-2026/",
+        "https://www.bbc.com/culture/article/20261126-10-of-2026s-most-popular-gen-z-and-gen-a-words"
+      ]
+    },
+    {
+      "terms": [
+        "p(doom)",
+        "pdoom",
+        "p doom"
+      ],
+      "short": "Your personal guess of the odds that AI leads to the collapse of civilization.",
+      "explain": "People swap their 'p(doom)' numbers the way others share a bracket pick. It was on Collins Dictionary's 2026 Word of the Year shortlist.",
+      "origin": "'p' for probability, 'doom' for catastrophe; popular in AI-safety circles online.",
+      "age": "Mixed",
+      "worlds": [
+        "Internet culture",
+        "Twitter"
+      ],
+      "source": "curated",
+      "confidence": "medium",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "My p(doom) changes every time I read the news.",
+      "sources": [
+        "https://www.bbc.co.uk/news/articles/cve8rp085zzjo"
+      ]
+    },
+    {
+      "terms": [
+        "microdrama",
+        "microdramas"
+      ],
+      "short": "A melodramatic show made of tiny vertical-video episodes for your phone.",
+      "explain": "Oxford's definition: a drama series made up of very short episodes, presented in a vertical format for viewing on a smartphone, typically with a fast-moving, melodramatic plot. It was on Oxford's 2026 shortlist.",
+      "origin": "Mobile-first short-drama apps and TikTok-style feeds.",
+      "age": "Mixed",
+      "worlds": [
+        "Streaming",
+        "TikTok"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "I finished a whole microdrama on my lunch break.",
+      "sources": [
+        "https://corp.oup.com/news/shortlist-unveiled-for-oxford-word-of-the-year-2026/"
+      ]
+    },
+    {
+      "terms": [
+        "post-literate",
+        "post literate"
+      ],
+      "short": "A time or society where reading and writing matter far less than they used to.",
+      "explain": "Oxford's definition: describing a period or society in which literacy and the importance of the written word have declined significantly. It was on the Oxford 2026 Word of the Year shortlist.",
+      "origin": "Formal word (not slang) that spiked in 2026 talk about video, AI and short attention spans.",
+      "age": "Mixed",
+      "worlds": [
+        "Internet culture"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "Some people argue we're becoming post-literate.",
+      "sources": [
+        "https://corp.oup.com/news/shortlist-unveiled-for-oxford-word-of-the-year-2026/"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "rage bait",
+        "rage-bait",
+        "ragebait",
+        "rage baiting"
+      ],
+      "short": "Online posts made on purpose to make you angry so you'll engage.",
+      "explain": "Oxford's definition: content deliberately designed to elicit anger or outrage by being frustrating, provocative or offensive, usually to boost traffic or engagement. Replying angrily is exactly what the poster wants. Related: rage-farming.",
+      "origin": "Oxford's Word of the Year 2025. The earliest use Oxford found was a 2002 Usenet post about drivers; it became internet slang for viral tweets.",
+      "age": "Mixed",
+      "worlds": [
+        "Internet culture",
+        "TikTok"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "That video is obvious rage bait, don't comment.",
+      "sources": [
+        "https://corp.oup.com/news/the-oxford-word-of-the-year-2025-is-rage-bait/"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "parasocial"
+      ],
+      "short": "A one-sided bond with a celebrity, creator, character or AI that doesn't know you.",
+      "explain": "Describes the feeling that a streamer, singer or chatbot is your friend even though the relationship only goes one way. Cambridge Dictionary's Word of the Year 2025; Merriam-Webster added it in September 2026.",
+      "origin": "Coined in 1956 by sociologists; it went mainstream through fan, creator and AI-companion talk.",
+      "age": "Mixed",
+      "worlds": [
+        "Internet culture",
+        "YouTube"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "I know it's parasocial, but I'm sad he stopped streaming.",
+      "sources": [
+        "https://time.com/7334730/word-of-the-year-2025-cambridge-collins-dictionary-oxford-merriam/",
+        "https://www.globenewswire.com/news-release/2026/09/15/3361828/0/en/1-400-new-words-and-definitions-added-to-merriam-webster.html"
+      ]
+    },
+    {
+      "terms": [
+        "vibe coding",
+        "vibe-coding",
+        "vibecoding"
+      ],
+      "short": "Building an app or site by describing it to an AI instead of writing code yourself.",
+      "explain": "You type what you want in plain language and the AI writes the code. Collins' Word of the Year 2025; Merriam-Webster added it in September 2026.",
+      "origin": "Popularized in 2025 in AI and developer circles.",
+      "age": "Mixed",
+      "worlds": [
+        "Internet culture"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "I vibe coded a quiz app in an afternoon.",
+      "sources": [
+        "https://www.bbc.co.uk/news/articles/cve8rp085zzjo",
+        "https://www.globenewswire.com/news-release/2026/09/15/3361828/0/en/1-400-new-words-and-definitions-added-to-merriam-webster.html"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "ghost job",
+        "ghost jobs",
+        "ghost posting"
+      ],
+      "short": "A job listing a company posts with no plan to actually hire anyone.",
+      "explain": "Job hunters use it for listings that go nowhere. It was on Collins Dictionary's 2026 Word of the Year shortlist.",
+      "origin": "Job-hunting talk online; the name says what it is.",
+      "age": "Millennial",
+      "worlds": [
+        "Internet culture"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "I applied to that ghost job three times.",
+      "sources": [
+        "https://www.bbc.co.uk/news/articles/cve8rp085zzjo",
+        "https://qz.com/collins-dictionary-word-of-the-year-shortlist-mogging-2026"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "friendslop"
+      ],
+      "short": "Co-op games that are chaotic and best played with friends — the name sounds like an insult but fans use it lovingly.",
+      "explain": "Think rough-around-the-edges multiplayer games where the fun is yelling at your friends. It was on Collins Dictionary's 2026 shortlist.",
+      "origin": "Reportedly coined on X in 2025 by @wooosaaaahhhhh (per CBC News via Quartz) about games like Lethal Company; it spread with hits like Peak.",
+      "age": "Gen Z",
+      "worlds": [
+        "Gaming",
+        "Internet culture"
+      ],
+      "source": "curated",
+      "confidence": "medium",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "Friday night is friendslop night.",
+      "sources": [
+        "https://qz.com/collins-dictionary-word-of-the-year-shortlist-mogging-2026",
+        "https://www.bbc.co.uk/news/articles/cve8rp085zzjo"
+      ]
+    },
+    {
+      "terms": [
+        "cuffing season",
+        "cuffing"
+      ],
+      "short": "Cold-weather months when single people look for a partner to be 'cuffed' with.",
+      "explain": "Merriam-Webster defines it as the time of year when people who are not married or in a relationship begin looking for a short-term romantic partner for the colder months.",
+      "origin": "Added to Merriam-Webster in September 2026; dating slang from earlier in the 2010s.",
+      "age": "Millennial",
+      "worlds": [
+        "Dating",
+        "Internet culture"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "It's November, so cuffing season is here.",
+      "sources": [
+        "https://www.globenewswire.com/news-release/2026/09/15/3361828/0/en/1-400-new-words-and-definitions-added-to-merriam-webster.html"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "unc"
+      ],
+      "short": "Short for 'uncle' — an older or out-of-touch person, said as a tease; tone can also be affectionate or respectful.",
+      "explain": "Dictionary.com's 2026 shortlist word. Tone decides everything: it can roast a teacher or parent, work as a light self-own for millennials ('reaching unc status'), or even show respect. Paired with 'chopped' it means unattractive and old.",
+      "origin": "AAVE: 'unc' began in Black communities as a respectful or affectionate name for older male relatives and mentors. In the early 2020s younger people online turned it into a joke about being out of touch.",
+      "age": "Gen Z",
+      "worlds": [
+        "TikTok",
+        "Internet culture"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "He asked what a podcast is. Total unc.",
+      "sources": [
+        "https://www.dictionary.com/culture/slang/unc",
+        "https://www.dictionary.com/word-of-the-year",
+        "https://www.bbc.com/culture/article/20261126-10-of-2026s-most-popular-gen-z-and-gen-a-words"
+      ]
+    },
+    {
+      "terms": [
+        "huss",
+        "hussing",
+        "huss huss huss",
+        "hussers"
+      ],
+      "short": "The sound of fast, controlled breathing when you sprint or throw punches — also 'going all out' or running away.",
+      "explain": "Said like a breathy 'huss!' while shadowboxing, sprinting or running away. 'Hussing' is the verb: running away or doing something that makes you 'huss', such as hustling. Don't confuse it with 'huzz'.",
+      "origin": "Know Your Meme says it started gaining traction in early 2026 (one early X post was Feb 8, 2026, a shadowboxing GIF captioned 'huss huss huss'). It spread via Huss Valley memes (TikTok, July 1), Fastest Hussers (August), 'While They Are Out Partying' (October) and the Roblox 'Huss Huss Huss / In This Town' video by @larpniverse (November). Exact origin is unclear.",
+      "age": "Gen Alpha",
+      "worlds": [
+        "TikTok",
+        "Gaming"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "Missed my bus, hussing to school.",
+      "sources": [
+        "https://knowyourmeme.com/memes/huss-slang",
+        "https://knowyourmeme.com/videos/441490-huss-huss-huss-in-this-town-everybody-goes-out-partying-except-me",
+        "https://trending.knowyourmeme.com/editorials/meme-review/the-weekly-meme-roundup-pterodactyl-in-mexico-huss-town-robert-pattinson-and-more"
+      ]
+    },
+    {
+      "terms": [
+        "while they are out partying",
+        "while you were out partying",
+        "in this town everybody goes out partying",
+        "in this town everybody goes out partying except me"
+      ],
+      "short": "Meme: showing off a skill you practiced while everyone else was out partying.",
+      "explain": "People post a skill or hobby they practiced while others were out partying — often with 'hussing' noises. One viral clip shows @ryu_da_sigma quickly wrapping a burger; the Nov 2026 Roblox version shows a character who lives in a town where everyone parties except him, dribbling a basketball.",
+      "origin": "Revived on Reels and TikTok in October 2026, then supercharged by TikToker @larpniverse's Roblox video in November (per Know Your Meme). Streamer Jynxzi also said 'putting in the work while others are out partying' in the clip behind 'Ahh almost almost'.",
+      "age": "Gen Alpha",
+      "worlds": [
+        "TikTok",
+        "Gaming"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "While they were out partying, I learned the whole routine.",
+      "sources": [
+        "https://knowyourmeme.com/memes/huss-slang",
+        "https://knowyourmeme.com/videos/441490-huss-huss-huss-in-this-town-everybody-goes-out-partying-except-me"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "larp",
+        "larping",
+        "larper"
+      ],
+      "short": "Faking an identity or lifestyle to look cool — a poser.",
+      "explain": "Short for 'live action role play'. Calling someone a larper means they're pretending to be richer, tougher or more experienced than they are.",
+      "origin": "From 'live action role play'. Mental Floss says it began in gaming communities for role-playing characters and became a general put-down. Google listed it among 2026's most-searched teen slang (NY Post, Mental Floss).",
+      "age": "Gen Z",
+      "worlds": [
+        "TikTok",
+        "Gaming"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "Stop larping like you've been to Japan, you watched one anime.",
+      "sources": [
+        "https://www.mentalfloss.com/language/slang/top-gen-alpha-slang-2026",
+        "https://nypost.com/2026/09/24/lifestyle/the-most-confusing-gen-alpha-slang-of-2026-revealed-report/",
+        "https://en.wikipedia.org/wiki/Live_action_role-playing_game"
+      ]
+    },
+    {
+      "terms": [
+        "quiet on the creek",
+        "gotta be quiet on the creek",
+        "qu-quiet on the creek",
+        "quiet on the creek meme"
+      ],
+      "short": "Keep it on the down-low — don't broadcast what you're up to.",
+      "explain": "People use it to mean 'don't tell anyone' or 'move in silence' about plans, news or relationships. It also became a joke phrase with no deeper meaning on purpose.",
+      "origin": "From Saucy Santana's song 'Quiet on the Creek', teased through mid-July 2026 and released July 17. Know Your Meme says many memes read the lyrics literally (people being quiet on a creek) while others hunt for a deeper meaning. Santana told The FADER it could be literal but means whatever you want, tied to sneaking around and staying low-key.",
+      "age": "Gen Alpha",
+      "worlds": [
+        "TikTok",
+        "Music"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "I got the part. Quiet on the creek, okay?",
+      "sources": [
+        "https://knowyourmeme.com/memes/quiet-on-the-creek",
+        "https://nypost.com/2026/09/24/lifestyle/the-most-confusing-gen-alpha-slang-of-2026-revealed-report/",
+        "https://www.thefader.com/2026/08/24/saucy-santana-quiet-on-the-creek-meaning-meme-interview"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "i can't do nathan",
+        "i cant do nathan",
+        "can't do nathan",
+        "cant do nathan",
+        "i can’t do nathan",
+        "i can't do nathan meme"
+      ],
+      "short": "Joke way to say 'I can't do anything.'",
+      "explain": "It's a misheard 'I can't do nothing', used when you're overwhelmed or want to quit. People also just post it as a sound.",
+      "origin": "From a Blitzerz Fortnite trolling video uploaded Aug 18, 2026: a kid complaining about 'one million trillion aim assist' says he 'can't do nothing', which sounds like 'Nathan', and Blitzerz asks 'Who's Nathan?' (per Know Your Meme). Google listed it among 2026's most-searched teen slang.",
+      "age": "Gen Alpha",
+      "worlds": [
+        "TikTok",
+        "Gaming"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "Three tests in one day? I can't do Nathan.",
+      "sources": [
+        "https://knowyourmeme.com/memes/i-cant-do-nathan",
+        "https://nypost.com/2026/09/24/lifestyle/the-most-confusing-gen-alpha-slang-of-2026-revealed-report/"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "scuba",
+        "scuba dance",
+        "scuba juke"
+      ],
+      "short": "A dance (and word) meaning something stinks: pinch your nose and fan the air.",
+      "explain": "Hold your nose with one hand, wave the other in front of your face and open and close your knees. Kids use 'scuba' as a joke for 'that smells bad' or 'that's awful'.",
+      "origin": "Created by rapper and TikToker Desean Hawk Logan-Russell (h5wk), who posted it Oct 5, 2025 with his song 'Scuba Juke (It Stank)'. It went viral in November 2025 (NFL players were filmed doing it as a celebration) and again in March 2026, per Know Your Meme. Google listed 'scuba' among 2026's most-searched teen slang.",
+      "age": "Gen Alpha",
+      "worlds": [
+        "TikTok",
+        "Music"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "Someone opened tuna on the bus. Scuba.",
+      "sources": [
+        "https://knowyourmeme.com/memes/scuba-dance",
+        "https://nypost.com/2026/09/24/lifestyle/the-most-confusing-gen-alpha-slang-of-2026-revealed-report/"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "chopped",
+        "choppelganger",
+        "optionally chopped"
+      ],
+      "short": "Slang for unattractive or uncool — a put-down about looks or status.",
+      "explain": "Mostly used by teens to rate people's looks, so it can be mean. 'Choppelganger' is a less attractive lookalike of someone famous; 'optionally chopped' is looking rough on purpose before a glow-up.",
+      "origin": "Dictionary.com says it caught on with young people after the 2024 'Chopped Chin' meme (which was based on a real person and was criticized as rude), but believes it circulated in AAVE long before.",
+      "age": "Gen Z",
+      "worlds": [
+        "TikTok",
+        "Internet culture"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "I look so chopped without my glasses.",
+      "sources": [
+        "https://www.dictionary.com/culture/slang/chopped",
+        "https://www.mentalfloss.com/language/slang/top-gen-alpha-slang-2026"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "lowkenuinely",
+        "lowkenuinely"
+      ],
+      "short": "Casual 'honestly / sincerely' — lowkey + genuinely.",
+      "explain": "Frames a feeling in a chill, understated way, often about ordinary things: 'Lowkenuinely, I love my dumbphone.' It's more about tone than about hiding anything.",
+      "origin": "First seen on TikTok in November 2025 (earliest known: @cammmmmm22's caption on a meme about fitness influencer Ashton Hall), per Dictionary.com; it grew through 2026.",
+      "age": "Gen Alpha",
+      "worlds": [
+        "TikTok"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "Lowkenuinely, I miss the weekend already.",
+      "sources": [
+        "https://www.dictionary.com/culture/slang/lowkenuinely",
+        "https://knowyourmeme.com/memes/lowkenuinely"
+      ]
+    },
+    {
+      "terms": [
+        "go play",
+        "go play go play",
+        "go play go play go play"
+      ],
+      "short": "Brush-off meaning 'go away / leave me alone.'",
+      "explain": "Usually a joke between friends or siblings, like shooing someone off to play. A TikTok sound that repeats 'go play, go play, go play' pushed it in fall 2026. Rude if said seriously.",
+      "origin": "From a clip repeating 'go play, go play, go play' that went viral on TikTok in fall 2026 as a sound for edits. Explainers disagree on which clip came first; several point to the Streamer University livestream event, but no reliable source confirms it, so treat the origin as unconfirmed.",
+      "age": "Gen Alpha",
+      "worlds": [
+        "TikTok"
+      ],
+      "source": "curated",
+      "confidence": "medium",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "Not now. Go play.",
+      "sources": [
+        "https://www.lowkeyfluent.com/slang/go-play",
+        "https://www.wikihow.com/Gen-Alpha-Slang"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "fah",
+        "fahh",
+        "fahhh",
+        "faaahhh"
+      ],
+      "short": "A loud, cracking shout used when something goes wrong in a funny way.",
+      "explain": "Not a word with a dictionary meaning — it's a sound effect people drop on fails, surprises and bad plays, like a comedic yell.",
+      "origin": "Sound from Twitch streamer and TikToker Taileons (@premiumtai), recorded in 2024. Know Your Meme says it appears to come from him saying a swear word in an exaggerated way, and the sound went viral on TikTok in August–September 2025; the spelling varies.",
+      "age": "Gen Alpha",
+      "worlds": [
+        "TikTok",
+        "Twitch"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "He missed the open net. FAHHH.",
+      "sources": [
+        "https://knowyourmeme.com/memes/fahh"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "tweenslop"
+      ],
+      "short": "Low-effort, chaotic animation edits where a cutout is stretched, spun and bounced to funk music.",
+      "explain": "Teasing name for the wave of fast, flashy 'tweening' animation edits on TikTok, often set to bass-heavy phonk or funk. Some creators say it mocks animators; others use it about their own edits. It isn't about tweens.",
+      "origin": "Spread on TikTok in 2026; Know Your Meme lists it under its Tweening/Inbetweening entry (which links it to the earlier 'Invincible wobble' edits from March–April 2026).",
+      "age": "Gen Alpha",
+      "worlds": [
+        "TikTok",
+        "Internet culture"
+      ],
+      "source": "curated",
+      "confidence": "medium",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "That edit is pure tweenslop and I love it.",
+      "sources": [
+        "https://knowyourmeme.com/memes/cultures/tweening-inbetweening",
+        "https://www.lowkeyfluent.com/slang/tweenslop"
+      ]
+    },
+    {
+      "terms": [
+        "w chews",
+        "l nibbles",
+        "w chews l nibbles",
+        "w chews or l nibbles",
+        "w chews meme"
+      ],
+      "short": "'W chews' = good food; 'L nibbles' = bad food.",
+      "explain": "Silly version of 'W' (win) and 'L' (loss) for rating food. It's mostly tied to AI-generated brainrot memes of reality TV star and music producer Mini Producer (Jay Thomas Manuel) eating food and judging it. The memes often call it 'new lingo' as a joke.",
+      "origin": "On Oct 25, 2026, X user @jbexte posted that they saw someone refer to food as 'W chews', the earliest known use per Know Your Meme. Memes spread on TikTok and Instagram Reels in late October 2026.",
+      "age": "Gen Z",
+      "worlds": [
+        "TikTok",
+        "Twitter"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "Taco Bell: W chews. Cafeteria pizza: L nibbles.",
+      "sources": [
+        "https://knowyourmeme.com/memes/w-chews-l-nibbles",
+        "https://trending.knowyourmeme.com/editorials/meme-review/the-weekly-meme-roundup-anakin-skywalker-w-chews-liberty-biberty-and-more"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "i got so mad i",
+        "i got so mad",
+        "i got so mad trend",
+        "i once got so mad i"
+      ],
+      "short": "Joke format: claim you were furious, then name an absurd or mundane 'reaction'.",
+      "explain": "Joke format: claim you were furious, then name an absurd, mundane or mildly inconvenient 'reaction'. Humor comes from an underwhelming or ridiculous action, like 'I got so mad I didn't press skip on YouTube ads.'",
+      "origin": "Began on TikTok in late October 2026; Know Your Meme's earliest example is an Oct 31 slideshow by @elisha67865 and it spread through compilations in early November. KYM lists it as still under review.",
+      "age": "Gen Z",
+      "worlds": [
+        "TikTok"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "I got so mad I alphabetized my spice rack.",
+      "sources": [
+        "https://knowyourmeme.com/memes/i-got-so-mad-trend-meme",
+        "https://trending.knowyourmeme.com/editorials/meme-review/the-weekly-meme-roundup-pterodactyl-in-mexico-huss-town-robert-pattinson-and-more"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "ahh almost almost",
+        "ahh almost, almost",
+        "ahhh almost almost",
+        "ahh almost almost jynxzi"
+      ],
+      "short": "Sound meme for a near miss or a fail when someone says they're 'putting in the work.'",
+      "explain": "People use the audio over near-misses and fails, especially when someone's confidence or effort clashes with how it turned out.",
+      "origin": "From Twitch streamer Jynxzi's Nov 6, 2026 Fortnite stream, where he kept failing to get a Pirate Shop Token while saying he was 'putting in the work' while others were 'out partying'. TikTok compilations spread it right away; KYM lists it as still under review.",
+      "age": "Gen Z",
+      "worlds": [
+        "TikTok",
+        "Twitch",
+        "Gaming"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "Me reaching for the last fry. Ahh almost almost.",
+      "sources": [
+        "https://knowyourmeme.com/memes/ahh-almost-almost",
+        "https://trending.knowyourmeme.com/trending"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "-coded",
+        "coded",
+        "cortisol-coded",
+        "cortisol coded",
+        "cortisol spike",
+        "cortisol spiked",
+        "golden retriever coded",
+        "me coded"
+      ],
+      "short": "Suffix meaning 'has the vibe of' — 'cortisol-coded' = stressful.",
+      "explain": "Stick '-coded' on any noun to say something embodies that person, aesthetic, feeling or animal: 'golden retriever-coded', 'me-coded'. 'Cortisol-coded' means it gives anxiety; a 'cortisol spike' is a joking way to say something stressed you out.",
+      "origin": "BBC says 'cortisol-coded' rose after the wellness trend of obsessing over cortisol (a stress hormone). '-coded' itself is older, and an old-fashioned synonym is 'has the air of'.",
+      "age": "Gen Z",
+      "worlds": [
+        "TikTok",
+        "Internet culture"
+      ],
+      "source": "curated",
+      "confidence": "medium",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "That group chat is so cortisol-coded.",
+      "sources": [
+        "https://www.bbc.com/culture/article/20261126-10-of-2026s-most-popular-gen-z-and-gen-a-words",
+        "https://gabb.com/blog/teen-slang/"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "whimsy",
+        "whimzy",
+        "whimsy core"
+      ],
+      "short": "A hopeful trend of being playful and silly — bright colors, crafts, childlike wonder.",
+      "explain": "BBC describes a lifestyle: cottagecore-ish, romanticizing the everyday, ditching screens for crafts like knitting and quirky events. Gen Z's spin on millennial optimism, sometimes spelled 'WhimZ' (a nod to the 'millennial optimism' felt after the 2008 US election).",
+      "origin": "Named in the BBC's Nov 27, 2026 list of ten slang words defining the year; the example was e-bike jousting events in London in October.",
+      "age": "Gen Z",
+      "worlds": [
+        "TikTok",
+        "Internet culture"
+      ],
+      "source": "curated",
+      "confidence": "medium",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "This weekend is pure whimsy: thrifted overalls and a picnic.",
+      "sources": [
+        "https://www.bbc.com/culture/article/20261126-10-of-2026s-most-popular-gen-z-and-gen-a-words"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "chud"
+      ],
+      "short": "Insult for a loser, jerk or troll — often an aggressive guy online.",
+      "explain": "Merriam-Webster treats it as interchangeable with 'fool, troll or jerk'. It started as a political insult and spread into a general put-down, so tone and context matter.",
+      "origin": "From the 1984 horror film C.H.U.D. ('Cannibalistic Humanoid Underground Dwellers'), later adopted as a political insult for far-right men and then as a general put-down for a loser or fool. The BBC notes younger people may use it without knowing the film.",
+      "age": "Gen Z",
+      "worlds": [
+        "Twitter",
+        "Internet culture"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "Don't be a chud in the comments.",
+      "sources": [
+        "https://www.bbc.com/culture/article/20261126-10-of-2026s-most-popular-gen-z-and-gen-a-words",
+        "https://www.mentalfloss.com/language/slang/top-gen-alpha-slang-2026"
+      ]
+    },
+    {
+      "terms": [
+        "clock it",
+        "clocked it",
+        "i clocked it"
+      ],
+      "short": "Notice something — a detail, a lie, an outfit.",
+      "explain": "'Clock it' means 'I noticed that' or 'I caught that.' Sincere or playful.",
+      "origin": "Described by lowkey and Netmums as a ballroom-culture phrase that moved well beyond it; less documented than the other entries here, so confidence is medium.",
+      "age": "Gen Z",
+      "worlds": [
+        "TikTok",
+        "LGBTQ+"
+      ],
+      "source": "curated",
+      "confidence": "medium",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "She said she'd never been there, but I clocked it.",
+      "sources": [
+        "https://lowkeytranslator.com/guides/gen-z-slang/",
+        "https://www.netmums.com/child/education/from-clock-it-to-mad-rizz-the-latest-gen-z-slang-parents-need-to-know-before-they-embarrass-themselves"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "ai alligator dance",
+        "alligator dance",
+        "crocodile dance",
+        "dancing alligators",
+        "ai crocodile dance",
+        "alligator dance meme",
+        "the alligator dance",
+        "ai alligator dance meme"
+      ],
+      "short": "Viral AI clip of two alligators and a crocodile dancing upright — kids copy the moves.",
+      "explain": "People film 'accuracy reenactments' of the gator choreography. The AI clip is set to 'Bumbum Granada' (or Baldi's Basics audio in the late-2026 wave).",
+      "origin": "TikTok user @humantix posted the AI video on June 22, 2026; the dance is from London pop group MISSU's 'Bumbum Granada' routine. It resurged in October and November 2026, when a reupload with 'Baldi's Basics'-style audio (Oct 28) became the main version, per Know Your Meme.",
+      "age": "Gen Alpha",
+      "worlds": [
+        "TikTok"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "My little sister did the alligator dance all through dinner.",
+      "sources": [
+        "https://knowyourmeme.com/memes/ai-alligator-dance-crocodile-dance"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "jupiter incident 2011",
+        "the 2011 jupiter incident",
+        "jupiter incident",
+        "jupiter incident meme",
+        "the jupiter incident",
+        "jupiter incident 2011 meme"
+      ],
+      "short": "Fake-lore meme: streamers took a disastrous trip to Jupiter in 2011 and got attacked by alien keys.",
+      "explain": "It's fiction made with old streamer audio and 'black box' clips (IShowSpeed, CaseOh, Joe Bartolozzi, KreekCraft and the Meximutt character). Fans invent lore, like CaseOh being the lone survivor. The joke is treating it like a real tragedy.",
+      "origin": "Know Your Meme's earliest cited black-box clips are from November 11, 2026, and the Jupiter trip memes spread across TikTok on November 21–22, building on the 'O Algo Keys' and Meximutt memes. KYM readers ranked it among November 2026's top memes.",
+      "age": "Gen Alpha",
+      "worlds": [
+        "TikTok",
+        "YouTube"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "We will never forget the 2011 Jupiter Incident.",
+      "sources": [
+        "https://knowyourmeme.com/memes/jupiter-incident-2011",
+        "https://knowyourmeme.com/editorials/poll/see-the-winner-of-november-2026s-meme-of-the-month"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "system reindeer",
+        "rudolph system reindeer",
+        "what if it wasn't foggy that night",
+        "what if it wasnt foggy that night",
+        "but it was foggy",
+        "system reindeer meme",
+        "rudolph system reindeer meme",
+        "rudolph foggy"
+      ],
+      "short": "Joke debate: was Rudolph only famous because it happened to be foggy?",
+      "explain": "Uses sports talk: a 'system player' only looks good in one specific setup. Haters say 'What if it wasn't foggy that night?'; defenders reply 'But it was foggy.' It comes back every Christmas.",
+      "origin": "Memes about Rudolph getting lucky date to Dec 2023; Instagram's @benlikessports called Rudolph a 'system reindeer' on Dec 10, 2024, and a second wave hit in November–December 2026 (Know Your Meme).",
+      "age": "Mixed",
+      "worlds": [
+        "TikTok",
+        "Instagram",
+        "Sports"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "Rudolph is a system reindeer. Take away the fog and he's nothing.",
+      "sources": [
+        "https://knowyourmeme.com/memes/rudolph-system-reindeer-debate-what-if-it-wasnt-foggy-that-night",
+        "https://trending.knowyourmeme.com/editorials/meme-review/the-weekly-meme-roundup-jason-duvals-apples-one-day-little-viking-system-reindeer-and-more"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "jason duval apples",
+        "jason with two apples",
+        "two apples",
+        "jason duval two apples",
+        "jason duval apples meme",
+        "jason duval two apples meme"
+      ],
+      "short": "GTA VI meme: Jason Duval holding an apple in each hand.",
+      "explain": "In GTA VI, players can make Jason hold food in each hand, so GTA VI fans joked that apples are his favorite food. It's a wholesome trend with fan art, memes and videos where he lifts, throws or even 'is' an apple.",
+      "origin": "Know Your Meme says TikToker @gakidx's video of Jason dancing with an apple in each hand launched it in late November 2026.",
+      "age": "Gen Z",
+      "worlds": [
+        "Gaming",
+        "TikTok"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "Put down the two apples and lock in.",
+      "sources": [
+        "https://trending.knowyourmeme.com/editorials/meme-review/the-weekly-meme-roundup-jason-duvals-apples-one-day-little-viking-system-reindeer-and-more"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "jason duval method of conversation",
+        "jason duval method"
+      ],
+      "short": "Meme about replying with just a few words — or a single emoji — like GTA VI's Jason.",
+      "explain": "Short, deep-voiced replies to whatever anyone says. It copies the older 'Solid Snake Method of Conversation', where a character repeats your last word as a question.",
+      "origin": "GTA VI discourse, late November 2026 (Know Your Meme), based on the older 'Solid Snake Method of Conversation' meme. Some versions joke that Jason answers texts with a single emoji.",
+      "age": "Gen Z",
+      "worlds": [
+        "Gaming",
+        "TikTok"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "Jason Duval method of conversation: 'Okay.'",
+      "sources": [
+        "https://trending.knowyourmeme.com/editorials/meme-review/the-weekly-meme-roundup-jason-duvals-apples-one-day-little-viking-system-reindeer-and-more"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "snow leopard paws at you",
+        "snow leopard meme",
+        "paws at you hop online",
+        "snowmei",
+        "snow leopard paws",
+        "snow leopard paws at you meme"
+      ],
+      "short": "Reaction meme: a snow leopard edited with Mei Mei Cat's face, 'paws at you' with a punchline like 'hop online'.",
+      "explain": "Caption it '*paws at you*' followed by a gaming invitation or fandom joke. Brands joined in too — the Epic Games Store posted a 'paws at you hop online' version.",
+      "origin": "Know Your Meme says the photo is of a snow leopard named Himmel at Ishikawa Zoo in Japan (posted May 25, 2024); in October 2026 someone AI-edited Mei Mei Cat's face onto it and it spread on X and TikTok in late October. It placed third in KYM's November 2026 Meme of the Month vote.",
+      "age": "Gen Z",
+      "worlds": [
+        "Gaming",
+        "Twitter",
+        "TikTok"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "*paws at you* hop online.",
+      "sources": [
+        "https://knowyourmeme.com/memes/snow-leopard-paws-at-you",
+        "https://knowyourmeme.com/editorials/poll/see-the-winner-of-november-2026s-meme-of-the-month"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "bicep heart",
+        "bicep heart trend",
+        "waist heart",
+        "waist heart trend"
+      ],
+      "short": "Trend: make a heart shape using your flexed bicep or your hip.",
+      "explain": "Bicep heart: flex your bicep, point your fingers at it, then fill the gap with your free hand. Waist heart: make a C with one hand and press it to a popped hip. Both are flirty 'thirst trap' videos.",
+      "origin": "Spread on TikTok and Instagram Reels in November 2026 as two similar thirst-trap trends, per Know Your Meme's weekly roundup.",
+      "age": "Gen Z",
+      "worlds": [
+        "TikTok",
+        "Instagram"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "He posted a bicep heart and the comments went wild.",
+      "sources": [
+        "https://trending.knowyourmeme.com/editorials/meme-review/the-weekly-meme-roundup-anakin-skywalker-w-chews-liberty-biberty-and-more",
+        "https://trending.knowyourmeme.com/editorials/meme-review/the-weekly-meme-roundup-jensen-huang-embassy-of-finland-bicep-heart-and-more"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "i hate chess",
+        "i hate chess meme",
+        "bobby fischer i hate chess",
+        "bobby fischer meme"
+      ],
+      "short": "Meme using the 1972 photo of an exhausted Bobby Fischer, swapping 'chess' for something you hate.",
+      "explain": "People recreate the photo with their own hated game or hobby; chess players post their ratings next to Fischer's.",
+      "origin": "Based on photographer Harry Benson's 1972 photo and a 2005 interview where Fischer said he hated chess for its reliance on memorization. It blew up on TikTok and Reels in late November 2026 (Know Your Meme).",
+      "age": "Mixed",
+      "worlds": [
+        "TikTok",
+        "Instagram"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "I hate Fortnite. (sits against the wall like Fischer)",
+      "sources": [
+        "https://trending.knowyourmeme.com/editorials/meme-review/the-weekly-meme-roundup-jason-duvals-apples-one-day-little-viking-system-reindeer-and-more"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "one day little viking",
+        "viking slop",
+        "one day little viking song"
+      ],
+      "short": "An AI-made Viking song about a dad and son that went viral as a meme.",
+      "explain": "People parody it without AI or lip-sync it with exaggerated emotion. Often called 'Viking slop'.",
+      "origin": "The song comes from AI music act Iron Peak and went viral in late November 2026, per Know Your Meme.",
+      "age": "Mixed",
+      "worlds": [
+        "TikTok",
+        "Instagram",
+        "Music"
+      ],
+      "source": "curated",
+      "confidence": "medium",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "Dad, one day little Viking... (everyone cries)",
+      "sources": [
+        "https://trending.knowyourmeme.com/editorials/meme-review/the-weekly-meme-roundup-jason-duvals-apples-one-day-little-viking-system-reindeer-and-more"
+      ],
+      "match": "exact"
+    },
+    {
+      "terms": [
+        "pirate shop token",
+        "fortnite pirate token",
+        "pirate token"
+      ],
+      "short": "Ultra-rare Fortnite chest drop that unlocks free Item Shop buys for weeks.",
+      "explain": "Reported at a 1-in-137,500 chance from chests, it sent players into chest-opening frenzies and spawned memes about the disappointment of opening yet another chest.",
+      "origin": "Added in Fortnite's November 2026 season (Know Your Meme, Nov 13). Streamer Jynxzi's failed hunt created the 'Ahh almost almost' meme.",
+      "age": "Gen Z",
+      "worlds": [
+        "Gaming",
+        "Twitch"
+      ],
+      "source": "curated",
+      "confidence": "high",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "wotd": false,
+      "example": "Opened 200 chests and still no Pirate Shop Token.",
+      "sources": [
+        "https://trending.knowyourmeme.com/editorials/meme-review/the-weekly-meme-roundup-jensen-huang-embassy-of-finland-bicep-heart-and-more",
+        "https://knowyourmeme.com/memes/ahh-almost-almost"
+      ],
       "match": "exact"
     }
   ],

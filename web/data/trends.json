@@ -3,10 +3,10 @@
     "id": "trend-67-six-seven",
     "title": "67 (six seven)",
     "summary": "Gen Alpha / TikTok brainrot catchphrase — yelled for the bit, not a literal code.",
-    "originStory": "Exploded via TikTok sounds (notably Skrilla’s “Doot Doot (6 7)”) and hallway/copycat energy. Meaning is intentionally fuzzy: the meme is participating in the noise. Heat stays high while schools and FYP keep recycling the gesture + chant.",
+    "originStory": "Exploded via TikTok sounds (notably Skrilla’s “Doot Doot (6 7)”) and hallway/copycat energy. Meaning is intentionally fuzzy: the meme is participating in the noise. Dictionary.com made it the 2025 Word of the Year and Lake Superior State University put it first on its 2026 Banished Words list, so it has passed peak and now lives mostly with younger kids.",
     "world": "TikTok",
-    "heatScore": 0.97,
-    "lifecycle": "peaking",
+    "heatScore": 0.72,
+    "lifecycle": "cooling",
     "age": "Gen Alpha",
     "tags": [
       "brainrot",
@@ -19,7 +19,8 @@
       "seed",
       "radar"
     ],
-    "lastSeenAt": "2026-09-12"
+    "lastSeenAt": "2026-12-07",
+    "peakedAt": "2025-12-01"
   },
   {
     "id": "tt-aura-farming",
@@ -27,8 +28,8 @@
     "summary": "Doing something cool on purpose to collect social points.",
     "originStory": "Gaming/stream slang for stacking intangible 'aura' — now used on TikTok whenever someone flexes quietly for the clip.",
     "world": "TikTok",
-    "heatScore": 0.93,
-    "lifecycle": "rising",
+    "heatScore": 0.9,
+    "lifecycle": "peaking",
     "age": "Gen Z",
     "tags": [
       "slang",
@@ -37,7 +38,8 @@
       "seed",
       "radar"
     ],
-    "lastSeenAt": "2026-09-13"
+    "lastSeenAt": "2026-11-27",
+    "peakedAt": "2026-11-27"
   },
   {
     "id": "tt-crash-out",
@@ -45,15 +47,16 @@
     "summary": "Losing it — spiraling or going off after holding it in.",
     "originStory": "AAVE that TikTok mainstreamed. ‘Don’t crash out’ is a vibe-check; describes the moment, not a diagnosis.",
     "world": "TikTok",
-    "heatScore": 0.91,
-    "lifecycle": "rising",
+    "heatScore": 0.88,
+    "lifecycle": "peaking",
     "age": "Gen Z",
     "tags": [
       "crash out",
       "slang",
       "tiktok"
     ],
-    "lastSeenAt": "2026-09-12"
+    "lastSeenAt": "2026-09-15",
+    "peakedAt": "2026-09-15"
   },
   {
     "id": "tt-glazing",
@@ -181,8 +184,8 @@
     "summary": "Winning a looks comparison so hard you ‘mog’ the other person.",
     "originStory": "Looksmaxxing forums → TikTok/brainrot speech. Often a joke ranking; sometimes a mean dunk.",
     "world": "TikTok",
-    "heatScore": 0.85,
-    "lifecycle": "rising",
+    "heatScore": 0.96,
+    "lifecycle": "peaking",
     "age": "Gen Z",
     "tags": [
       "mogging",
@@ -191,7 +194,8 @@
       "brainrot",
       "tiktok"
     ],
-    "lastSeenAt": "2026-09-01"
+    "lastSeenAt": "2026-12-07",
+    "peakedAt": "2026-11-03"
   },
   {
     "id": "t07",
@@ -318,15 +322,16 @@
     "summary": "Optimizing appearance with routines, tips, and sometimes extremes.",
     "originStory": "Forum slang that hit TikTok explainers. Ranges from skincare to controversial 'maxxing' discourse — Trendy explains the term, not the ideology.",
     "world": "TikTok",
-    "heatScore": 0.82,
-    "lifecycle": "rising",
+    "heatScore": 0.84,
+    "lifecycle": "peaking",
     "age": "Gen Z",
     "tags": [
       "beauty",
       "discourse",
       "tiktok"
     ],
-    "lastSeenAt": "2026-09-01"
+    "lastSeenAt": "2026-12-07",
+    "peakedAt": "2026-09-15"
   },
   {
     "id": "mn-bag",
@@ -953,13 +958,15 @@
     "summary": "The imaginary drug of cope — denial as a meme.",
     "originStory": "Imageboard/Twitch joke about huffing cope when your team loses or your take flops. Sibling of hopium.",
     "world": "Internet culture",
-    "heatScore": 0.67,
-    "lifecycle": "rising",
+    "heatScore": 0.7,
+    "lifecycle": "peaking",
     "tags": [
       "meme",
       "cope"
     ],
-    "age": "Gen Z"
+    "age": "Gen Z",
+    "peakedAt": "2026-09-15",
+    "lastSeenAt": "2026-09-15"
   },
   {
     "id": "dt-orbiting",
@@ -1656,13 +1663,14 @@
     "summary": "Fall/winter urge to couple up.",
     "originStory": "Seasonal dating meme: colder weather, warmer situationships.",
     "world": "Dating",
-    "heatScore": 0.54,
-    "lifecycle": "cooling",
+    "heatScore": 0.72,
+    "lifecycle": "rising",
     "tags": [
       "dating",
       "seasonal"
     ],
-    "age": "Millennial"
+    "age": "Millennial",
+    "lastSeenAt": "2026-12-07"
   },
   {
     "id": "mu-gatekeep",
@@ -2266,5 +2274,571 @@
     ],
     "peakedAt": "2023-10-01",
     "lastSeenAt": "2025-05-01"
+  },
+  {
+    "id": "dec26-huss",
+    "title": "Huss / hussing",
+    "summary": "The sound of fast, controlled breathing when you sprint or throw punches — also 'going all out' or running away.",
+    "originStory": "Know Your Meme says it started gaining traction in early 2026 (one early X post was Feb 8, 2026, a shadowboxing GIF captioned 'huss huss huss'). It spread via Huss Valley memes (TikTok, July 1), Fastest Hussers (August), 'While They Are Out Partying' (October) and the Roblox 'Huss Huss Huss / In This Town' video by @larpniverse (November). Exact origin is unclear.",
+    "world": "TikTok",
+    "heatScore": 0.9,
+    "lifecycle": "rising",
+    "age": "Gen Alpha",
+    "tags": [
+      "slang",
+      "curated",
+      "gen-alpha",
+      "roblox",
+      "brainrot"
+    ],
+    "lastSeenAt": "2026-12-07"
+  },
+  {
+    "id": "dec26-while-they-are-out-partying",
+    "title": "While they are out partying",
+    "summary": "Meme: showing off a skill you practiced while everyone else was out partying.",
+    "originStory": "Revived on Reels and TikTok in October 2026, then supercharged by TikToker @larpniverse's Roblox video in November (per Know Your Meme). Streamer Jynxzi also said 'putting in the work while others are out partying' in the clip behind 'Ahh almost almost'.",
+    "world": "TikTok",
+    "heatScore": 0.82,
+    "lifecycle": "peaking",
+    "age": "Gen Alpha",
+    "tags": [
+      "slang",
+      "curated",
+      "gen-alpha",
+      "roblox",
+      "huss"
+    ],
+    "lastSeenAt": "2026-12-07",
+    "peakedAt": "2026-11-20"
+  },
+  {
+    "id": "dec26-i-got-so-mad",
+    "title": "I got so mad I…",
+    "summary": "Joke format: claim you were furious, then name an absurd or mundane 'reaction'.",
+    "originStory": "Began on TikTok in late October 2026; Know Your Meme's earliest example is an Oct 31 slideshow by @elisha67865 and it spread through compilations in early November. KYM lists it as still under review.",
+    "world": "TikTok",
+    "heatScore": 0.78,
+    "lifecycle": "peaking",
+    "age": "Gen Z",
+    "tags": [
+      "slang",
+      "curated",
+      "gen-z",
+      "comments",
+      "format"
+    ],
+    "lastSeenAt": "2026-12-07",
+    "peakedAt": "2026-11-08"
+  },
+  {
+    "id": "dec26-w-chews-l-nibbles",
+    "title": "W chews / L nibbles",
+    "summary": "'W chews' = good food; 'L nibbles' = bad food.",
+    "originStory": "On Oct 25, 2026, X user @jbexte posted that they saw someone refer to food as 'W chews', the earliest known use per Know Your Meme. Memes spread on TikTok and Instagram Reels in late October 2026.",
+    "world": "TikTok",
+    "heatScore": 0.72,
+    "lifecycle": "peaking",
+    "age": "Gen Z",
+    "tags": [
+      "slang",
+      "curated",
+      "gen-z",
+      "brainrot",
+      "mini-producer"
+    ],
+    "lastSeenAt": "2026-12-07",
+    "peakedAt": "2026-11-01"
+  },
+  {
+    "id": "dec26-ahh-almost-almost",
+    "title": "Ahh almost almost",
+    "summary": "Sound meme for a near miss or a fail when someone says they're 'putting in the work.'",
+    "originStory": "From Twitch streamer Jynxzi's Nov 6, 2026 Fortnite stream, where he kept failing to get a Pirate Shop Token while saying he was 'putting in the work' while others were 'out partying'. TikTok compilations spread it right away; KYM lists it as still under review.",
+    "world": "Gaming",
+    "heatScore": 0.7,
+    "lifecycle": "rising",
+    "age": "Gen Z",
+    "tags": [
+      "slang",
+      "curated",
+      "twitch",
+      "fortnite",
+      "jynxzi"
+    ],
+    "lastSeenAt": "2026-12-07"
+  },
+  {
+    "id": "dec26-ai-alligator-dance",
+    "title": "AI alligator dance",
+    "summary": "Viral AI clip of two alligators and a crocodile dancing upright — kids copy the moves.",
+    "originStory": "TikTok user @humantix posted the AI video on June 22, 2026; the dance is from London pop group MISSU's 'Bumbum Granada' routine. It resurged in October and November 2026, when a reupload with 'Baldi's Basics'-style audio (Oct 28) became the main version, per Know Your Meme.",
+    "world": "TikTok",
+    "heatScore": 0.7,
+    "lifecycle": "peaking",
+    "age": "Gen Alpha",
+    "tags": [
+      "slang",
+      "curated",
+      "gen-alpha",
+      "ai",
+      "dance"
+    ],
+    "lastSeenAt": "2026-12-07",
+    "peakedAt": "2026-11-10"
+  },
+  {
+    "id": "dec26-jupiter-incident-2011",
+    "title": "Jupiter Incident 2011",
+    "summary": "Fake-lore meme: streamers took a disastrous trip to Jupiter in 2011 and got attacked by alien keys.",
+    "originStory": "Know Your Meme's earliest cited black-box clips are from November 11, 2026, and the Jupiter trip memes spread across TikTok on November 21–22, building on the 'O Algo Keys' and Meximutt memes. KYM readers ranked it among November 2026's top memes.",
+    "world": "TikTok",
+    "heatScore": 0.88,
+    "lifecycle": "peaking",
+    "age": "Gen Alpha",
+    "tags": [
+      "slang",
+      "curated",
+      "gen-alpha",
+      "streamers",
+      "fake-lore"
+    ],
+    "lastSeenAt": "2026-12-07",
+    "peakedAt": "2026-11-24"
+  },
+  {
+    "id": "dec26-quiet-on-the-creek",
+    "title": "Quiet on the creek",
+    "summary": "Keep it on the down-low — don't broadcast what you're up to.",
+    "originStory": "From Saucy Santana's song 'Quiet on the Creek', teased through mid-July 2026 and released July 17. Know Your Meme says many memes read the lyrics literally (people being quiet on a creek) while others hunt for a deeper meaning. Santana told The FADER it could be literal but means whatever you want, tied to sneaking around and staying low-key.",
+    "world": "Music / fandom",
+    "heatScore": 0.66,
+    "lifecycle": "cooling",
+    "age": "Gen Alpha",
+    "tags": [
+      "slang",
+      "curated",
+      "gen-alpha",
+      "saucy-santana"
+    ],
+    "lastSeenAt": "2026-12-07",
+    "peakedAt": "2026-08-15"
+  },
+  {
+    "id": "dec26-i-cant-do-nathan",
+    "title": "I can't do Nathan",
+    "summary": "Joke way to say 'I can't do anything.'",
+    "originStory": "From a Blitzerz Fortnite trolling video uploaded Aug 18, 2026: a kid complaining about 'one million trillion aim assist' says he 'can't do nothing', which sounds like 'Nathan', and Blitzerz asks 'Who's Nathan?' (per Know Your Meme). Google listed it among 2026's most-searched teen slang.",
+    "world": "Gaming",
+    "heatScore": 0.55,
+    "lifecycle": "cooling",
+    "age": "Gen Alpha",
+    "tags": [
+      "slang",
+      "curated",
+      "gen-alpha",
+      "fortnite"
+    ],
+    "lastSeenAt": "2026-12-07",
+    "peakedAt": "2026-09-01"
+  },
+  {
+    "id": "dec26-scuba",
+    "title": "Scuba (dance)",
+    "summary": "A dance (and word) meaning something stinks: pinch your nose and fan the air.",
+    "originStory": "Created by rapper and TikToker Desean Hawk Logan-Russell (h5wk), who posted it Oct 5, 2025 with his song 'Scuba Juke (It Stank)'. It went viral in November 2025 (NFL players were filmed doing it as a celebration) and again in March 2026, per Know Your Meme. Google listed 'scuba' among 2026's most-searched teen slang.",
+    "world": "TikTok",
+    "heatScore": 0.6,
+    "lifecycle": "cooling",
+    "age": "Gen Alpha",
+    "tags": [
+      "slang",
+      "curated",
+      "gen-alpha",
+      "dance"
+    ],
+    "lastSeenAt": "2026-12-07",
+    "peakedAt": "2026-03-15"
+  },
+  {
+    "id": "dec26-unc",
+    "title": "Unc",
+    "summary": "Short for 'uncle' — an older or out-of-touch person, said as a tease; tone can also be affectionate or respectful.",
+    "originStory": "AAVE: 'unc' began in Black communities as a respectful or affectionate name for older male relatives and mentors. In the early 2020s younger people online turned it into a joke about being out of touch.",
+    "world": "Internet culture",
+    "heatScore": 0.8,
+    "lifecycle": "peaking",
+    "age": "Gen Z",
+    "tags": [
+      "slang",
+      "curated",
+      "gen-z",
+      "dictionary-com",
+      "aave"
+    ],
+    "lastSeenAt": "2026-12-07",
+    "peakedAt": "2026-11-27"
+  },
+  {
+    "id": "dec26-maxxing",
+    "title": "Maxxing (-maxxing)",
+    "summary": "Pushing something to the max — add it to almost any word (looksmaxxing, sleepmaxxing, cozymaxxing).",
+    "originStory": "Grew out of gaming's 'min-maxing' and the plain word 'max'; the double-x spelling took off in looksmaxxing forums on Reddit and similar sites before TikTok. Looksmaxxing dates back to at least 2015; searches for maxxing and its spinoffs surged in 2026.",
+    "world": "TikTok",
+    "heatScore": 0.92,
+    "lifecycle": "peaking",
+    "age": "Gen Z",
+    "tags": [
+      "slang",
+      "curated",
+      "word-of-the-year",
+      "dictionary-com",
+      "looksmaxxing"
+    ],
+    "lastSeenAt": "2026-12-07",
+    "peakedAt": "2026-10-25"
+  },
+  {
+    "id": "dec26-slop-slopaganda",
+    "title": "AI slop / slopaganda",
+    "summary": "Low-quality AI-made content (images, videos, text) churned out in bulk.",
+    "originStory": "Merriam-Webster's 2025 Word of the Year (\"low-quality digital content usually produced in quantity by AI\"). The word is much older: it meant unappetizing mush or liquid waste.",
+    "world": "Internet culture",
+    "heatScore": 0.9,
+    "lifecycle": "peaking",
+    "age": "Mixed",
+    "tags": [
+      "slang",
+      "curated",
+      "ai",
+      "word-of-the-year",
+      "oxford"
+    ],
+    "lastSeenAt": "2026-12-07",
+    "peakedAt": "2026-12-01"
+  },
+  {
+    "id": "dec26-clanker",
+    "title": "Clanker",
+    "summary": "A mocking insult for robots and AI chatbots.",
+    "originStory": "From Star Wars: first in the 2005 game Republic Commando, then The Clone Wars, where troops use it for battle droids. It went mainstream online in 2025. Merriam-Webster added it in January 2026.",
+    "world": "Internet culture",
+    "heatScore": 0.75,
+    "lifecycle": "peaking",
+    "age": "Gen Z",
+    "tags": [
+      "slang",
+      "curated",
+      "ai",
+      "star-wars"
+    ],
+    "lastSeenAt": "2026-12-07",
+    "peakedAt": "2026-01-15"
+  },
+  {
+    "id": "dec26-rage-bait",
+    "title": "Rage bait",
+    "summary": "Online posts made on purpose to make you angry so you'll engage.",
+    "originStory": "Oxford's Word of the Year 2025. The earliest use Oxford found was a 2002 Usenet post about drivers; it became internet slang for viral tweets.",
+    "world": "Internet culture",
+    "heatScore": 0.6,
+    "lifecycle": "cooling",
+    "age": "Mixed",
+    "tags": [
+      "slang",
+      "curated",
+      "word-of-the-year",
+      "oxford"
+    ],
+    "lastSeenAt": "2026-12-07",
+    "peakedAt": "2025-12-01"
+  },
+  {
+    "id": "dec26-vibe-coding",
+    "title": "Vibe coding",
+    "summary": "Building an app or site by describing it to an AI instead of writing code yourself.",
+    "originStory": "Popularized in 2025 in AI and developer circles.",
+    "world": "Work / tech",
+    "heatScore": 0.78,
+    "lifecycle": "peaking",
+    "age": "Mixed",
+    "tags": [
+      "slang",
+      "curated",
+      "ai",
+      "collins",
+      "merriam-webster"
+    ],
+    "lastSeenAt": "2026-12-07",
+    "peakedAt": "2026-09-15"
+  },
+  {
+    "id": "dec26-ghost-jobs",
+    "title": "Ghost jobs",
+    "summary": "A job listing a company posts with no plan to actually hire anyone.",
+    "originStory": "Job-hunting talk online; the name says what it is.",
+    "world": "Work / tech",
+    "heatScore": 0.72,
+    "lifecycle": "peaking",
+    "age": "Millennial",
+    "tags": [
+      "slang",
+      "curated",
+      "collins",
+      "job-search"
+    ],
+    "lastSeenAt": "2026-12-07",
+    "peakedAt": "2026-11-03"
+  },
+  {
+    "id": "dec26-microdramas",
+    "title": "Microdramas",
+    "summary": "A melodramatic show made of tiny vertical-video episodes for your phone.",
+    "originStory": "Mobile-first short-drama apps and TikTok-style feeds.",
+    "world": "Internet culture",
+    "heatScore": 0.7,
+    "lifecycle": "rising",
+    "age": "Mixed",
+    "tags": [
+      "slang",
+      "curated",
+      "oxford",
+      "short-form",
+      "streaming"
+    ],
+    "lastSeenAt": "2026-12-07"
+  },
+  {
+    "id": "dec26-system-reindeer",
+    "title": "System reindeer (Rudolph debate)",
+    "summary": "Joke debate: was Rudolph only famous because it happened to be foggy?",
+    "originStory": "Memes about Rudolph getting lucky date to Dec 2023; Instagram's @benlikessports called Rudolph a 'system reindeer' on Dec 10, 2024, and a second wave hit in November–December 2026 (Know Your Meme).",
+    "world": "Internet culture",
+    "heatScore": 0.75,
+    "lifecycle": "rising",
+    "age": "Mixed",
+    "tags": [
+      "slang",
+      "curated",
+      "christmas",
+      "seasonal",
+      "sports-talk"
+    ],
+    "lastSeenAt": "2026-12-07"
+  },
+  {
+    "id": "dec26-jason-duval-apples",
+    "title": "Jason Duval's two apples",
+    "summary": "GTA VI meme: Jason Duval holding an apple in each hand.",
+    "originStory": "Know Your Meme says TikToker @gakidx's video of Jason dancing with an apple in each hand launched it in late November 2026.",
+    "world": "Gaming",
+    "heatScore": 0.78,
+    "lifecycle": "rising",
+    "age": "Gen Z",
+    "tags": [
+      "slang",
+      "curated",
+      "gta-vi",
+      "fan-art"
+    ],
+    "lastSeenAt": "2026-12-07"
+  },
+  {
+    "id": "dec26-snow-leopard-paws",
+    "title": "Snow leopard paws at you",
+    "summary": "Reaction meme: a snow leopard edited with Mei Mei Cat's face, 'paws at you' with a punchline like 'hop online'.",
+    "originStory": "Know Your Meme says the photo is of a snow leopard named Himmel at Ishikawa Zoo in Japan (posted May 25, 2024); in October 2026 someone AI-edited Mei Mei Cat's face onto it and it spread on X and TikTok in late October. It placed third in KYM's November 2026 Meme of the Month vote.",
+    "world": "Internet culture",
+    "heatScore": 0.62,
+    "lifecycle": "cooling",
+    "age": "Gen Z",
+    "tags": [
+      "slang",
+      "curated",
+      "mei-mei",
+      "reaction-image"
+    ],
+    "lastSeenAt": "2026-12-07",
+    "peakedAt": "2026-11-05"
+  },
+  {
+    "id": "dec26-bicep-heart",
+    "title": "Bicep heart / waist heart",
+    "summary": "Trend: make a heart shape using your flexed bicep or your hip.",
+    "originStory": "Spread on TikTok and Instagram Reels in November 2026 as two similar thirst-trap trends, per Know Your Meme's weekly roundup.",
+    "world": "TikTok",
+    "heatScore": 0.7,
+    "lifecycle": "rising",
+    "age": "Gen Z",
+    "tags": [
+      "slang",
+      "curated",
+      "gen-z",
+      "trend"
+    ],
+    "lastSeenAt": "2026-12-07"
+  },
+  {
+    "id": "dec26-i-hate-chess",
+    "title": "I hate chess",
+    "summary": "Meme using the 1972 photo of an exhausted Bobby Fischer, swapping 'chess' for something you hate.",
+    "originStory": "Based on photographer Harry Benson's 1972 photo and a 2005 interview where Fischer said he hated chess for its reliance on memorization. It blew up on TikTok and Reels in late November 2026 (Know Your Meme).",
+    "world": "TikTok",
+    "heatScore": 0.72,
+    "lifecycle": "rising",
+    "age": "Mixed",
+    "tags": [
+      "slang",
+      "curated",
+      "bobby-fischer",
+      "photo-meme"
+    ],
+    "lastSeenAt": "2026-12-07"
+  },
+  {
+    "id": "dec26-one-day-little-viking",
+    "title": "One day little viking",
+    "summary": "An AI-made Viking song about a dad and son that went viral as a meme.",
+    "originStory": "The song comes from AI music act Iron Peak and went viral in late November 2026, per Know Your Meme.",
+    "world": "Music / fandom",
+    "heatScore": 0.6,
+    "lifecycle": "peaking",
+    "age": "Mixed",
+    "tags": [
+      "slang",
+      "curated",
+      "ai",
+      "slop",
+      "iron-peak"
+    ],
+    "lastSeenAt": "2026-12-07",
+    "peakedAt": "2026-11-28"
+  },
+  {
+    "id": "dec26-fahh",
+    "title": "Fahh",
+    "summary": "A loud, cracking shout used when something goes wrong in a funny way.",
+    "originStory": "Sound from Twitch streamer and TikToker Taileons (@premiumtai), recorded in 2024. Know Your Meme says it appears to come from him saying a swear word in an exaggerated way, and the sound went viral on TikTok in August–September 2025; the spelling varies.",
+    "world": "TikTok",
+    "heatScore": 0.55,
+    "lifecycle": "cooling",
+    "age": "Gen Alpha",
+    "tags": [
+      "slang",
+      "curated",
+      "gen-alpha",
+      "sound"
+    ],
+    "lastSeenAt": "2026-12-07",
+    "peakedAt": "2025-09-15"
+  },
+  {
+    "id": "dec26-tweenslop",
+    "title": "Tweenslop",
+    "summary": "Low-effort, chaotic animation edits where a cutout is stretched, spun and bounced to funk music.",
+    "originStory": "Spread on TikTok in 2026; Know Your Meme lists it under its Tweening/Inbetweening entry (which links it to the earlier 'Invincible wobble' edits from March–April 2026).",
+    "world": "TikTok",
+    "heatScore": 0.62,
+    "lifecycle": "rising",
+    "age": "Gen Alpha",
+    "tags": [
+      "slang",
+      "curated",
+      "gen-alpha",
+      "edits",
+      "phonk"
+    ],
+    "lastSeenAt": "2026-12-07"
+  },
+  {
+    "id": "dec26-lowkenuinely",
+    "title": "Lowkenuinely",
+    "summary": "Casual 'honestly / sincerely' — lowkey + genuinely.",
+    "originStory": "First seen on TikTok in November 2025 (earliest known: @cammmmmm22's caption on a meme about fitness influencer Ashton Hall), per Dictionary.com; it grew through 2026.",
+    "world": "TikTok",
+    "heatScore": 0.6,
+    "lifecycle": "peaking",
+    "age": "Gen Alpha",
+    "tags": [
+      "slang",
+      "curated",
+      "gen-alpha",
+      "dictionary-com"
+    ],
+    "lastSeenAt": "2026-12-07",
+    "peakedAt": "2026-05-13"
+  },
+  {
+    "id": "dec26-larp",
+    "title": "Larp / larping",
+    "summary": "Faking an identity or lifestyle to look cool — a poser.",
+    "originStory": "From 'live action role play'. Mental Floss says it began in gaming communities for role-playing characters and became a general put-down. Google listed it among 2026's most-searched teen slang (NY Post, Mental Floss).",
+    "world": "Internet culture",
+    "heatScore": 0.7,
+    "lifecycle": "peaking",
+    "age": "Gen Z",
+    "tags": [
+      "slang",
+      "curated",
+      "gen-z",
+      "google-searches"
+    ],
+    "lastSeenAt": "2026-12-07",
+    "peakedAt": "2026-09-20"
+  },
+  {
+    "id": "dec26-pirate-shop-token",
+    "title": "Pirate Shop Token (Fortnite)",
+    "summary": "Ultra-rare Fortnite chest drop that unlocks free Item Shop buys for weeks.",
+    "originStory": "Added in Fortnite's November 2026 season (Know Your Meme, Nov 13). Streamer Jynxzi's failed hunt created the 'Ahh almost almost' meme.",
+    "world": "Gaming",
+    "heatScore": 0.6,
+    "lifecycle": "peaking",
+    "age": "Gen Z",
+    "tags": [
+      "slang",
+      "curated",
+      "fortnite",
+      "chests"
+    ],
+    "lastSeenAt": "2026-12-07",
+    "peakedAt": "2026-11-13"
+  },
+  {
+    "id": "dec26-whimsy",
+    "title": "Whimsy / WhimZ",
+    "summary": "A hopeful trend of being playful and silly — bright colors, crafts, childlike wonder.",
+    "originStory": "Named in the BBC's Nov 27, 2026 list of ten slang words defining the year; the example was e-bike jousting events in London in October.",
+    "world": "TikTok",
+    "heatScore": 0.6,
+    "lifecycle": "rising",
+    "age": "Gen Z",
+    "tags": [
+      "slang",
+      "curated",
+      "bbc",
+      "gen-z",
+      "cottagecore"
+    ],
+    "lastSeenAt": "2026-12-07"
+  },
+  {
+    "id": "dec26-chopped",
+    "title": "Chopped",
+    "summary": "Slang for unattractive or uncool — a put-down about looks or status.",
+    "originStory": "Dictionary.com says it caught on with young people after the 2024 'Chopped Chin' meme (which was based on a real person and was criticized as rude), but believes it circulated in AAVE long before.",
+    "world": "TikTok",
+    "heatScore": 0.7,
+    "lifecycle": "peaking",
+    "age": "Gen Z",
+    "tags": [
+      "slang",
+      "curated",
+      "gen-z",
+      "looks",
+      "dictionary-com"
+    ],
+    "lastSeenAt": "2026-12-07",
+    "peakedAt": "2026-09-20"
   }
 ]
