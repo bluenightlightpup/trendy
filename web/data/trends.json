@@ -16,7 +16,13 @@
       "tiktok"
     ],
     "lastSeenAt": "2026-12-07",
-    "peakedAt": "2026-11-03"
+    "peakedAt": "2026-11-03",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "mogging",
+      "views7d": 75,
+      "weekOverWeek": 1.0
+    }
   },
   {
     "id": "dec26-maxxing",
@@ -43,7 +49,7 @@
     "summary": "Doing something cool on purpose to collect social points.",
     "originStory": "Gaming/stream slang for stacking intangible 'aura' — now used on TikTok whenever someone flexes quietly for the clip.",
     "world": "TikTok",
-    "heatScore": 0.9,
+    "heatScore": 0.89,
     "lifecycle": "peaking",
     "age": "Gen Z",
     "tags": [
@@ -54,7 +60,13 @@
       "radar"
     ],
     "lastSeenAt": "2026-11-27",
-    "peakedAt": "2026-11-27"
+    "peakedAt": "2026-11-27",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "aura farming",
+      "views7d": 77,
+      "weekOverWeek": 0.9
+    }
   },
   {
     "id": "tt-glazing",
@@ -79,7 +91,7 @@
     "summary": "The sound of fast, controlled breathing when you sprint or throw punches — also 'going all out' or running away.",
     "originStory": "Know Your Meme says it started gaining traction in early 2026 (one early X post was Feb 8, 2026, a shadowboxing GIF captioned 'huss huss huss'). It spread via Huss Valley memes (TikTok, July 1), Fastest Hussers (August), 'While They Are Out Partying' (October) and the Roblox 'Huss Huss Huss / In This Town' video by @larpniverse (November). Exact origin is unclear.",
     "world": "TikTok",
-    "heatScore": 0.9,
+    "heatScore": 0.89,
     "lifecycle": "rising",
     "age": "Gen Alpha",
     "tags": [
@@ -89,7 +101,13 @@
       "roblox",
       "brainrot"
     ],
-    "lastSeenAt": "2026-12-07"
+    "lastSeenAt": "2026-12-07",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "huss",
+      "views7d": 230,
+      "weekOverWeek": 0.8
+    }
   },
   {
     "id": "dec26-slop-slopaganda",
@@ -134,7 +152,7 @@
     "summary": "Losing it — spiraling or going off after holding it in.",
     "originStory": "AAVE that TikTok mainstreamed. ‘Don’t crash out’ is a vibe-check; describes the moment, not a diagnosis.",
     "world": "TikTok",
-    "heatScore": 0.88,
+    "heatScore": 0.89,
     "lifecycle": "peaking",
     "age": "Gen Z",
     "tags": [
@@ -143,7 +161,13 @@
       "tiktok"
     ],
     "lastSeenAt": "2026-09-15",
-    "peakedAt": "2026-09-15"
+    "peakedAt": "2026-09-15",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "crash out",
+      "views7d": 170,
+      "weekOverWeek": 1.1
+    }
   },
   {
     "id": "tt-brainrot",
@@ -176,7 +200,13 @@
       "seed",
       "radar"
     ],
-    "lastSeenAt": "2026-09-08"
+    "lastSeenAt": "2026-09-08",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "situationship",
+      "views7d": 120,
+      "weekOverWeek": 0.9
+    }
   },
   {
     "id": "dec26-jupiter-incident-2011",
@@ -203,7 +233,7 @@
     "summary": "TikTok/internet slang for top-dog / “best” / dominant energy — not mainly the Greek letter.",
     "originStory": "Borrowed from pop “alpha male” hierarchy talk, then memed hard on TikTok as a flex or joke about who’s elite. If someone says “she’s alpha,” they mean status/confidence vibe.",
     "world": "TikTok",
-    "heatScore": 0.87,
+    "heatScore": 0.85,
     "lifecycle": "peaking",
     "age": "Gen Z",
     "tags": [
@@ -212,7 +242,13 @@
       "status",
       "sigma"
     ],
-    "lastSeenAt": "2026-09-10"
+    "lastSeenAt": "2026-09-10",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "alpha",
+      "views7d": 89,
+      "weekOverWeek": 0.8
+    }
   },
   {
     "id": "t05",
@@ -220,7 +256,7 @@
     "summary": "Gaming roast: the problem isn't the game — it's you.",
     "originStory": "Born in competitive gaming chats as a deadpan dismissal of complaints. Migrated to general internet as playful (or petty) roast.",
     "world": "Gaming",
-    "heatScore": 0.87,
+    "heatScore": 0.88,
     "lifecycle": "peaking",
     "age": "Gen Z",
     "tags": [
@@ -230,7 +266,13 @@
       "seed",
       "radar"
     ],
-    "lastSeenAt": "2026-09-10"
+    "lastSeenAt": "2026-09-10",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "skill issue",
+      "views7d": 59,
+      "weekOverWeek": 1.1
+    }
   },
   {
     "id": "tt-mewing",
@@ -255,7 +297,7 @@
     "summary": "Charisma as a verb and a noun — especially flirtation game.",
     "originStory": "Short for charisma, popularized by streamer Kai Cenat and Gen Z slang. Oxford named it Word of the Year in 2023.",
     "world": "Internet culture",
-    "heatScore": 0.84,
+    "heatScore": 0.83,
     "lifecycle": "peaking",
     "age": "Gen Z",
     "tags": [
@@ -265,7 +307,13 @@
       "seed",
       "radar"
     ],
-    "lastSeenAt": "2026-09-08"
+    "lastSeenAt": "2026-09-08",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "rizz",
+      "views7d": 220,
+      "weekOverWeek": 0.9
+    }
   },
   {
     "id": "dt-soft-launch",
@@ -367,7 +415,13 @@
       "radar"
     ],
     "lastSeenAt": "2026-09-01",
-    "age": "Mixed"
+    "age": "Mixed",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "stan",
+      "views7d": 260,
+      "weekOverWeek": 0.8
+    }
   },
   {
     "id": "mu-bias",
@@ -383,7 +437,13 @@
       "seed",
       "radar"
     ],
-    "age": "Gen Z"
+    "age": "Gen Z",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "bias",
+      "views7d": 120,
+      "weekOverWeek": 1.0
+    }
   },
   {
     "id": "dec26-while-they-are-out-partying",
@@ -418,7 +478,13 @@
       "seed",
       "radar"
     ],
-    "age": "Mixed"
+    "age": "Mixed",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "bag",
+      "views7d": 220,
+      "weekOverWeek": 1.0
+    }
   },
   {
     "id": "dt-talking-stage",
@@ -497,7 +563,13 @@
       "aave"
     ],
     "lastSeenAt": "2026-12-07",
-    "peakedAt": "2026-11-27"
+    "peakedAt": "2026-11-27",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "unc",
+      "views7d": 170,
+      "weekOverWeek": 0.9
+    }
   },
   {
     "id": "dt-green-flag",
@@ -528,7 +600,13 @@
       "tiktok"
     ],
     "lastSeenAt": "2026-08-15",
-    "age": "Gen Z"
+    "age": "Gen Z",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "edging",
+      "views7d": 52,
+      "weekOverWeek": 0.9
+    }
   },
   {
     "id": "ic-no-cap",
@@ -614,7 +692,7 @@
     "summary": "Building an app or site by describing it to an AI instead of writing code yourself.",
     "originStory": "Popularized in 2025 in AI and developer circles.",
     "world": "Work / tech",
-    "heatScore": 0.78,
+    "heatScore": 0.75,
     "lifecycle": "peaking",
     "age": "Mixed",
     "tags": [
@@ -625,7 +703,13 @@
       "merriam-webster"
     ],
     "lastSeenAt": "2026-12-07",
-    "peakedAt": "2026-09-15"
+    "peakedAt": "2026-09-15",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "vibe coding",
+      "views7d": 82,
+      "weekOverWeek": 0.6
+    }
   },
   {
     "id": "dec26-jason-duval-apples",
@@ -717,7 +801,13 @@
       "star-wars"
     ],
     "lastSeenAt": "2026-12-07",
-    "peakedAt": "2026-01-15"
+    "peakedAt": "2026-01-15",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "clanker",
+      "views7d": 220,
+      "weekOverWeek": 1.1
+    }
   },
   {
     "id": "dec26-system-reindeer",
@@ -763,7 +853,13 @@
     "tags": [
       "sports",
       "meme"
-    ]
+    ],
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "cooked",
+      "views7d": 110,
+      "weekOverWeek": 1.1
+    }
   },
   {
     "id": "wk-async",
@@ -813,13 +909,19 @@
     "summary": "Wanting two people together (fictional or real).",
     "originStory": "Fandom verb/noun. Keep it respectful — Trendy explains the slang, not the parasocial spiral.",
     "world": "Music / fandom",
-    "heatScore": 0.73,
+    "heatScore": 0.74,
     "lifecycle": "peaking",
     "tags": [
       "fandom",
       "shipping"
     ],
-    "age": "Mixed"
+    "age": "Mixed",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "ship",
+      "views7d": 310,
+      "weekOverWeek": 1.2
+    }
   },
   {
     "id": "mn-bullish",
@@ -841,7 +943,7 @@
     "summary": "Gen Alpha / TikTok brainrot catchphrase — yelled for the bit, not a literal code.",
     "originStory": "Exploded via TikTok sounds (notably Skrilla’s “Doot Doot (6 7)”) and hallway/copycat energy. Meaning is intentionally fuzzy: the meme is participating in the noise. Dictionary.com made it the 2025 Word of the Year and Lake Superior State University put it first on its 2026 Banished Words list, so it has passed peak and now lives mostly with younger kids.",
     "world": "TikTok",
-    "heatScore": 0.72,
+    "heatScore": 0.71,
     "lifecycle": "cooling",
     "age": "Gen Alpha",
     "tags": [
@@ -856,7 +958,13 @@
       "radar"
     ],
     "lastSeenAt": "2026-12-07",
-    "peakedAt": "2025-12-01"
+    "peakedAt": "2025-12-01",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "67",
+      "views7d": 150,
+      "weekOverWeek": 0.8
+    }
   },
   {
     "id": "gm-sweat",
@@ -878,13 +986,19 @@
     "summary": "A warning sign in dating behavior.",
     "originStory": "Everyday metaphor that dating content turned into a checklist language.",
     "world": "Dating",
-    "heatScore": 0.72,
+    "heatScore": 0.71,
     "lifecycle": "peaking",
     "tags": [
       "dating",
       "flags"
     ],
-    "age": "Mixed"
+    "age": "Mixed",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "red flag",
+      "views7d": 51,
+      "weekOverWeek": 0.8
+    }
   },
   {
     "id": "wk-circle-back",
@@ -1000,7 +1114,13 @@
       "campus",
       "boundaries"
     ],
-    "age": "Gen Z"
+    "age": "Gen Z",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "pass",
+      "views7d": 260,
+      "weekOverWeek": 0.9
+    }
   },
   {
     "id": "mu-bias-wrecker",
@@ -1044,7 +1164,13 @@
       "seed",
       "radar"
     ],
-    "age": "Mixed"
+    "age": "Mixed",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "clutch",
+      "views7d": 120,
+      "weekOverWeek": 1.0
+    }
   },
   {
     "id": "dt-rizzless",
@@ -1102,7 +1228,13 @@
     ],
     "age": "Gen Z",
     "peakedAt": "2026-09-15",
-    "lastSeenAt": "2026-09-15"
+    "lastSeenAt": "2026-09-15",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "copium",
+      "views7d": 130,
+      "weekOverWeek": 1.1
+    }
   },
   {
     "id": "dec26-ahh-almost-almost",
@@ -1139,7 +1271,13 @@
       "dance"
     ],
     "lastSeenAt": "2026-12-07",
-    "peakedAt": "2026-11-10"
+    "peakedAt": "2026-11-10",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "dance",
+      "views7d": 220,
+      "weekOverWeek": 1.1
+    }
   },
   {
     "id": "dec26-microdramas",
@@ -1182,7 +1320,7 @@
     "summary": "Faking an identity or lifestyle to look cool — a poser.",
     "originStory": "From 'live action role play'. Mental Floss says it began in gaming communities for role-playing characters and became a general put-down. Google listed it among 2026's most-searched teen slang (NY Post, Mental Floss).",
     "world": "Internet culture",
-    "heatScore": 0.7,
+    "heatScore": 0.71,
     "lifecycle": "peaking",
     "age": "Gen Z",
     "tags": [
@@ -1192,7 +1330,13 @@
       "google-searches"
     ],
     "lastSeenAt": "2026-12-07",
-    "peakedAt": "2026-09-20"
+    "peakedAt": "2026-09-20",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "larp",
+      "views7d": 190,
+      "weekOverWeek": 1.2
+    }
   },
   {
     "id": "dec26-chopped",
@@ -1200,7 +1344,7 @@
     "summary": "Slang for unattractive or uncool — a put-down about looks or status.",
     "originStory": "Dictionary.com says it caught on with young people after the 2024 'Chopped Chin' meme (which was based on a real person and was criticized as rude), but believes it circulated in AAVE long before.",
     "world": "TikTok",
-    "heatScore": 0.7,
+    "heatScore": 0.69,
     "lifecycle": "peaking",
     "age": "Gen Z",
     "tags": [
@@ -1211,7 +1355,13 @@
       "dictionary-com"
     ],
     "lastSeenAt": "2026-12-07",
-    "peakedAt": "2026-09-20"
+    "peakedAt": "2026-09-20",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "chopped",
+      "views7d": 79,
+      "weekOverWeek": 0.9
+    }
   },
   {
     "id": "tt-beige-flag",
@@ -1266,13 +1416,19 @@
     "summary": "Coordinated plays to boost charts.",
     "originStory": "Fandom labor: playlists, multiple devices, and chart rules discourse.",
     "world": "Music / fandom",
-    "heatScore": 0.69,
+    "heatScore": 0.7,
     "lifecycle": "peaking",
     "tags": [
       "fandom",
       "charts"
     ],
-    "age": "Gen Z"
+    "age": "Gen Z",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "stream",
+      "views7d": 170,
+      "weekOverWeek": 1.1
+    }
   },
   {
     "id": "mn-rug-pull",
@@ -1348,7 +1504,13 @@
       "seed",
       "radar"
     ],
-    "age": "Millennial"
+    "age": "Millennial",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "LGTM",
+      "views7d": 130,
+      "weekOverWeek": 0.9
+    }
   },
   {
     "id": "dt-orbiting",
@@ -1413,13 +1575,19 @@
     "summary": "Emotionally off after losses — play gets worse.",
     "originStory": "Poker → gaming: tilted players make bad decisions. Advice is usually take a break.",
     "world": "Gaming",
-    "heatScore": 0.66,
+    "heatScore": 0.7,
     "lifecycle": "peaking",
     "tags": [
       "gaming",
       "emotion"
     ],
-    "age": "Mixed"
+    "age": "Mixed",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "tilted",
+      "views7d": 59,
+      "weekOverWeek": 2.0
+    }
   },
   {
     "id": "sc-curve",
@@ -1521,7 +1689,13 @@
       "gaming",
       "balance"
     ],
-    "age": "Mixed"
+    "age": "Mixed",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "nerf",
+      "views7d": 96,
+      "weekOverWeek": 1.0
+    }
   },
   {
     "id": "sc-dead-week",
@@ -1664,13 +1838,19 @@
     "summary": "When something gets stronger.",
     "originStory": "Opposite of nerf. Also jokingly used for coffee, sleep, or a new haircut.",
     "world": "Gaming",
-    "heatScore": 0.61,
+    "heatScore": 0.6,
     "lifecycle": "peaking",
     "tags": [
       "gaming",
       "balance"
     ],
-    "age": "Mixed"
+    "age": "Mixed",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "buff",
+      "views7d": 95,
+      "weekOverWeek": 0.9
+    }
   },
   {
     "id": "dt-love-bombing",
@@ -1706,13 +1886,19 @@
     "summary": "Opening / ending songs for anime & shows.",
     "originStory": "Anime music fandom shorthand that spilled into general 'this slap' talk.",
     "world": "Music / fandom",
-    "heatScore": 0.61,
+    "heatScore": 0.6,
     "lifecycle": "peaking",
     "tags": [
       "fandom",
       "anime"
     ],
-    "age": "Mixed"
+    "age": "Mixed",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "op",
+      "views7d": 140,
+      "weekOverWeek": 0.8
+    }
   },
   {
     "id": "ic-cringe",
@@ -1726,7 +1912,13 @@
       "reaction",
       "meme"
     ],
-    "age": "Mixed"
+    "age": "Mixed",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "cringe",
+      "views7d": 180,
+      "weekOverWeek": 1.0
+    }
   },
   {
     "id": "sc-commuter",
@@ -1818,7 +2010,7 @@
     "summary": "Casual 'honestly / sincerely' — lowkey + genuinely.",
     "originStory": "First seen on TikTok in November 2025 (earliest known: @cammmmmm22's caption on a meme about fitness influencer Ashton Hall), per Dictionary.com; it grew through 2026.",
     "world": "TikTok",
-    "heatScore": 0.6,
+    "heatScore": 0.59,
     "lifecycle": "peaking",
     "age": "Gen Alpha",
     "tags": [
@@ -1828,7 +2020,13 @@
       "dictionary-com"
     ],
     "lastSeenAt": "2026-12-07",
-    "peakedAt": "2026-05-13"
+    "peakedAt": "2026-05-13",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "lowkenuinely",
+      "views7d": 150,
+      "weekOverWeek": 0.8
+    }
   },
   {
     "id": "dec26-pirate-shop-token",
@@ -1864,7 +2062,13 @@
       "gen-z",
       "cottagecore"
     ],
-    "lastSeenAt": "2026-12-07"
+    "lastSeenAt": "2026-12-07",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "whimsy",
+      "views7d": 160,
+      "weekOverWeek": 1.1
+    }
   },
   {
     "id": "gm-diff",
@@ -2050,7 +2254,13 @@
       "tech",
       "meme"
     ],
-    "age": "Gen X+"
+    "age": "Gen X+",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "bikeshedding",
+      "views7d": 220,
+      "weekOverWeek": 0.8
+    }
   },
   {
     "id": "dt-benching",
@@ -2295,7 +2505,13 @@
     ],
     "peakedAt": "2022-06-01",
     "lastSeenAt": "2026-01-01",
-    "age": "Gen Z"
+    "age": "Gen Z",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "based",
+      "views7d": 190,
+      "weekOverWeek": 1.0
+    }
   },
   {
     "id": "t12",
@@ -2355,7 +2571,13 @@
       "tiktok"
     ],
     "peakedAt": "2023-08-01",
-    "lastSeenAt": "2026-06-01"
+    "lastSeenAt": "2026-06-01",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "sigma",
+      "views7d": 89,
+      "weekOverWeek": 1.0
+    }
   },
   {
     "id": "ab-hmu",
@@ -2422,13 +2644,19 @@
     "summary": "Did something exceptionally well.",
     "originStory": "Praise slang that crossed into broader TikTok compliments. Use it sincerely — it's celebration, not homework.",
     "world": "TikTok",
-    "heatScore": 0.48,
+    "heatScore": 0.5,
     "lifecycle": "cooling",
     "tags": [
       "slang",
       "praise"
     ],
-    "age": "Gen Z"
+    "age": "Gen Z",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "ate",
+      "views7d": 200,
+      "weekOverWeek": 1.4
+    }
   },
   {
     "id": "t10",
@@ -2436,14 +2664,20 @@
     "summary": "Good game — or the toxic cousin that gloats after a win.",
     "originStory": "'GG' is polite end-of-match etiquette. 'GG EZ' twists it into a taunt. Many communities auto-mute EZ spam.",
     "world": "Gaming",
-    "heatScore": 0.48,
+    "heatScore": 0.5,
     "lifecycle": "cooling",
     "tags": [
       "gaming",
       "etiquette",
       "abbrev"
     ],
-    "age": "Mixed"
+    "age": "Mixed",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "gg",
+      "views7d": 61,
+      "weekOverWeek": 1.4
+    }
   },
   {
     "id": "sc-all-nighter",
@@ -2518,7 +2752,13 @@
     ],
     "peakedAt": "2021-09-01",
     "lastSeenAt": "2025-12-01",
-    "age": "Gen Z"
+    "age": "Gen Z",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "ratio",
+      "views7d": 280,
+      "weekOverWeek": 1.0
+    }
   },
   {
     "id": "sp-dud",
@@ -2551,7 +2791,13 @@
       "tiktok"
     ],
     "peakedAt": "2024-03-10",
-    "lastSeenAt": "2025-09-01"
+    "lastSeenAt": "2025-09-01",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "gyatt",
+      "views7d": 110,
+      "weekOverWeek": 1.0
+    }
   },
   {
     "id": "ab-tbh",
@@ -2615,7 +2861,13 @@
       "tiktok"
     ],
     "updated_at": "2026-09-14T21:47:42Z",
-    "age": "Gen Z"
+    "age": "Gen Z",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "nah",
+      "views7d": 150,
+      "weekOverWeek": 1.0
+    }
   },
   {
     "id": "ic-goofy-ahh",
@@ -2695,7 +2947,13 @@
     ],
     "peakedAt": "2023-11-01",
     "lastSeenAt": "2025-04-01",
-    "age": "Gen Z"
+    "age": "Gen Z",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "live",
+      "views7d": 290,
+      "weekOverWeek": 1.0
+    }
   },
   {
     "id": "ab-imo",
@@ -2709,7 +2967,13 @@
       "abbrev",
       "classic"
     ],
-    "age": "Millennial"
+    "age": "Millennial",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "imo",
+      "views7d": 60,
+      "weekOverWeek": 1.0
+    }
   },
   {
     "id": "t01",
@@ -2762,7 +3026,13 @@
       "youtube"
     ],
     "peakedAt": "2024-02-15",
-    "lastSeenAt": "2025-06-01"
+    "lastSeenAt": "2025-06-01",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "skibidi",
+      "views7d": 210,
+      "weekOverWeek": 1.1
+    }
   },
   {
     "id": "ab-smh",

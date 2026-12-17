@@ -1,15 +1,53 @@
 {
-  "timestamp": "2026-12-17T12:26:01Z",
-  "signals": 20,
+  "version": 2,
+  "timestamp": "2026-12-17T16:09:12Z",
+  "signals": 246,
+  "requests": 291,
   "adapters": [
+    {
+      "source": "google_trends",
+      "mode": "live",
+      "ok": true,
+      "skipped": false,
+      "signal_count": 10,
+      "error": null,
+      "notes": null
+    },
+    {
+      "source": "wiktionary_pageviews",
+      "mode": "live",
+      "ok": true,
+      "skipped": false,
+      "signal_count": 130,
+      "error": "sp-dud: HTTP 429",
+      "notes": "248 requests so far; 1 errors"
+    },
+    {
+      "source": "wiktionary_new",
+      "mode": "live",
+      "ok": true,
+      "skipped": false,
+      "signal_count": 100,
+      "error": null,
+      "notes": null
+    },
+    {
+      "source": "knowyourmeme",
+      "mode": "live",
+      "ok": true,
+      "skipped": false,
+      "signal_count": 16,
+      "error": null,
+      "notes": null
+    },
     {
       "source": "mock_seed",
       "mode": "seed",
       "ok": true,
-      "skipped": false,
-      "signal_count": 20,
+      "skipped": true,
+      "signal_count": 0,
       "error": null,
-      "notes": null
+      "notes": "disabled in config"
     },
     {
       "source": "reddit",
@@ -17,7 +55,7 @@
       "ok": false,
       "skipped": false,
       "signal_count": 0,
-      "error": "r/OutOfTheLoop@https://api.reddit.com: HTTP 403; r/explainlikeimfive@https://api.reddit.com: HTTP 403; r/NoStupidQuestions@https://api.reddit.com: HTTP 403; r/tiktokcringe@https://api.reddit.com: HTTP 403; r/internet_culture@https://api.reddit.com: HTTP 403; r/gaming@https://api.reddit.com: HTTP 403; r/college@https://api.reddit.com: HTTP 403; r/sports@https://api.reddit.com: HTTP 403",
+      "error": "r/OutOfTheLoop@https://api.reddit.com: HTTP 403; r/NoStupidQuestions@https://api.reddit.com: HTTP 403; r/internet_culture@https://api.reddit.com: HTTP 403",
       "notes": null
     },
     {
@@ -59,16 +97,37 @@
   ],
   "trends": {
     "added": 0,
-    "updated": 0,
-    "total": 181
+    "updated": 19,
+    "lifecycleChanged": 0,
+    "withSignal": 45,
+    "pinned": 0,
+    "total": 181,
+    "rising": [],
+    "cooling": [],
+    "validationProblems": []
   },
   "slang": {
     "added": 0,
     "updated": 0,
-    "total": 244
+    "total": 244,
+    "note": "read-only: new words go to the review queue, never straight into slang.json"
   },
+  "candidates": {
+    "total": 30,
+    "new": 30,
+    "dropped": {
+      "unsafe": 10,
+      "known": 2,
+      "shape": 34
+    }
+  },
+  "changed": {
+    "trends": true,
+    "candidates": true
+  },
+  "cacheVersion": 23,
   "paths": {
     "trends": "web/data/trends.json",
-    "slang": "web/data/slang.json"
+    "candidates": "radar/out/CANDIDATES.md"
   }
 }
