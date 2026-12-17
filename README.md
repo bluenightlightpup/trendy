@@ -114,6 +114,10 @@ trendy serve --host 0.0.0.0           # then enter URL + token in the PWA's You 
 
 The proxy binds `127.0.0.1` by default. It refuses to listen on a non-loopback address without `TRENDY_PROXY_TOKEN`, checks `Authorization: Bearer <token>`, and only allows CORS from localhost and private-LAN origins (add more with `--allow-origin`). It's meant for personal or trusted-LAN use only. See [`docs/live-decode.md`](docs/live-decode.md) and [`docs/community-lexicon.md`](docs/community-lexicon.md) (suggest → consensus).
 
+### Trendy Daily (quiz + streaks)
+
+A Wordle-style daily hook in the PWA: five quick questions, the same for everyone each day, starting with the word of the day. Answers lock as you go. You get instant feedback, a streak, stats and a one-tap emoji result to share (`Trendy Daily #351 · 4/5 🟩🟩🟥🟩🟩 🔥 3-day streak`). It's offline and stored on the device only. Open it from the card on Home, or with `app/?daily`. Spec: [`docs/daily-quiz.md`](docs/daily-quiz.md).
+
 ### Word of the day
 
 Every day Trendy picks one curated slang word and shows what it means, where it comes from, who says it and an example. It's on top of Home in the PWA and the iOS app, on the website, from `trendy word` and from the MCP tool `word_of_the_day`. Every surface picks the same word for a given local date, offline, with no server: a seeded shuffle of the eligible lexicon that shows each word once per cycle. Spec, eligibility rules and overrides: [`docs/word-of-the-day.md`](docs/word-of-the-day.md).

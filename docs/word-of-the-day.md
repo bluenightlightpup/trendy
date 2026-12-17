@@ -10,6 +10,7 @@ The word is the same on every surface for a given **local calendar date**. It wo
 | Website | "Word of the day" section under the hero, computed in the browser from `app/data/slang.json` | `web/wotd.js` (served as `app/wotd.js`), [`site/site.js`](../site/site.js) |
 | CLI | `trendy word [--date YYYY-MM-DD] [--json]` (alias `trendy wotd`) | [`cli/wotd.py`](../cli/wotd.py), [`cli/trendy.py`](../cli/trendy.py) |
 | MCP | Read-only tool `word_of_the_day` with optional `date` | [`cli/mcp_server.py`](../cli/mcp_server.py) |
+| Daily quiz | "Trendy Daily" card under the word on Home: 5 questions, question 1 is today's word. See [daily-quiz.md](daily-quiz.md) | [`web/quiz.js`](../web/quiz.js) |
 | iOS | Card on top of Home → detail view with ShareLink. Toggle: You → Daily word | [`App/Core/WordOfTheDay.swift`](../App/Core/WordOfTheDay.swift), [`App/Features/Home/WordOfTheDayCard.swift`](../App/Features/Home/WordOfTheDayCard.swift) |
 
 ## Algorithm

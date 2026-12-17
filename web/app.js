@@ -26,6 +26,7 @@
 
   const Saved = () => globalThis.TrendySaved;
   const WOTD = () => globalThis.TrendyWOTD;
+  const Quiz = () => globalThis.TrendyQuiz;
 
   const state = {
     trends: [],
@@ -45,6 +46,11 @@
     savedWords: [],
     wordDate: null,
     wordFrom: "home",
+    quizStore: { v: 1, days: {} },
+    quizCache: null,
+    quizDate: null,
+    quizFrom: "home",
+    quizReveal: null,
   };
 
   const $ = (sel, root = document) => root.querySelector(sel);
@@ -570,6 +576,338 @@
     return false;
   }
 
+// ---- Trendy Daily quiz (puzzle + streak logic in quiz.js) ----
+
+  const PRAISE = ["Nailed it", "Ate that", "W answer", "No cap, correct", "Big brain"];
+  const OOPS = ["Not quite", "Close, but no", "L, but now you know", "Plot twist: nope", "Not this time"];
+  const SCORE_LINES = [
+    "Rough one. Tomorrow’s a fresh start.",
+    "Room to grow, and that’s what Trendy’s for.",
+    "Getting there. Your fluency is loading…",
+    "Solid. You’re keeping up with the timeline.",
+    "So close to perfect.",
+    "Perfect score. You’re fluent. ✦",
+  ];
+
+  function quizFor(date) {
+    const Q = Quiz();
+    const W = WOTD();
+    if (!Q || !W || !state.slang || !date) return null;
+    const c = state.quizCache;
+    if (c && c.date === date && c.slang === state.slang && c.overrides === state.wotdOverrides) return c.quiz;
+    if (!state.wotdPool) state.wotdPool = W.buildPool(state.slang);
+    let quiz = null;
+    try {
+      quiz = Q.quizForDate(state.slang, date, { pool: state.wotdPool, overrides: state.wotdOverrides });
+    } catch {
+      quiz = null;
+    }
+    state.quizCache = { date, slang: state.slang, overrides: state.wotdOverrides, quiz };
+    return quiz;
+  }
+
+  function quizDotsHtml(total, results, current) {
+    let html = "";
+    for (let i = 0; i < total; i++) {
+      const cls = i < results.length ? (results[i] ? " is-right" : " is-wrong") : i === current ? " is-current" : "";
+      html += `<span class="quiz-dot${cls}"></span>`;
+    }
+    return `<span class="quiz-dots" aria-hidden="true">${html}</span>`;
+  }
+
+  function streakBadgeHtml(n) {
+    if (!n) return "";
+    return `<span class="quiz-streak" title="${n}-day streak" aria-label="${n}-day streak"><span aria-hidden="true">🔥</span> ${n}</span>`;
+  }
+
+  function renderQuizCard() {
+    const slot = $("#quiz-slot");
+    if (!slot) return;
+    const Q = Quiz();
+    const W = WOTD();
+    const today = W ? W.localDateString() : null;
+    const quiz = quizFor(today);
+    if (!quiz) {
+      slot.innerHTML = "";
+      slot.hidden = true;
+      return;
+    }
+    const day = Q.dayOf(state.quizStore, today);
+    const results = day ? day.results : [];
+    const total = quiz.questions.length;
+    const done = !!(day && day.done);
+    const score = results.filter(Boolean).length;
+    const streak = Q.currentStreak(state.quizStore, today);
+    const title = done ? (score === total ? "Perfect today. Flex it." : "Done for today.") : "How fluent are you today?";
+    const status = done
+      ? `You got ${score}/${total}. New quiz at midnight.`
+      : results.length
+        ? `Keep going: ${results.length}/${total} answered`
+        : streak
+          ? `5 quick questions. Keep your ${streak}-day streak alive.`
+          : "5 quick questions, about a minute. Starts with today’s word.";
+    const cta = done ? "See your result" : results.length ? "Continue" : "Play today’s quiz";
+    slot.hidden = false;
+    slot.dataset.date = today;
+    slot.innerHTML = `
+      <article class="quiz-card${done ? " is-done" : ""}" aria-labelledby="quiz-card-title">
+        <button type="button" class="quiz-card-body" data-open-quiz="${escapeHtml(today)}">
+          <span class="quiz-card-top">
+            <span class="wotd-eyebrow"><span aria-hidden="true">✦</span> Trendy Daily #${quiz.number}</span>
+            ${streakBadgeHtml(streak)}
+          </span>
+          <span class="quiz-card-title" id="quiz-card-title">${escapeHtml(title)}</span>
+          <span class="quiz-card-status">${escapeHtml(status)}</span>
+          <span class="quiz-card-foot">
+            ${quizDotsHtml(total, results, done ? -1 : results.length)}
+            <span class="quiz-cta">${escapeHtml(cta)} <span aria-hidden="true">→</span></span>
+          </span>
+        </button>
+        ${
+          done
+            ? `<div class="quiz-card-actions"><button type="button" class="save-btn save-btn-prominent wotd-share" data-share-quiz="${escapeHtml(today)}"><span class="save-glyph" aria-hidden="true">↗</span><span class="save-text">Share result</span></button></div>
+               <p class="wotd-toast" role="status" aria-live="polite" hidden></p>`
+            : ""
+        }
+      </article>`;
+  }
+
+  function quizQuestionHtml(quiz, day, idx) {
+    const q = quiz.questions[idx];
+    const results = day ? day.results : [];
+    const picks = day ? day.picks : [];
+    const total = quiz.questions.length;
+    const answered = idx < results.length;
+    const pick = answered ? picks[idx] : -1;
+    const ok = answered && results[idx];
+    const letters = ["A", "B", "C", "D", "E", "F"];
+    const choices = q.choices
+      .map((text, i) => {
+        let cls = "";
+        let mark = "";
+        if (answered) {
+          if (i === q.answer) {
+            cls = " is-right";
+            mark = `<span class="quiz-mark" aria-hidden="true">✓</span><span class="sr-only"> (correct answer)</span>`;
+          } else if (i === pick) {
+            cls = " is-wrong";
+            mark = `<span class="quiz-mark" aria-hidden="true">✗</span><span class="sr-only"> (your pick)</span>`;
+          } else cls = " is-dim";
+        }
+        return `<button type="button" class="quiz-choice${cls}${q.type === "word" ? " is-word" : ""}" data-quiz-pick="${i}" ${answered ? "disabled" : ""}>
+            <span class="quiz-letter" aria-hidden="true">${letters[i]}</span>
+            <span class="quiz-choice-text">${escapeHtml(text)}</span>${mark}
+          </button>`;
+      })
+      .join("");
+    const clue =
+      q.type === "word"
+        ? `<p class="quiz-clue">${escapeHtml(q.clue)}</p>`
+        : `<h2 class="quiz-word">${escapeHtml(q.clue)}</h2>`;
+    const feedback = answered
+      ? `<div class="quiz-feedback ${ok ? "is-right" : "is-wrong"}" role="status">
+          <p class="quiz-verdict">${escapeHtml(ok ? PRAISE[idx % PRAISE.length] : OOPS[idx % OOPS.length])}</p>
+          <p class="quiz-answer"><strong>${escapeHtml(q.term)}</strong> = ${escapeHtml(q.meaning)}</p>
+          ${q.explain && q.explain !== q.meaning ? `<p class="quiz-explain">${escapeHtml(q.explain)}</p>` : ""}
+          <div class="button-row">
+            <button type="button" class="btn btn-primary quiz-next" data-quiz-next="1">${idx + 1 < total ? "Next question →" : "See your result →"}</button>
+          </div>
+        </div>`
+      : "";
+    return `
+      <div class="quiz-head">
+        <p class="wotd-eyebrow"><span aria-hidden="true">✦</span> Trendy Daily #${quiz.number}</p>
+        <p class="quiz-count">Question ${idx + 1} of ${total}</p>
+      </div>
+      ${quizDotsHtml(total, results, idx)}
+      <div class="quiz-q">
+        ${q.featured ? `<span class="quiz-tag">Today’s word</span>` : ""}
+        <p class="quiz-prompt" id="quiz-prompt">${escapeHtml(q.prompt)}</p>
+        ${clue}
+      </div>
+      <div class="quiz-choices" role="group" aria-labelledby="quiz-prompt">${choices}</div>
+      ${feedback}
+    `;
+  }
+
+  function quizStatsHtml(st) {
+    const tile = (value, label) => `<div class="quiz-stat"><span class="quiz-stat-value">${value}</span><span class="quiz-stat-label">${label}</span></div>`;
+    return `<div class="quiz-stats">
+      ${tile(st.played, "Played")}
+      ${tile(st.played ? st.accuracy + "%" : "–", "Accuracy")}
+      ${tile((st.currentStreak ? "🔥 " : "") + st.currentStreak, "Streak")}
+      ${tile(st.bestStreak, "Best")}
+    </div>`;
+  }
+
+  function quizResultHtml(quiz, day) {
+    const Q = Quiz();
+    const W = WOTD();
+    const results = day.results;
+    const total = day.total;
+    const score = results.filter(Boolean).length;
+    const st = Q.stats(state.quizStore, quiz.date);
+    const line = SCORE_LINES[Math.max(0, Math.min(SCORE_LINES.length - 1, Math.round((score / total) * 5)))];
+    const isToday = W && quiz.date === W.localDateString();
+    const review = quiz.questions
+      .map((q, i) => `<li class="quiz-review-row">
+          <span class="quiz-review-mark ${results[i] ? "is-right" : "is-wrong"}" aria-label="${results[i] ? "Right" : "Wrong"}">${results[i] ? "✓" : "✗"}</span>
+          <button type="button" class="quiz-review-word" data-decode-word="${escapeHtml(q.term)}" aria-label="Decode ${escapeHtml(q.term)}">${escapeHtml(q.term)}</button>
+          <span class="quiz-review-meaning">${escapeHtml(q.meaning)}</span>
+        </li>`)
+      .join("");
+    return `
+      <div class="quiz-head">
+        <p class="wotd-eyebrow"><span aria-hidden="true">✦</span> Trendy Daily #${quiz.number}</p>
+        ${streakBadgeHtml(st.currentStreak)}
+      </div>
+      <h2 class="quiz-score">${score}<span>/${total}</span></h2>
+      <p class="quiz-score-line">${escapeHtml(line)}</p>
+      <p class="quiz-grid" role="img" aria-label="${score} right out of ${total}">${Q.grid(results)}</p>
+      <div class="button-row quiz-share-row">
+        <button type="button" class="btn btn-primary quiz-share" data-share-quiz="${escapeHtml(quiz.date)}"><span aria-hidden="true">↗</span> <span class="quiz-share-label">Share result</span></button>
+        ${isToday ? `<button type="button" class="btn btn-secondary" data-open-word="${escapeHtml(quiz.date)}">Today’s word: ${escapeHtml(quiz.wordOfTheDay)}</button>` : ""}
+      </div>
+      <p class="wotd-toast" role="status" aria-live="polite" hidden></p>
+      ${quizStatsHtml(st)}
+      <div class="wotd-section">
+        <h3>Today’s words</h3>
+        <ul class="quiz-review">${review}</ul>
+      </div>
+      <p class="quiz-next-note">${isToday ? `Trendy Daily #${quiz.number + 1} drops at midnight. Don’t break the streak.` : ""}</p>
+    `;
+  }
+
+  function renderQuiz() {
+    const article = $("#quiz-article");
+    if (!article) return;
+    const Q = Quiz();
+    const quiz = quizFor(state.quizDate);
+    if (!quiz) {
+      article.innerHTML = `<p class="empty-body">Couldn’t build today’s quiz. The word list didn’t load.</p>`;
+      return;
+    }
+    const day = Q.dayOf(state.quizStore, quiz.date);
+    const answeredCount = day ? day.results.length : 0;
+    const idx = state.quizReveal !== null && state.quizReveal < answeredCount ? state.quizReveal : answeredCount;
+    article.innerHTML = idx >= quiz.questions.length && day ? quizResultHtml(quiz, day) : quizQuestionHtml(quiz, day, idx);
+  }
+
+  function renderQuizStats() {
+    const box = $("#you-quiz-stats");
+    const Q = Quiz();
+    if (!box || !Q || !WOTD()) return;
+    const today = WOTD().localDateString();
+    const st = Q.stats(state.quizStore, today);
+    const day = Q.dayOf(state.quizStore, today);
+    box.innerHTML = `${quizStatsHtml(st)}
+      <div class="button-row"><button type="button" class="btn btn-primary" data-open-quiz="${escapeHtml(today)}">${day && day.done ? "See today’s result" : "Play today’s quiz"}</button></div>`;
+  }
+
+  function openQuiz(date, from) {
+    state.quizDate = date || WOTD().localDateString();
+    state.quizFrom = from && from !== "quiz" ? from : "home";
+    state.quizReveal = null;
+    setTab("quiz");
+  }
+
+  function answerQuiz(pick) {
+    const Q = Quiz();
+    const quiz = quizFor(state.quizDate);
+    if (!Q || !quiz) return;
+    const day = Q.dayOf(state.quizStore, quiz.date);
+    if (day && day.done) return;
+    const idx = day ? day.results.length : 0;
+    if (state.quizReveal !== null && state.quizReveal < idx) return; // feedback showing: use Next
+    state.quizStore = Q.saveStore(Q.recordAnswer(state.quizStore, quiz, idx, pick));
+    state.quizReveal = idx;
+    renderQuiz();
+    const next = $("#quiz-article .quiz-next");
+    if (next) next.focus({ preventScroll: true });
+    const fb = $("#quiz-article .quiz-feedback");
+    if (fb && fb.scrollIntoView) {
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      fb.scrollIntoView({ block: "nearest", behavior: reduceMotion ? "auto" : "smooth" });
+    }
+  }
+
+  async function shareQuiz(date, btn) {
+    const Q = Quiz();
+    const day = Q && Q.dayOf(state.quizStore, date);
+    if (!day || !day.done) return;
+    const root = btn.closest(".quiz-card, .quiz-panel");
+    const text = Q.shareText({ number: day.number, results: day.results, total: day.total, streak: Q.currentStreak(state.quizStore, date) });
+    if (navigator.share) {
+      try {
+        await navigator.share({ text });
+        return;
+      } catch (err) {
+        if (err && err.name === "AbortError") return;
+      }
+    }
+    try {
+      await copyText(text);
+      const label = btn.querySelector(".quiz-share-label, .save-text");
+      if (label) {
+        const before = label.textContent;
+        label.textContent = "Copied!";
+        btn.classList.add("is-copied");
+        clearTimeout(btn._timer);
+        btn._timer = setTimeout(() => {
+          label.textContent = before;
+          btn.classList.remove("is-copied");
+        }, 2200);
+      }
+      showToast(root, "Copied! Paste it in the group chat.");
+    } catch {
+      showToast(root, text);
+    }
+  }
+
+  function handleQuizClick(e) {
+    const open = e.target.closest("[data-open-quiz]");
+    if (open) {
+      e.preventDefault();
+      openQuiz(open.dataset.openQuiz, state.tab);
+      return;
+    }
+    const pick = e.target.closest("[data-quiz-pick]");
+    if (pick && !pick.disabled) {
+      e.preventDefault();
+      answerQuiz(Number(pick.dataset.quizPick));
+      return;
+    }
+    const next = e.target.closest("[data-quiz-next]");
+    if (next) {
+      e.preventDefault();
+      state.quizReveal = null;
+      renderQuiz();
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+      const first = $("#quiz-article .quiz-choice:not([disabled])") || $("#quiz-article .quiz-share");
+      if (first) first.focus({ preventScroll: true });
+      return;
+    }
+    const share = e.target.closest("[data-share-quiz]");
+    if (share) {
+      e.preventDefault();
+      shareQuiz(share.dataset.shareQuiz, share);
+      return;
+    }
+    const word = e.target.closest("[data-open-word]");
+    if (word) {
+      e.preventDefault();
+      openWord(word.dataset.openWord, "home");
+      return;
+    }
+    const decode = e.target.closest("[data-decode-word]");
+    if (decode) {
+      e.preventDefault();
+      setTab("decode");
+      handleDecode(decode.dataset.decodeWord);
+    }
+  }
+
   function renderSavedWords() {
     const list = $("#you-saved-words");
     const empty = $("#you-saved-words-empty");
@@ -582,6 +920,7 @@
 
   function renderHome() {
     renderWotdCard();
+    renderQuizCard();
     renderHomeChips();
     const feed = $("#home-feed");
     const empty = $("#home-empty");
@@ -708,6 +1047,7 @@
     const daily = $("#daily-word");
     if (daily) daily.checked = state.prefs.dailyWord !== false;
     renderSavedWords();
+    renderQuizStats();
     $("#digest-freq").value = state.prefs.digest;
     $("#new-here").checked = !!state.prefs.newHere;
     const liveInput = $("#live-decode-url");
@@ -747,11 +1087,13 @@
     else if (state.tab === "you") renderYouSaved();
     else if (state.tab === "detail" && state.detailId) renderDetail(state.detailId);
     else if (state.tab === "word" && state.wordDate) renderWordDetail(state.wordDate);
+    else if (state.tab === "quiz" && state.quizDate) renderQuiz();
   }
 
   function setTab(tab) {
     if (tab !== "detail") state.detailId = null;
     if (tab !== "word") state.wordDate = null;
+    if (tab !== "quiz") state.quizReveal = null;
     state.tab = tab;
 
     $$(".view").forEach((v) => {
@@ -764,7 +1106,9 @@
           ? btn.dataset.tab === state.detailFrom
           : tab === "word"
             ? btn.dataset.tab === state.wordFrom
-            : btn.dataset.tab === tab;
+            : tab === "quiz"
+              ? btn.dataset.tab === state.quizFrom
+              : btn.dataset.tab === tab;
       btn.setAttribute("aria-current", highlight ? "page" : "false");
     });
 
@@ -775,6 +1119,7 @@
       you: "Your filters & tone.",
       detail: "Origin story.",
       word: "Word of the day.",
+      quiz: "Trendy Daily.",
     };
     $("#header-sub").textContent = subs[tab] || "Signal, not scroll.";
 
@@ -784,6 +1129,7 @@
     if (tab === "decode") seedChat();
     if (tab === "detail" && state.detailId) renderDetail(state.detailId);
     if (tab === "word" && state.wordDate) renderWordDetail(state.wordDate);
+    if (tab === "quiz" && state.quizDate) renderQuiz();
 
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
@@ -1010,6 +1356,12 @@
       setTab(state.wordFrom || "home");
     });
     $("#word-article").addEventListener("click", handleWordClick);
+    $("#quiz-back").addEventListener("click", () => {
+      setTab(state.quizFrom || "home");
+    });
+    $("#quiz-article").addEventListener("click", handleQuizClick);
+    $("#quiz-slot").addEventListener("click", handleQuizClick);
+    $("#you-quiz-stats").addEventListener("click", handleQuizClick);
     const wotdSlot = $("#wotd-slot");
     wotdSlot.addEventListener("click", handleWordClick);
     wotdSlot.addEventListener("keydown", (e) => {
@@ -1023,6 +1375,8 @@
       // New local day while the app sat in the background: refresh the card.
       if (document.hidden || state.tab !== "home" || !WOTD()) return;
       if (wotdSlot.dataset.date !== WOTD().localDateString()) renderWotdCard();
+      const quizSlot = $("#quiz-slot");
+      if (quizSlot && quizSlot.dataset.date !== WOTD().localDateString()) renderQuizCard();
     });
 
     const dailyWord = $("#daily-word");
@@ -1142,7 +1496,7 @@
   }
 
   async function loadData() {
-    const bust = "v=21";
+    const bust = "v=22";
     const [trendsRes, slangRes, abbreveRes, communityRes, wotdRes] = await Promise.all([
       fetch("data/trends.json?" + bust),
       fetch("data/slang.json?" + bust),
@@ -1177,6 +1531,7 @@
   async function init() {
     loadSaved();
     state.savedWords = WOTD() ? WOTD().loadSavedWords() : [];
+    state.quizStore = Quiz() ? Quiz().loadStore() : { v: 1, days: {} };
     bindEvents();
     try {
       await loadData();
@@ -1192,7 +1547,9 @@
     seedChat();
     setTab("home");
     registerSW();
-    const deepLink = new URLSearchParams(location.search).get("decode");
+    const params = new URLSearchParams(location.search);
+    if (params.has("daily") && Quiz() && WOTD()) openQuiz(WOTD().localDateString(), "home");
+    const deepLink = params.get("decode");
     if (deepLink && deepLink.trim()) {
       setTab("decode");
       handleDecode(deepLink.trim().slice(0, 160));
