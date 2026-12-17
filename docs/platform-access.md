@@ -19,10 +19,12 @@ Keys live in environment / CI secrets only. Adapters stay pluggable so a stub ca
 
 LIVE today (see `radar/config.yaml` and `radar/adapters/`):
 
-- **mock_seed** — always-on baseline so catalogs never go empty
-- **reddit** — public JSON listings (polite User-Agent, rate limits)
-- **youtube** — public channel Atom/RSS, best-effort, no API key (may return empty)
-- **wikipedia_current** — optional REST summaries; soft-fails
+- **Wikimedia pageviews (Wiktionary)** — daily views per term, the momentum signal
+- **Wiktionary categories** — newly tagged English slang (review queue only)
+- **Know Your Meme RSS** — newly confirmed memes (review queue only)
+- **Google Trends daily RSS** — US trending searches (cross-check)
+- **reddit** — public JSON listings (polite User-Agent); usually HTTP 403 from CI, fails soft
+- **mock_seed / youtube / wikipedia_current** — disabled (see `radar/config.yaml`)
 
 STUB today (enabled=false until owner keys exist):
 

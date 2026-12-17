@@ -136,23 +136,21 @@ open Trendy.xcodeproj        # set DEVELOPMENT_TEAM in project.yml first; ⌘U r
 
 The Foundation-only engine in `App/Core` also builds and tests on Linux: `scripts/swift-linux-check.sh` parses every Swift file, runs the Core tests and diffs Decode output against the PWA. Release docs: [`docs/xcode-setup.md`](docs/xcode-setup.md) · [`docs/testflight.md`](docs/testflight.md) · [`docs/app-store/release-checklist.md`](docs/app-store/release-checklist.md) · [`docs/app-store/app-store-listing.md`](docs/app-store/app-store-listing.md) · [privacy policy](docs/app-store/privacy-policy.md).
 
-## Trend Radar (data refresh)
+## Self-updating Trend Radar
 
-`radar/run_ingest.py` merges public signals into `web/data/trends.json` and `slang.json`. A GitHub Actions job runs it **once a day**.
+Trendy updates itself. Every day a GitHub Actions job (`radar-ingest`) measures how much attention each slang term is getting, nudges trend heat and lifecycle, queues brand-new words for review, runs the full test suite, and pushes the refresh, which redeploys the site and PWA. No API keys needed.
 
-Current status:
-
-- **Reddit:** wired up, but Reddit currently answers **HTTP 403** to unauthenticated requests from CI runners (and from our test box), so it adds nothing right now. `trendy radar status` shows the error.
-- **Seed list (`mock_seed`):** a curated built-in list keeps the catalog populated. Most current "signals" come from here, and `radar status` says so.
-- **YouTube / Wikipedia:** disabled. They produced off-topic rows, which were purged.
-- **TikTok / Instagram:** stubs. They need official API or partner access; there are no scrapers.
+- **Momentum:** Wiktionary page views (Wikimedia API) compare this week to the weeks before, plus a Google Trends daily cross-check. Scores move in small, capped steps; curated copy is never rewritten.
+- **New slang:** Wiktionary's new slang entries and Know Your Meme's new memes are filtered for safety and listed in [`radar/out/CANDIDATES.md`](radar/out/CANDIDATES.md) for a human to define. `slang.json` and the Word of the Day are never touched automatically.
+- **Ship safely:** if trends changed, the PWA cache version is bumped so phones fetch fresh data; any test failure means nothing is pushed.
+- **Status:** `trendy radar status`, the MCP `radar_status` tool, or each run's summary on GitHub Actions.
 
 ```bash
 pip install -r radar/requirements.txt
 python3 radar/run_ingest.py
 ```
 
-Details: [`radar/README.md`](radar/README.md) · [`docs/radar.md`](docs/radar.md).
+How it works: [`docs/auto-radar.md`](docs/auto-radar.md) · [`radar/README.md`](radar/README.md) · [`docs/radar.md`](docs/radar.md).
 
 ## Development
 

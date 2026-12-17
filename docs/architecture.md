@@ -66,14 +66,14 @@ Four tabs — Home, Decode, Explore, You. Home card → push/sheet origin story.
 
 ## Trend Radar (data plane)
 
-Continuous ingest lives under `radar/` (Python): pluggable adapters → normalize/heat/merge → `web/data/*.json`.
+Self-updating ingest lives under `radar/` (Python) and runs daily on GitHub Actions. Full write-up: [`auto-radar.md`](auto-radar.md).
 
-- **Seed:** a curated built-in list (`mock_seed`) currently supplies most signals.
-- **Reddit:** wired up, but unauthenticated requests currently get **HTTP 403** from CI runners and our test box (needs OAuth to revive).
-- **Disabled:** YouTube RSS and Wikipedia current events (off-topic noise; rows purged via `merge.drop_sources`).
-- **STUB:** TikTok / Instagram. The Research API / Meta Graph path is documented; enable when the owner supplies keys.
-- **Ethics:** no ToS-violating scrapers; prefer official APIs. See `docs/radar.md` and `radar/README.md`.
-- **Ops:** `python3 radar/run_ingest.py`; daily cron via `.github/workflows/radar-ingest.yml` (06:00 UTC).
+- **Momentum:** Wikimedia pageviews (Wiktionary) + Google Trends daily RSS: small, capped heat/lifecycle nudges in `web/data/trends.json`.
+- **Discovery:** Wiktionary slang categories + Know Your Meme RSS (+ Reddit, currently HTTP 403 from CI), safety-filtered into the `radar/out/CANDIDATES.md` review queue. `slang.json` is read-only for the radar.
+- **Ship:** PWA cache bump on change, tests, commit, Pages redeploy.
+- **STUB:** TikTok / Instagram. Enable when the owner supplies official API keys.
+- **Ethics:** no ToS-violating scrapers; identifiable User-Agent, request budget. See `docs/radar.md`.
+- **Ops:** `python3 radar/run_ingest.py`; daily cron via `.github/workflows/radar-ingest.yml` (11:17 UTC).
 
 The iOS app and PWA remain consumers of curated/merged catalogs; Radar does not embed platform SDKs in the client.
 

@@ -21,7 +21,7 @@ PWA: `WORLDS` in `web/app.js` · Swift: `TrendWorld` in `App/Models/Trend.swift`
 
 ## How Radar keeps Explore fresh
 
-1. **mock_seed** emits evergreen signals across **all** worlds so catalogs never stall on one niche.
+1. **Momentum** (Wiktionary pageviews) refreshes heat for trends in every world; **mock_seed** is kept for offline experiments but disabled.
 2. Live adapters (Reddit, Wikipedia current, YouTube feeds, …) normalize with `world_hint` covering the same niche set.
 3. **Merge caps** (`radar/config.yaml` → `merge.max_trends` / `max_slang_entries`) stay high enough that ingest does not trim Explore back to a tiny feed.
 4. Scheduled ingest (`radar/run_ingest.py` + GitHub Actions) merges into `web/data/trends.json` and `web/data/slang.json`.

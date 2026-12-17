@@ -1,60 +1,58 @@
 # Trend Radar
 
-Scheduled multi-platform ingest for Trendy. It collects slang and trend signals across **all Explore niches** and merges them into the catalogs under `web/data/` (used by the CLI, MCP server and PWA). Niche list: `docs/explore-niches.md`.
-
-> **Honest status (2026-10):** Most current signals come from the curated seed list (`mock_seed`). Reddit is wired up but answers **HTTP 403** to unauthenticated requests from GitHub runners (and our test box). YouTube and Wikipedia are disabled because they produced off-topic rows. TikTok and Instagram are stubs. `trendy radar status` shows exactly what the last run did.
+Self-updating data pipeline for Trendy. It runs **every day on GitHub Actions**, with no API keys, and keeps `web/data/trends.json` current. Full write-up with diagram: [`docs/auto-radar.md`](../docs/auto-radar.md). Niche list: `docs/explore-niches.md`.
 
 ## How it works
 
 ```
-adapters (fetch) → normalize → heat score → merge → web/data/{trends,slang}.json
-                                              ↘ radar/out/last-run.json
+public sources ──► momentum (heat/lifecycle nudges) ──► validate ──► web/data/trends.json ──► PWA cache bump
+       └────────► discovery ──► safety filter ──► radar/out/candidates.json + CANDIDATES.md (human review)
+                                                  radar/out/last-run.json (status)
 ```
 
-1. **Adapters** pull (or stub) signals from each platform.
-2. **Normalize** maps signals to Trend rows + slang entry candidates.
-3. **Heat** scores `heatScore` / `lifecycle` from mentions / score / velocity.
-4. **Merge** dedupes into existing PWA JSON (read first — preserves curated copy).
-5. **Store** writes atomically; `last-run.json` summarizes the run.
+| Module | Role |
+|---|---|
+| `adapters/public_sources.py` | Polite fetcher (UA, spacing, 429/5xx backoff, request budget) + Wikimedia pageviews, Wiktionary categories, Know Your Meme RSS, Google Trends RSS |
+| `pipeline/momentum.py` | Week-over-week momentum → capped heat change + lifecycle; `validate_trends` safety net |
+| `pipeline/safety.py` | NSFW/hate blocklist, slang-shape checks, "already known" set |
+| `pipeline/candidates.py` | Review queue: dedupe, rank, stable `firstSeen`, 45-day expiry, Markdown |
+| `pipeline/cachebump.py` | Bumps `web/sw.js` `trendy-vN` and `web/app.js` `v=N` in lockstep |
+| `run_ingest.py` | Orchestration, `last-run.json`, Actions run summary |
+| `adapters/reddit.py` etc. | Legacy pluggable adapters; Reddit/stub text only feeds the review queue |
+
+**slang.json is read-only here.** New words never go live without a human-written definition, and the Word of the Day pool can't shift by itself.
 
 ## Ops
 
-- **Local:** `python3 radar/run_ingest.py` from the repo root (needs `httpx` and `PyYAML`; see `requirements.txt`).
-- **CI cron:** `.github/workflows/radar-ingest.yml` runs **daily at 06:00 UTC**, plus `workflow_dispatch`. It runs the CLI tests, then commits changed `web/data/*.json` and `radar/out/last-run.json` with `GITHUB_TOKEN`.
-- **Tests:** `python3 -m unittest discover -s radar -t . -p "test_*.py"`.
+- **Local:** `python3 radar/run_ingest.py` from the repo root (needs `httpx` + `PyYAML`). Flags: `--no-bump`, `--summary-md PATH`, `--today YYYY-MM-DD`.
+- **CI:** `.github/workflows/radar-ingest.yml` runs daily at 11:17 UTC and on demand (`gh workflow run radar-ingest`, optional `-f dry_run=true`). It runs the pipeline, checks slang.json is untouched, runs every test suite, then commits only if trends or the review queue changed.
+- **Tests:** `python3 -m unittest discover -s radar -t . -p "test_*.py"` (network is mocked).
+- **Status:** `trendy radar status` or the MCP `radar_status` tool.
 
-Partial adapter failure is OK (exit 0). Non-zero only if writing catalogs fails.
+Partial source failure is fine (exit 0). Non-zero only if a write fails.
 
-## Live vs stub
+## Sources
 
-| Source | Status | Notes |
-|--------|--------|-------|
-| `mock_seed` | **SEED** | Curated built-in list; always on so catalogs never go empty. Reported as `mode=seed` |
-| `reddit` | **LIVE, currently blocked** | Public `.json` listings (OOTL, ELI5, NSQ, …) with a polite User-Agent. Reddit returns HTTP 403 without OAuth; reviving it needs a Reddit app + OAuth client credentials |
-| `wikipedia_current` | **DISABLED** | Produced current-events noise, not slang. Rows purged via `merge.drop_sources` |
-| `youtube` | **DISABLED** | Public RSS titles were off-topic. Keyword filter (`require_keywords`) added in case it is re-enabled; rows purged |
-| `tiktok` | **STUB** | Needs Research API / partner feed + owner keys |
-| `instagram` | **STUB** | Needs Meta Graph / official access + owner keys |
+| Source | Status | Used for |
+|--------|--------|----------|
+| Wikimedia pageviews (en.wiktionary) | **LIVE** | Momentum per trend |
+| Google Trends daily RSS (US) | **LIVE** | Cross-check bonus |
+| Wiktionary category members | **LIVE** | New slang → review queue |
+| Know Your Meme RSS | **LIVE** | New memes → review queue |
+| `reddit` | **LIVE, usually blocked** | Public JSON answers HTTP 403 to CI runners; fails soft |
+| `mock_seed` | **OFF** | Old seed list; kept for offline experiments |
+| `wikipedia_current`, `youtube` | **OFF** | Off-topic noise |
+| `tiktok`, `instagram` | **STUB** | Need official API access + owner keys |
 
-## Legal / ethics (read this)
+## Legal / ethics
 
-- Official **TikTok** and **Instagram** APIs are **limited and ToS-sensitive**. We ship **stubs**, not scrapers.
-- **No credential stuffing**, no session hijacking, no ToS-violating scraping of TikTok/IG.
-- Prefer **official APIs** when the owner adds keys via environment / CI secrets.
-- Reddit public JSON is used politely (rate limits in `config.yaml`, identifiable User-Agent). When Reddit blocks us (as now), we do not work around it; ingest falls back to `mock_seed`.
+- No scrapers for TikTok/Instagram, no login walls, no ToS workarounds. When a site blocks us (Reddit), we report it and move on.
+- Every request carries an identifiable User-Agent linking to this repo, is spaced out, and counts against a per-run budget.
+- The review queue is safety-filtered before it is written, because the repo is public and Trendy's users are teens.
 
 ## Config
 
-See `config.yaml`: enabled sources, rate limits, schedule hints, output paths.
-
-## Schema
-
-Normalized adapter output: `schema/signal.schema.json`.
-
-PWA-facing catalogs keep existing fields:
-
-- Trends: `id`, `title`, `summary`, `originStory`, `world`, `heatScore`, `lifecycle`, `tags` (+ optional Radar extras).
-- Slang: `entries[].terms|short|explain|origin` (+ optional `confidence`, `radarSource`, `radarUrl`). New slang from heuristics is marked **`confidence: low`** — we do **not** invent fake origins as facts.
+`config.yaml`: momentum knobs (`auto.momentum`), discovery sources and queue size (`discovery`), legacy adapters (`sources`), output paths.
 
 ## Layout
 
@@ -63,10 +61,9 @@ radar/
   run_ingest.py
   config.yaml
   requirements.txt
-  schema/signal.schema.json
-  adapters/
-  pipeline/
-  out/           # last-run.json committed-friendly; raw/ gitignored
+  adapters/     public_sources.py + legacy adapters
+  pipeline/     momentum, safety, candidates, cachebump (+ legacy normalize/heat/merge)
+  out/          last-run.json, candidates.json, CANDIDATES.md (committed); raw/ gitignored
 ```
 
 Product overview: [`docs/radar.md`](../docs/radar.md).

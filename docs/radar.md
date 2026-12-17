@@ -6,7 +6,9 @@ Trendy’s owner intent: the app should **keep learning slang continuously** acr
 
 - **TikTok / Instagram official APIs are limited and ToS-sensitive.** Shipping a secret scraper would be brittle and non-compliant.
 - Radar therefore uses a **pluggable adapter architecture**:
-  - **Seed** adapter (`mock_seed`): a curated list that currently supplies most signals.
+  - **Live, no-key momentum** (since 2026-12): Wikimedia pageviews for Wiktionary + Google Trends daily RSS. See [`auto-radar.md`](auto-radar.md).
+  - **Discovery:** Wiktionary slang categories + Know Your Meme RSS feed a human review queue.
+  - **Seed** adapter (`mock_seed`): disabled in auto mode.
   - **Reddit** public JSON: implemented, but unauthenticated requests currently get **HTTP 403** from CI runners and our test box. Reviving it needs OAuth.
   - **Disabled:** YouTube RSS and Wikipedia current events (off-topic rows; purged with `merge.drop_sources`).
   - **STUB** adapters for TikTok & Instagram that document the official Research / Graph / partner path for later.
@@ -29,17 +31,11 @@ We **do** want Radar to train on TikTok and Instagram. Official APIs / partner f
 
 ## Slang training
 
-From Reddit titles/selftext (and other text signals), simple heuristics extract:
-
-- short tokens
-- ALLCAPS abbreviations
-- quoted phrases
-
-New entries get judgment-free placeholder `short` / `explain` and a **low-confidence** origin note with a source link when available. Curated PWA entries are not overwritten.
+New words are **not** written into `slang.json` automatically any more. Candidates (Wiktionary, Know Your Meme, Reddit text heuristics) are safety-filtered and listed in `radar/out/CANDIDATES.md` for a human to define; promoted entries get `"wotd": false`.
 
 ## Ops
 
-- Cron: GitHub Actions daily at 06:00 UTC (`.github/workflows/radar-ingest.yml`), plus manual `workflow_dispatch`.
+- Cron: GitHub Actions daily at 11:17 UTC (`.github/workflows/radar-ingest.yml`), plus manual `workflow_dispatch`.
 - Status: `trendy radar status` (or `--json`) shows per-adapter results, errors and how many signals came from the seed list.
 - Manual: `python3 radar/run_ingest.py` from repo root.
 - Exit policy: partial success → 0; write failure → non-zero.

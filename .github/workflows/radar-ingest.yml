@@ -1,43 +1,96 @@
 name: radar-ingest
 
+# Self-updating Trend Radar (docs/auto-radar.md).
+# Daily: measure momentum for every trend, queue new slang for review, run all tests,
+# then commit + push if something changed. pages.yml redeploys after a successful run.
+
 on:
   schedule:
-    # Daily at 06:00 UTC (keeps commit noise low; run manually for an ad-hoc refresh)
-    - cron: "0 6 * * *"
+    - cron: "17 11 * * *" # daily 11:17 UTC (off the top of the hour, when Actions is busiest)
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Run the radar and tests, but don't commit"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
 
+concurrency:
+  group: radar-ingest
+  cancel-in-progress: false
+
 jobs:
-  ingest:
+  radar:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
 
       - name: Install Radar deps
         run: pip install -r radar/requirements.txt
 
-      - name: Run Trend Radar ingest
-        run: python3 radar/run_ingest.py
+      - name: Run Trend Radar
+        run: python radar/run_ingest.py --summary-md "$GITHUB_STEP_SUMMARY"
 
-      - name: Sanity-check the catalog (lexicon + CLI tests)
-        run: python3 -m unittest discover -s cli -t .
+      - name: Guard - slang.json and Word of the Day are never auto-edited
+        run: git diff --exit-code -- web/data/slang.json web/data/word-of-the-day.json
 
-      - name: Commit updated web/data if changed
+      - name: Validate before committing (same suites as validate.yml)
+        run: |
+          set -euo pipefail
+          python -m unittest discover -s cli -t .
+          python -m unittest discover -s radar -t . -p "test_*.py"
+          for f in web/data/*.json radar/out/*.json; do python -m json.tool "$f" > /dev/null; done
+          (cd web && npm test)
+
+      - name: Commit and push
+        if: ${{ !inputs.dry_run }}
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add web/data/trends.json web/data/slang.json radar/out/last-run.json || true
-          if git diff --staged --quiet; then
-            echo "No catalog changes to commit."
-          else
-            git commit -m "chore(radar): refresh web/data from Trend Radar ingest"
-            git push
+          git add web/data/trends.json web/sw.js web/app.js radar/out/last-run.json
+          git add radar/out/candidates.json radar/out/CANDIDATES.md 2>/dev/null || true
+          if git diff --staged --quiet -- web/data/trends.json radar/out/candidates.json radar/out/CANDIDATES.md; then
+            echo "No trend or review-queue changes; nothing to commit."
+            exit 0
           fi
+          body=$(python - <<'PY'
+          import json
+          s = json.load(open("radar/out/last-run.json"))
+          t, c = s["trends"], s["candidates"]
+          lines = [
+              f"{t['withSignal']} of {t['total']} trends had a live signal; heat nudged on {t['updated']}, lifecycle changed on {t['lifecycleChanged']}.",
+              f"Review queue: {c['total']} candidates ({c['new']} new).",
+          ]
+          if s.get("cacheVersion"):
+              lines.append(f"PWA cache -> v{s['cacheVersion']}.")
+          print("\n".join(lines))
+          PY
+          )
+          git commit -m "chore(radar): daily trend refresh $(date -u +%F)" -m "$body"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then exit 0; fi
+            echo "Push rejected (main moved); rebasing, attempt $attempt"
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort
+              echo "::warning::main changed in a conflicting way; tomorrow's run will redo this refresh."
+              exit 0
+            fi
+          done
+          echo "::error::could not push after 3 attempts"
+          exit 1

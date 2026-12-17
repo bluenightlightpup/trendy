@@ -1,8 +1,9 @@
-# Trendy Trend Radar — ingest configuration
+# Trendy Trend Radar - configuration
+# Runs daily on GitHub Actions (.github/workflows/radar-ingest.yml). No API keys needed.
 # Official TikTok/Instagram APIs are limited / ToS-sensitive; stubs stay off until keys exist.
 
-schedule_hint: "daily (GitHub Actions cron, 06:00 UTC)"
-user_agent: "TrendyRadar/0.1 (+https://github.com/bluenightlightpup/trendy; polite research bot)"
+schedule_hint: "daily (GitHub Actions cron, 11:17 UTC)"
+user_agent: "TrendyRadar/0.2 (+https://github.com/bluenightlightpup/trendy; daily slang trend bot)"
 
 rate_limits:
   default_requests_per_minute: 10
@@ -10,39 +11,57 @@ rate_limits:
 
 paths:
   trends: web/data/trends.json
-  slang: web/data/slang.json
+  slang: web/data/slang.json          # read-only for the radar
   last_run: radar/out/last-run.json
+  candidates: radar/out/candidates.json
+  candidates_md: radar/out/CANDIDATES.md
   raw_dir: radar/out/raw
+
+# Auto mode: live, no-key momentum signals for every trend in trends.json
+auto:
+  max_requests: 900            # hard budget per run (Wikimedia + Wiktionary + RSS)
+  min_interval_seconds: 0.12   # polite spacing between requests
+  max_terms_per_trend: 3       # title alternatives / tags tried per trend
+  momentum:                    # see radar/pipeline/momentum.py
+    k: 0.04
+    max_up: 0.04
+    max_down: 0.03
+    floor: 0.15
+    min_views: 50
+    lifecycle_min_views: 100
+    rising_ratio: 1.5
+    cooling_ratio: 0.6
+    trending_bonus: 0.02
+
+# New-word discovery -> human review queue (radar/out/CANDIDATES.md), never auto-published
+discovery:
+  wiktionary: true
+  wiktionary_categories: ["English internet slang", "English slang"]
+  knowyourmeme: true
+  max_view_lookups: 40
+  max_queue: 30
+  max_memes: 10
 
 sources:
   mock_seed:
-    enabled: true
-    mode: seed  # built-in evergreen list; keeps the catalog warm when live sources fail
+    # Replaced by live momentum signals in auto mode; kept for offline experiments.
+    enabled: false
+    mode: seed
   reddit:
     enabled: true
-    mode: live  # public JSON; currently HTTP 403 from GitHub Actions runners (see docs/radar.md)
+    mode: live  # public JSON; usually HTTP 403 from GitHub runners. Fails soft; feeds the review queue only.
     subreddits:
       - OutOfTheLoop
-      - explainlikeimfive
       - NoStupidQuestions
-      - tiktokcringe
       - internet_culture
-      - gaming
-      - college
-      - sports
-      - kpophelp
-      - personalfinance
     listing: hot
     limit: 25
   wikipedia_current:
-    # Portal:Current_events is news, not slang — it polluted trends.json. Off by default.
-    enabled: false
+    enabled: false  # news, not slang
     mode: live
   youtube:
-    # Science/engineering channel uploads are not slang trends. Off by default; when
-    # enabled, only videos whose title mentions one of require_keywords are kept.
-    enabled: false
-    mode: live  # public channel Atom feeds (no API key)
+    enabled: false  # off-topic titles
+    mode: live
     require_keywords: [slang, meme, memes, trend, trending, tiktok, brainrot, rizz, "gen z", "gen alpha", viral]
     feeds:
       - "https://www.youtube.com/feeds/videos.xml?channel_id=UCHnyfMqiRRG1u-2MsSQLbXA"
@@ -61,9 +80,7 @@ slang_heuristics:
   max_token_len: 24
   max_new_per_run: 80
 
-# Catalog size caps (Explore should feel vast; raise if Radar trims too hard)
 merge:
   max_trends: 250
   max_slang_entries: 500
-  # Rows from these sources are purged from trends.json on every run.
   drop_sources: [youtube, wikipedia]

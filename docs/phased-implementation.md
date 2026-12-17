@@ -63,7 +63,8 @@ Aligned with workbench skills: `write-prd`, `product-spec-to-tickets`, `ios-xcod
 - [x] Normalize → heat → merge pipeline into PWA JSON schemas
 - [x] Slang heuristics (short tokens, ALLCAPS, quoted phrases) with `confidence: low` placeholders
 - [x] `radar/run_ingest.py` CLI + `radar/out/last-run.json` summary
-- [x] GitHub Actions cron (daily 06:00 UTC since 2026-10-05; was every 2h) + `workflow_dispatch`
+- [x] GitHub Actions cron (daily; 11:17 UTC since 2026-12-17) + `workflow_dispatch`
+- [x] Self-updating radar: live momentum signals, review queue, cache bump, tests before commit (`docs/auto-radar.md`)
 - [x] Docs: `docs/radar.md`, `radar/README.md`; ethics / official-API notes
 
 **Exit criteria:** Local ingest run succeeds (partial OK if Reddit blocks); PWA JSON remains valid; stubs document key requirements for TikTok/IG.
