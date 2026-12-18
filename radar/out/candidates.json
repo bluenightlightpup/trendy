@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "candidates": [
     {
       "term": "gigaquote",
@@ -19,7 +19,7 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/pord",
-      "views7d": 528,
+      "views7d": 644,
       "firstSeen": "2026-12-17",
       "score": 2.25
     },
@@ -30,7 +30,7 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/sicnorp",
-      "views7d": 348,
+      "views7d": 479,
       "firstSeen": "2026-12-17",
       "score": 2.25
     },
@@ -41,31 +41,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/kirk",
-      "views7d": 249,
+      "views7d": 250,
       "firstSeen": "2026-12-17",
-      "score": 2.199
-    },
-    {
-      "term": "TFD",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/TFD",
-      "views7d": 161,
-      "firstSeen": "2026-12-17",
-      "score": 2.105
-    },
-    {
-      "term": "trian",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/trian",
-      "views7d": 132,
-      "firstSeen": "2026-12-17",
-      "score": 2.062
+      "score": 2.2
     },
     {
       "term": "gwip",
@@ -74,53 +52,42 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/gwip",
-      "views7d": 121,
+      "views7d": 151,
       "firstSeen": "2026-12-17",
-      "score": 2.043
+      "score": 2.091
     },
     {
-      "term": "poopenfarten",
+      "term": "trian",
       "kind": "slang",
       "sources": [
         "wiktionary"
       ],
-      "url": "https://en.wiktionary.org/wiki/poopenfarten",
-      "views7d": 118,
+      "url": "https://en.wiktionary.org/wiki/trian",
+      "views7d": 146,
       "firstSeen": "2026-12-17",
-      "score": 2.038
+      "score": 2.084
     },
     {
-      "term": "gigabait",
+      "term": "TFD",
       "kind": "slang",
       "sources": [
         "wiktionary"
       ],
-      "url": "https://en.wiktionary.org/wiki/gigabait",
-      "views7d": 94,
+      "url": "https://en.wiktionary.org/wiki/TFD",
+      "views7d": 139,
       "firstSeen": "2026-12-17",
-      "score": 1.989
+      "score": 2.073
     },
     {
-      "term": "giga",
+      "term": "nurse",
       "kind": "slang",
       "sources": [
         "wiktionary"
       ],
-      "url": "https://en.wiktionary.org/wiki/giga",
-      "views7d": 82,
-      "firstSeen": "2026-12-17",
-      "score": 1.96
-    },
-    {
-      "term": "roach",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/roach",
-      "views7d": 82,
-      "firstSeen": "2026-12-17",
-      "score": 1.96
+      "url": "https://en.wiktionary.org/wiki/nurse",
+      "views7d": 128,
+      "firstSeen": "2026-12-18",
+      "score": 2.055
     },
     {
       "term": "puve",
@@ -129,20 +96,20 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/puve",
-      "views7d": 76,
+      "views7d": 112,
       "firstSeen": "2026-12-17",
-      "score": 1.943
+      "score": 2.027
     },
     {
-      "term": "ice soup",
+      "term": "gigabait",
       "kind": "slang",
       "sources": [
         "wiktionary"
       ],
-      "url": "https://en.wiktionary.org/wiki/ice_soup",
-      "views7d": 70,
+      "url": "https://en.wiktionary.org/wiki/gigabait",
+      "views7d": 98,
       "firstSeen": "2026-12-17",
-      "score": 1.926
+      "score": 1.998
     },
     {
       "term": "gay fanfiction problem",
@@ -151,9 +118,53 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/gay_fanfiction_problem",
-      "views7d": 64,
+      "views7d": 81,
       "firstSeen": "2026-12-17",
-      "score": 1.906
+      "score": 1.957
+    },
+    {
+      "term": "giga",
+      "kind": "slang",
+      "sources": [
+        "wiktionary"
+      ],
+      "url": "https://en.wiktionary.org/wiki/giga",
+      "views7d": 78,
+      "firstSeen": "2026-12-17",
+      "score": 1.949
+    },
+    {
+      "term": "roach",
+      "kind": "slang",
+      "sources": [
+        "wiktionary"
+      ],
+      "url": "https://en.wiktionary.org/wiki/roach",
+      "views7d": 75,
+      "firstSeen": "2026-12-17",
+      "score": 1.94
+    },
+    {
+      "term": "zull",
+      "kind": "slang",
+      "sources": [
+        "wiktionary"
+      ],
+      "url": "https://en.wiktionary.org/wiki/zull",
+      "views7d": 75,
+      "firstSeen": "2026-12-17",
+      "score": 1.94
+    },
+    {
+      "term": "ice soup",
+      "kind": "slang",
+      "sources": [
+        "wiktionary"
+      ],
+      "url": "https://en.wiktionary.org/wiki/ice_soup",
+      "views7d": 74,
+      "firstSeen": "2026-12-17",
+      "score": 1.938
     },
     {
       "term": "cheese touch",
@@ -162,17 +173,28 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/cheese_touch",
-      "views7d": 59,
+      "views7d": 68,
       "firstSeen": "2026-12-17",
-      "score": 1.889
+      "score": 1.919
     },
     {
-      "term": "bobot",
+      "term": "poopenfarten",
       "kind": "slang",
       "sources": [
         "wiktionary"
       ],
-      "url": "https://en.wiktionary.org/wiki/bobot",
+      "url": "https://en.wiktionary.org/wiki/poopenfarten",
+      "views7d": 65,
+      "firstSeen": "2026-12-17",
+      "score": 1.91
+    },
+    {
+      "term": "in one's walls",
+      "kind": "slang",
+      "sources": [
+        "wiktionary"
+      ],
+      "url": "https://en.wiktionary.org/wiki/in_one%27s_walls",
       "views7d": 51,
       "firstSeen": "2026-12-17",
       "score": 1.858
@@ -189,26 +211,15 @@
       "score": 1.854
     },
     {
-      "term": "in one's walls",
+      "term": "bobot",
       "kind": "slang",
       "sources": [
         "wiktionary"
       ],
-      "url": "https://en.wiktionary.org/wiki/in_one%27s_walls",
+      "url": "https://en.wiktionary.org/wiki/bobot",
       "views7d": 47,
       "firstSeen": "2026-12-17",
       "score": 1.841
-    },
-    {
-      "term": "zull",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/zull",
-      "views7d": 42,
-      "firstSeen": "2026-12-17",
-      "score": 1.817
     },
     {
       "term": "SNCA",
@@ -217,9 +228,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/SNCA",
-      "views7d": 31,
+      "views7d": 38,
       "firstSeen": "2026-12-17",
-      "score": 1.753
+      "score": 1.796
     },
     {
       "term": "slop grenade",
@@ -253,17 +264,6 @@
       "views7d": 22,
       "firstSeen": "2026-12-17",
       "score": 1.681
-    },
-    {
-      "term": "hurtbox",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/hurtbox",
-      "views7d": 21,
-      "firstSeen": "2026-12-17",
-      "score": 1.671
     },
     {
       "term": "Frutiger Aero",
