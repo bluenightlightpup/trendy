@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "timestamp": "2026-12-18T16:49:27Z",
+  "timestamp": "2026-12-19T15:56:20Z",
   "signals": 246,
   "requests": 289,
   "adapters": [
@@ -97,7 +97,7 @@
   ],
   "trends": {
     "added": 0,
-    "updated": 23,
+    "updated": 20,
     "lifecycleChanged": 0,
     "withSignal": 45,
     "pinned": 0,
@@ -114,9 +114,9 @@
   },
   "candidates": {
     "total": 30,
-    "new": 1,
+    "new": 0,
     "dropped": {
-      "unsafe": 8,
+      "unsafe": 6,
       "known": 1,
       "shape": 33
     }
@@ -125,7 +125,7 @@
     "trends": true,
     "candidates": true
   },
-  "cacheVersion": 24,
+  "cacheVersion": 25,
   "paths": {
     "trends": "web/data/trends.json",
     "candidates": "radar/out/CANDIDATES.md"
