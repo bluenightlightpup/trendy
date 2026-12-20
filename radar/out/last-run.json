@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "timestamp": "2026-12-19T15:56:20Z",
+  "timestamp": "2026-12-20T16:12:16Z",
   "signals": 246,
-  "requests": 289,
+  "requests": 292,
   "adapters": [
     {
       "source": "google_trends",
@@ -19,8 +19,8 @@
       "ok": true,
       "skipped": false,
       "signal_count": 130,
-      "error": null,
-      "notes": "246 requests so far; 0 errors"
+      "error": "sp-superteam: HTTP 429",
+      "notes": "249 requests so far; 1 errors"
     },
     {
       "source": "wiktionary_new",
@@ -99,7 +99,7 @@
     "added": 0,
     "updated": 20,
     "lifecycleChanged": 0,
-    "withSignal": 45,
+    "withSignal": 44,
     "pinned": 0,
     "total": 181,
     "rising": [],
@@ -114,18 +114,18 @@
   },
   "candidates": {
     "total": 30,
-    "new": 0,
+    "new": 2,
     "dropped": {
       "unsafe": 6,
       "known": 1,
-      "shape": 33
+      "shape": 31
     }
   },
   "changed": {
     "trends": true,
     "candidates": true
   },
-  "cacheVersion": 25,
+  "cacheVersion": 26,
   "paths": {
     "trends": "web/data/trends.json",
     "candidates": "radar/out/CANDIDATES.md"
