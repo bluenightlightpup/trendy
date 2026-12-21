@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "candidates": [
     {
       "term": "gigaquote",
@@ -19,7 +19,7 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/pord",
-      "views7d": 872,
+      "views7d": 997,
       "firstSeen": "2026-12-17",
       "score": 2.25
     },
@@ -30,7 +30,7 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/sicnorp",
-      "views7d": 687,
+      "views7d": 802,
       "firstSeen": "2026-12-17",
       "score": 2.25
     },
@@ -41,9 +41,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/kirk",
-      "views7d": 285,
+      "views7d": 296,
       "firstSeen": "2026-12-17",
-      "score": 2.228
+      "score": 2.236
     },
     {
       "term": "gwip",
@@ -52,20 +52,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/gwip",
-      "views7d": 198,
+      "views7d": 226,
       "firstSeen": "2026-12-17",
-      "score": 2.149
-    },
-    {
-      "term": "gay fanfiction problem",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/gay_fanfiction_problem",
-      "views7d": 176,
-      "firstSeen": "2026-12-17",
-      "score": 2.124
+      "score": 2.178
     },
     {
       "term": "trian",
@@ -74,9 +63,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/trian",
-      "views7d": 167,
+      "views7d": 204,
       "firstSeen": "2026-12-17",
-      "score": 2.113
+      "score": 2.156
     },
     {
       "term": "puve",
@@ -85,20 +74,20 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/puve",
-      "views7d": 163,
+      "views7d": 183,
       "firstSeen": "2026-12-17",
-      "score": 2.107
+      "score": 2.132
     },
     {
-      "term": "TFD",
+      "term": "gay fanfiction problem",
       "kind": "slang",
       "sources": [
         "wiktionary"
       ],
-      "url": "https://en.wiktionary.org/wiki/TFD",
-      "views7d": 140,
+      "url": "https://en.wiktionary.org/wiki/gay_fanfiction_problem",
+      "views7d": 180,
       "firstSeen": "2026-12-17",
-      "score": 2.075
+      "score": 2.129
     },
     {
       "term": "nurse",
@@ -112,15 +101,26 @@
       "score": 2.055
     },
     {
+      "term": "TFD",
+      "kind": "slang",
+      "sources": [
+        "wiktionary"
+      ],
+      "url": "https://en.wiktionary.org/wiki/TFD",
+      "views7d": 127,
+      "firstSeen": "2026-12-17",
+      "score": 2.054
+    },
+    {
       "term": "zull",
       "kind": "slang",
       "sources": [
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/zull",
-      "views7d": 103,
+      "views7d": 125,
       "firstSeen": "2026-12-17",
-      "score": 2.009
+      "score": 2.05
     },
     {
       "term": "giga",
@@ -140,9 +140,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/gigabait",
-      "views7d": 79,
+      "views7d": 85,
       "firstSeen": "2026-12-17",
-      "score": 1.952
+      "score": 1.967
     },
     {
       "term": "cheese touch",
@@ -151,9 +151,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/cheese_touch",
-      "views7d": 78,
+      "views7d": 82,
       "firstSeen": "2026-12-17",
-      "score": 1.949
+      "score": 1.96
     },
     {
       "term": "roach",
@@ -162,20 +162,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/roach",
-      "views7d": 72,
+      "views7d": 82,
       "firstSeen": "2026-12-17",
-      "score": 1.932
-    },
-    {
-      "term": "in one's walls",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/in_one%27s_walls",
-      "views7d": 53,
-      "firstSeen": "2026-12-17",
-      "score": 1.866
+      "score": 1.96
     },
     {
       "term": "SNCA",
@@ -184,9 +173,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/SNCA",
-      "views7d": 53,
+      "views7d": 58,
       "firstSeen": "2026-12-17",
-      "score": 1.866
+      "score": 1.885
     },
     {
       "term": "dashcam music theory",
@@ -195,9 +184,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/dashcam_music_theory",
-      "views7d": 51,
+      "views7d": 52,
       "firstSeen": "2026-12-17",
-      "score": 1.858
+      "score": 1.862
     },
     {
       "term": "euphoria boner",
@@ -206,20 +195,31 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/euphoria_boner",
-      "views7d": 43,
+      "views7d": 49,
       "firstSeen": "2026-12-20",
-      "score": 1.822
+      "score": 1.849
     },
     {
-      "term": "ice soup",
+      "term": "oomf",
       "kind": "slang",
       "sources": [
         "wiktionary"
       ],
-      "url": "https://en.wiktionary.org/wiki/ice_soup",
-      "views7d": 38,
-      "firstSeen": "2026-12-17",
-      "score": 1.796
+      "url": "https://en.wiktionary.org/wiki/oomf",
+      "views7d": 32,
+      "firstSeen": "2026-12-21",
+      "score": 1.759
+    },
+    {
+      "term": "nothinguationship",
+      "kind": "slang",
+      "sources": [
+        "wiktionary"
+      ],
+      "url": "https://en.wiktionary.org/wiki/nothinguationship",
+      "views7d": 31,
+      "firstSeen": "2026-12-21",
+      "score": 1.753
     },
     {
       "term": "poopenfarten",
@@ -228,31 +228,19 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/poopenfarten",
-      "views7d": 34,
-      "firstSeen": "2026-12-17",
-      "score": 1.772
-    },
-    {
-      "term": "slop grenade",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/slop_grenade",
       "views7d": 30,
       "firstSeen": "2026-12-17",
       "score": 1.746
     },
     {
-      "term": "bobot",
-      "kind": "slang",
+      "term": "AI Saberspark Raised Fist",
+      "kind": "meme",
       "sources": [
-        "wiktionary"
+        "knowyourmeme"
       ],
-      "url": "https://en.wiktionary.org/wiki/bobot",
-      "views7d": 22,
-      "firstSeen": "2026-12-17",
-      "score": 1.681
+      "url": "https://knowyourmeme.com/memes/ai-saberspark-raised-fist",
+      "firstSeen": "2026-12-21",
+      "score": 0.8
     },
     {
       "term": "Chud Fatigue",
@@ -282,6 +270,16 @@
       ],
       "url": "https://knowyourmeme.com/memes/lucia-will-appreciate-this",
       "firstSeen": "2026-12-17",
+      "score": 0.8
+    },
+    {
+      "term": "New Cartoon Crush Unlocked!",
+      "kind": "meme",
+      "sources": [
+        "knowyourmeme"
+      ],
+      "url": "https://knowyourmeme.com/memes/new-cartoon-crush-unlocked",
+      "firstSeen": "2026-12-21",
       "score": 0.8
     },
     {
