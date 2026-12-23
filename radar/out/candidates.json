@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "candidates": [
     {
       "term": "gigaquote",
@@ -19,7 +19,7 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/pord",
-      "views7d": 1245,
+      "views7d": 1253,
       "firstSeen": "2026-12-17",
       "score": 2.25
     },
@@ -30,7 +30,7 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/sicnorp",
-      "views7d": 941,
+      "views7d": 893,
       "firstSeen": "2026-12-17",
       "score": 2.25
     },
@@ -41,20 +41,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/kirk",
-      "views7d": 306,
+      "views7d": 275,
       "firstSeen": "2026-12-17",
-      "score": 2.244
-    },
-    {
-      "term": "gwip",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/gwip",
-      "views7d": 244,
-      "firstSeen": "2026-12-17",
-      "score": 2.195
+      "score": 2.22
     },
     {
       "term": "trian",
@@ -63,9 +52,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/trian",
-      "views7d": 244,
+      "views7d": 232,
       "firstSeen": "2026-12-17",
-      "score": 2.195
+      "score": 2.184
     },
     {
       "term": "puve",
@@ -74,9 +63,20 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/puve",
-      "views7d": 195,
+      "views7d": 204,
       "firstSeen": "2026-12-17",
-      "score": 2.146
+      "score": 2.156
+    },
+    {
+      "term": "gwip",
+      "kind": "slang",
+      "sources": [
+        "wiktionary"
+      ],
+      "url": "https://en.wiktionary.org/wiki/gwip",
+      "views7d": 191,
+      "firstSeen": "2026-12-17",
+      "score": 2.142
     },
     {
       "term": "gay fanfiction problem",
@@ -85,9 +85,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/gay_fanfiction_problem",
-      "views7d": 180,
+      "views7d": 176,
       "firstSeen": "2026-12-17",
-      "score": 2.129
+      "score": 2.124
     },
     {
       "term": "zull",
@@ -96,9 +96,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/zull",
-      "views7d": 143,
+      "views7d": 137,
       "firstSeen": "2026-12-17",
-      "score": 2.079
+      "score": 2.07
     },
     {
       "term": "nurse",
@@ -121,6 +121,17 @@
       "views7d": 120,
       "firstSeen": "2026-12-17",
       "score": 2.041
+    },
+    {
+      "term": "euphoria boner",
+      "kind": "slang",
+      "sources": [
+        "wiktionary"
+      ],
+      "url": "https://en.wiktionary.org/wiki/euphoria_boner",
+      "views7d": 103,
+      "firstSeen": "2026-12-20",
+      "score": 2.009
     },
     {
       "term": "giga",
@@ -151,31 +162,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/roach",
-      "views7d": 78,
+      "views7d": 76,
       "firstSeen": "2026-12-17",
-      "score": 1.949
-    },
-    {
-      "term": "euphoria boner",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/euphoria_boner",
-      "views7d": 66,
-      "firstSeen": "2026-12-20",
-      "score": 1.913
-    },
-    {
-      "term": "SNCA",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/SNCA",
-      "views7d": 59,
-      "firstSeen": "2026-12-17",
-      "score": 1.889
+      "score": 1.943
     },
     {
       "term": "nothinguationship",
@@ -184,31 +173,20 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/nothinguationship",
-      "views7d": 49,
+      "views7d": 59,
       "firstSeen": "2026-12-21",
-      "score": 1.849
+      "score": 1.889
     },
     {
-      "term": "cheese touch",
+      "term": "SNCA",
       "kind": "slang",
       "sources": [
         "wiktionary"
       ],
-      "url": "https://en.wiktionary.org/wiki/cheese_touch",
-      "views7d": 43,
+      "url": "https://en.wiktionary.org/wiki/SNCA",
+      "views7d": 52,
       "firstSeen": "2026-12-17",
-      "score": 1.822
-    },
-    {
-      "term": "poopenfarten",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/poopenfarten",
-      "views7d": 33,
-      "firstSeen": "2026-12-17",
-      "score": 1.766
+      "score": 1.862
     },
     {
       "term": "oomf",
@@ -217,20 +195,42 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/oomf",
-      "views7d": 29,
+      "views7d": 42,
       "firstSeen": "2026-12-21",
-      "score": 1.739
+      "score": 1.817
     },
     {
-      "term": "rabbit holing",
+      "term": "GLMV",
       "kind": "slang",
       "sources": [
         "wiktionary"
       ],
-      "url": "https://en.wiktionary.org/wiki/rabbit_holing",
-      "views7d": 29,
-      "firstSeen": "2026-12-22",
-      "score": 1.739
+      "url": "https://en.wiktionary.org/wiki/GLMV",
+      "views7d": 37,
+      "firstSeen": "2026-12-23",
+      "score": 1.79
+    },
+    {
+      "term": "cheese touch",
+      "kind": "slang",
+      "sources": [
+        "wiktionary"
+      ],
+      "url": "https://en.wiktionary.org/wiki/cheese_touch",
+      "views7d": 34,
+      "firstSeen": "2026-12-17",
+      "score": 1.772
+    },
+    {
+      "term": "poopenfarten",
+      "kind": "slang",
+      "sources": [
+        "wiktionary"
+      ],
+      "url": "https://en.wiktionary.org/wiki/poopenfarten",
+      "views7d": 34,
+      "firstSeen": "2026-12-17",
+      "score": 1.772
     },
     {
       "term": "AI Saberspark Raised Fist",
