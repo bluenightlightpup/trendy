@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "candidates": [
     {
       "term": "gigaquote",
@@ -19,7 +19,7 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/pord",
-      "views7d": 1253,
+      "views7d": 1282,
       "firstSeen": "2026-12-17",
       "score": 2.25
     },
@@ -30,20 +30,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/sicnorp",
-      "views7d": 893,
+      "views7d": 836,
       "firstSeen": "2026-12-17",
       "score": 2.25
-    },
-    {
-      "term": "kirk",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/kirk",
-      "views7d": 275,
-      "firstSeen": "2026-12-17",
-      "score": 2.22
     },
     {
       "term": "trian",
@@ -52,6 +41,17 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/trian",
+      "views7d": 237,
+      "firstSeen": "2026-12-17",
+      "score": 2.188
+    },
+    {
+      "term": "kirk",
+      "kind": "slang",
+      "sources": [
+        "wiktionary"
+      ],
+      "url": "https://en.wiktionary.org/wiki/kirk",
       "views7d": 232,
       "firstSeen": "2026-12-17",
       "score": 2.184
@@ -63,20 +63,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/puve",
-      "views7d": 204,
+      "views7d": 192,
       "firstSeen": "2026-12-17",
-      "score": 2.156
-    },
-    {
-      "term": "gwip",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/gwip",
-      "views7d": 191,
-      "firstSeen": "2026-12-17",
-      "score": 2.142
+      "score": 2.143
     },
     {
       "term": "gay fanfiction problem",
@@ -85,20 +74,20 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/gay_fanfiction_problem",
-      "views7d": 176,
+      "views7d": 179,
       "firstSeen": "2026-12-17",
-      "score": 2.124
+      "score": 2.128
     },
     {
-      "term": "zull",
+      "term": "gwip",
       "kind": "slang",
       "sources": [
         "wiktionary"
       ],
-      "url": "https://en.wiktionary.org/wiki/zull",
-      "views7d": 137,
+      "url": "https://en.wiktionary.org/wiki/gwip",
+      "views7d": 166,
       "firstSeen": "2026-12-17",
-      "score": 2.07
+      "score": 2.111
     },
     {
       "term": "nurse",
@@ -112,15 +101,26 @@
       "score": 2.055
     },
     {
+      "term": "zull",
+      "kind": "slang",
+      "sources": [
+        "wiktionary"
+      ],
+      "url": "https://en.wiktionary.org/wiki/zull",
+      "views7d": 123,
+      "firstSeen": "2026-12-17",
+      "score": 2.047
+    },
+    {
       "term": "TFD",
       "kind": "slang",
       "sources": [
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/TFD",
-      "views7d": 120,
+      "views7d": 119,
       "firstSeen": "2026-12-17",
-      "score": 2.041
+      "score": 2.04
     },
     {
       "term": "euphoria boner",
@@ -134,6 +134,17 @@
       "score": 2.009
     },
     {
+      "term": "gigabait",
+      "kind": "slang",
+      "sources": [
+        "wiktionary"
+      ],
+      "url": "https://en.wiktionary.org/wiki/gigabait",
+      "views7d": 101,
+      "firstSeen": "2026-12-17",
+      "score": 2.004
+    },
+    {
       "term": "giga",
       "kind": "slang",
       "sources": [
@@ -145,26 +156,15 @@
       "score": 1.996
     },
     {
-      "term": "gigabait",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/gigabait",
-      "views7d": 88,
-      "firstSeen": "2026-12-17",
-      "score": 1.975
-    },
-    {
       "term": "roach",
       "kind": "slang",
       "sources": [
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/roach",
-      "views7d": 76,
+      "views7d": 73,
       "firstSeen": "2026-12-17",
-      "score": 1.943
+      "score": 1.935
     },
     {
       "term": "nothinguationship",
@@ -173,20 +173,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/nothinguationship",
-      "views7d": 59,
+      "views7d": 65,
       "firstSeen": "2026-12-21",
-      "score": 1.889
-    },
-    {
-      "term": "SNCA",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/SNCA",
-      "views7d": 52,
-      "firstSeen": "2026-12-17",
-      "score": 1.862
+      "score": 1.91
     },
     {
       "term": "oomf",
@@ -195,9 +184,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/oomf",
-      "views7d": 42,
+      "views7d": 50,
       "firstSeen": "2026-12-21",
-      "score": 1.817
+      "score": 1.854
     },
     {
       "term": "GLMV",
@@ -206,20 +195,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/GLMV",
-      "views7d": 37,
+      "views7d": 41,
       "firstSeen": "2026-12-23",
-      "score": 1.79
-    },
-    {
-      "term": "cheese touch",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/cheese_touch",
-      "views7d": 34,
-      "firstSeen": "2026-12-17",
-      "score": 1.772
+      "score": 1.812
     },
     {
       "term": "poopenfarten",
@@ -228,8 +206,30 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/poopenfarten",
-      "views7d": 34,
+      "views7d": 38,
       "firstSeen": "2026-12-17",
+      "score": 1.796
+    },
+    {
+      "term": "SNCA",
+      "kind": "slang",
+      "sources": [
+        "wiktionary"
+      ],
+      "url": "https://en.wiktionary.org/wiki/SNCA",
+      "views7d": 37,
+      "firstSeen": "2026-12-17",
+      "score": 1.79
+    },
+    {
+      "term": "rabbit holing",
+      "kind": "slang",
+      "sources": [
+        "wiktionary"
+      ],
+      "url": "https://en.wiktionary.org/wiki/rabbit_holing",
+      "views7d": 34,
+      "firstSeen": "2026-12-24",
       "score": 1.772
     },
     {
