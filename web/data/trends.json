@@ -5,7 +5,7 @@
     "summary": "Winning a looks comparison so hard you ‘mog’ the other person.",
     "originStory": "Looksmaxxing forums → TikTok/brainrot speech. Often a joke ranking; sometimes a mean dunk.",
     "world": "TikTok",
-    "heatScore": 0.98,
+    "heatScore": 0.99,
     "lifecycle": "peaking",
     "age": "Gen Z",
     "tags": [
@@ -20,7 +20,7 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "mogging",
-      "views7d": 89,
+      "views7d": 90,
       "weekOverWeek": 1.2
     }
   },
@@ -55,7 +55,7 @@
     "summary": "Doing something cool on purpose to collect social points.",
     "originStory": "Gaming/stream slang for stacking intangible 'aura' — now used on TikTok whenever someone flexes quietly for the clip.",
     "world": "TikTok",
-    "heatScore": 0.83,
+    "heatScore": 0.82,
     "lifecycle": "peaking",
     "age": "Gen Z",
     "tags": [
@@ -70,8 +70,8 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "aura farming",
-      "views7d": 66,
-      "weekOverWeek": 0.8
+      "views7d": 71,
+      "weekOverWeek": 0.9
     }
   },
   {
@@ -197,7 +197,7 @@
     "summary": "More than friends, less than a defined relationship.",
     "originStory": "Label for ambiguous romantic bonds. Useful when 'what are we?' has no clean answer yet.",
     "world": "Dating",
-    "heatScore": 0.91,
+    "heatScore": 0.92,
     "lifecycle": "peaking",
     "age": "Mixed",
     "tags": [
@@ -211,7 +211,7 @@
       "source": "wiktionary-pageviews",
       "term": "situationship",
       "views7d": 160,
-      "weekOverWeek": 1.2
+      "weekOverWeek": 1.1
     }
   },
   {
@@ -252,8 +252,8 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "alpha",
-      "views7d": 110,
-      "weekOverWeek": 1.0
+      "views7d": 96,
+      "weekOverWeek": 0.8
     }
   },
   {
@@ -262,7 +262,7 @@
     "summary": "Gaming roast: the problem isn't the game — it's you.",
     "originStory": "Born in competitive gaming chats as a deadpan dismissal of complaints. Migrated to general internet as playful (or petty) roast.",
     "world": "Gaming",
-    "heatScore": 0.91,
+    "heatScore": 0.93,
     "lifecycle": "peaking",
     "age": "Gen Z",
     "tags": [
@@ -276,8 +276,8 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "skill issue",
-      "views7d": 59,
-      "weekOverWeek": 1.1
+      "views7d": 73,
+      "weekOverWeek": 1.4
     }
   },
   {
@@ -303,7 +303,7 @@
     "summary": "Charisma as a verb and a noun — especially flirtation game.",
     "originStory": "Short for charisma, popularized by streamer Kai Cenat and Gen Z slang. Oxford named it Word of the Year in 2023.",
     "world": "Internet culture",
-    "heatScore": 0.85,
+    "heatScore": 0.89,
     "lifecycle": "peaking",
     "age": "Gen Z",
     "tags": [
@@ -317,8 +317,8 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "rizz",
-      "views7d": 360,
-      "weekOverWeek": 1.4
+      "views7d": 580,
+      "weekOverWeek": 2.2
     }
   },
   {
@@ -476,7 +476,7 @@
     "summary": "Money / winning financially ('secure the bag').",
     "originStory": "Accessible hustle slang. Not always literal cash — sometimes any win.",
     "world": "Money",
-    "heatScore": 0.78,
+    "heatScore": 0.77,
     "lifecycle": "peaking",
     "tags": [
       "money",
@@ -489,7 +489,7 @@
       "source": "wiktionary-pageviews",
       "term": "bag",
       "views7d": 210,
-      "weekOverWeek": 1.0
+      "weekOverWeek": 0.9
     }
   },
   {
@@ -573,7 +573,7 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "unc",
-      "views7d": 170,
+      "views7d": 180,
       "weekOverWeek": 1.0
     }
   },
@@ -597,7 +597,7 @@
     "summary": "Joke about holding off right before a payoff — the word comes from a sexual meaning, so it reads as innuendo.",
     "originStory": "Older slang recycled as a TikTok/stream bit about stretching tension. Casual use is usually the joke, not a how-to.",
     "world": "TikTok",
-    "heatScore": 0.84,
+    "heatScore": 0.85,
     "lifecycle": "rising",
     "tags": [
       "edging",
@@ -610,7 +610,7 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "edging",
-      "views7d": 62,
+      "views7d": 64,
       "weekOverWeek": 1.2
     }
   },
@@ -626,7 +626,13 @@
       "slang",
       "emphasis"
     ],
-    "age": "Gen Z"
+    "age": "Gen Z",
+    "radar": {
+      "source": "wiktionary-pageviews",
+      "term": "no cap",
+      "views7d": 52,
+      "weekOverWeek": 1.0
+    }
   },
   {
     "id": "sp-l",
@@ -797,7 +803,7 @@
     "summary": "A mocking insult for robots and AI chatbots.",
     "originStory": "From Star Wars: first in the 2005 game Republic Commando, then The Clone Wars, where troops use it for battle droids. It went mainstream online in 2025. Merriam-Webster added it in January 2026.",
     "world": "Internet culture",
-    "heatScore": 0.79,
+    "heatScore": 0.8,
     "lifecycle": "peaking",
     "age": "Gen Z",
     "tags": [
@@ -863,8 +869,8 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "cooked",
-      "views7d": 100,
-      "weekOverWeek": 0.9
+      "views7d": 110,
+      "weekOverWeek": 1.0
     }
   },
   {
@@ -915,7 +921,7 @@
     "summary": "Wanting two people together (fictional or real).",
     "originStory": "Fandom verb/noun. Keep it respectful — Trendy explains the slang, not the parasocial spiral.",
     "world": "Music / fandom",
-    "heatScore": 0.71,
+    "heatScore": 0.7,
     "lifecycle": "peaking",
     "tags": [
       "fandom",
@@ -925,8 +931,8 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "ship",
-      "views7d": 220,
-      "weekOverWeek": 0.8
+      "views7d": 240,
+      "weekOverWeek": 0.9
     }
   },
   {
@@ -949,7 +955,7 @@
     "summary": "Gen Alpha / TikTok brainrot catchphrase — yelled for the bit, not a literal code.",
     "originStory": "Exploded via TikTok sounds (notably Skrilla’s “Doot Doot (6 7)”) and hallway/copycat energy. Meaning is intentionally fuzzy: the meme is participating in the noise. Dictionary.com made it the 2025 Word of the Year and Lake Superior State University put it first on its 2026 Banished Words list, so it has passed peak and now lives mostly with younger kids.",
     "world": "TikTok",
-    "heatScore": 0.67,
+    "heatScore": 0.65,
     "lifecycle": "cooling",
     "age": "Gen Alpha",
     "tags": [
@@ -968,8 +974,8 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "67",
-      "views7d": 120,
-      "weekOverWeek": 0.8
+      "views7d": 110,
+      "weekOverWeek": 0.7
     }
   },
   {
@@ -1162,7 +1168,7 @@
     "summary": "Winning despite terrible odds.",
     "originStory": "Esports highlight word that crossed into sports and everyday 'came through' praise.",
     "world": "Gaming",
-    "heatScore": 0.77,
+    "heatScore": 0.78,
     "lifecycle": "peaking",
     "tags": [
       "gaming",
@@ -1184,7 +1190,7 @@
     "summary": "Having zero flirtation game (affectionate roast).",
     "originStory": "Opposite of rizz. Often self-deprecating in group chats.",
     "world": "Dating",
-    "heatScore": 0.74,
+    "heatScore": 0.78,
     "lifecycle": "rising",
     "tags": [
       "dating",
@@ -1194,8 +1200,8 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "rizzless",
-      "views7d": 180,
-      "weekOverWeek": 15.1
+      "views7d": 610,
+      "weekOverWeek": 50.1
     }
   },
   {
@@ -1244,7 +1250,7 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "copium",
-      "views7d": 110,
+      "views7d": 120,
       "weekOverWeek": 1.0
     }
   },
@@ -1287,8 +1293,8 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "dance",
-      "views7d": 220,
-      "weekOverWeek": 1.0
+      "views7d": 210,
+      "weekOverWeek": 0.9
     }
   },
   {
@@ -1332,7 +1338,7 @@
     "summary": "Faking an identity or lifestyle to look cool — a poser.",
     "originStory": "From 'live action role play'. Mental Floss says it began in gaming communities for role-playing characters and became a general put-down. Google listed it among 2026's most-searched teen slang (NY Post, Mental Floss).",
     "world": "Internet culture",
-    "heatScore": 0.74,
+    "heatScore": 0.73,
     "lifecycle": "peaking",
     "age": "Gen Z",
     "tags": [
@@ -1346,8 +1352,8 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "larp",
-      "views7d": 180,
-      "weekOverWeek": 1.0
+      "views7d": 150,
+      "weekOverWeek": 0.8
     }
   },
   {
@@ -1371,7 +1377,7 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "chopped",
-      "views7d": 96,
+      "views7d": 94,
       "weekOverWeek": 1.1
     }
   },
@@ -1428,7 +1434,7 @@
     "summary": "Coordinated plays to boost charts.",
     "originStory": "Fandom labor: playlists, multiple devices, and chart rules discourse.",
     "world": "Music / fandom",
-    "heatScore": 0.75,
+    "heatScore": 0.76,
     "lifecycle": "peaking",
     "tags": [
       "fandom",
@@ -1438,8 +1444,8 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "stream",
-      "views7d": 200,
-      "weekOverWeek": 1.2
+      "views7d": 210,
+      "weekOverWeek": 1.3
     }
   },
   {
@@ -1507,7 +1513,7 @@
     "summary": "Looks Good To Me — code review approval.",
     "originStory": "Engineering shorthand that escaped into design docs and Slack thumbs-up culture.",
     "world": "Work / tech",
-    "heatScore": 0.76,
+    "heatScore": 0.79,
     "lifecycle": "rising",
     "tags": [
       "work",
@@ -1832,7 +1838,7 @@
     "summary": "Low-effort, chaotic animation edits where a cutout is stretched, spun and bounced to funk music.",
     "originStory": "Spread on TikTok in 2026; Know Your Meme lists it under its Tweening/Inbetweening entry (which links it to the earlier 'Invincible wobble' edits from March–April 2026).",
     "world": "TikTok",
-    "heatScore": 0.7,
+    "heatScore": 0.74,
     "lifecycle": "rising",
     "age": "Gen Alpha",
     "tags": [
@@ -1846,8 +1852,8 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "Tweenslop",
-      "views7d": 72,
-      "weekOverWeek": 15.4
+      "views7d": 82,
+      "weekOverWeek": 17.4
     }
   },
   {
@@ -1866,8 +1872,8 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "buff",
-      "views7d": 120,
-      "weekOverWeek": 1.1
+      "views7d": 110,
+      "weekOverWeek": 1.0
     }
   },
   {
@@ -2028,7 +2034,7 @@
     "summary": "Casual 'honestly / sincerely' — lowkey + genuinely.",
     "originStory": "First seen on TikTok in November 2025 (earliest known: @cammmmmm22's caption on a meme about fitness influencer Ashton Hall), per Dictionary.com; it grew through 2026.",
     "world": "TikTok",
-    "heatScore": 0.52,
+    "heatScore": 0.53,
     "lifecycle": "peaking",
     "age": "Gen Alpha",
     "tags": [
@@ -2042,8 +2048,8 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "lowkenuinely",
-      "views7d": 180,
-      "weekOverWeek": 1.0
+      "views7d": 190,
+      "weekOverWeek": 1.1
     }
   },
   {
@@ -2070,7 +2076,7 @@
     "summary": "A hopeful trend of being playful and silly — bright colors, crafts, childlike wonder.",
     "originStory": "Named in the BBC's Nov 27, 2026 list of ten slang words defining the year; the example was e-bike jousting events in London in October.",
     "world": "TikTok",
-    "heatScore": 0.66,
+    "heatScore": 0.67,
     "lifecycle": "rising",
     "age": "Gen Z",
     "tags": [
@@ -2084,7 +2090,7 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "whimsy",
-      "views7d": 170,
+      "views7d": 180,
       "weekOverWeek": 1.1
     }
   },
@@ -2265,7 +2271,7 @@
     "summary": "Debating trivia instead of hard problems.",
     "originStory": "From Parkinson's law of triviality — beloved eng meme.",
     "world": "Work / tech",
-    "heatScore": 0.44,
+    "heatScore": 0.41,
     "lifecycle": "rising",
     "tags": [
       "work",
@@ -2276,8 +2282,8 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "bikeshedding",
-      "views7d": 170,
-      "weekOverWeek": 0.7
+      "views7d": 160,
+      "weekOverWeek": 0.6
     }
   },
   {
@@ -2501,7 +2507,7 @@
     "summary": "Killed in a single hit — or a take that ends debate.",
     "originStory": "Combat slang that became metaphor for anything decisive and sudden.",
     "world": "Gaming",
-    "heatScore": 0.54,
+    "heatScore": 0.55,
     "lifecycle": "cooling",
     "tags": [
       "gaming",
@@ -2511,7 +2517,7 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "one-shot",
-      "views7d": 50,
+      "views7d": 51,
       "weekOverWeek": 1.2
     }
   },
@@ -2599,8 +2605,8 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "sigma",
-      "views7d": 89,
-      "weekOverWeek": 1.0
+      "views7d": 99,
+      "weekOverWeek": 1.1
     }
   },
   {
@@ -2678,8 +2684,8 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "ate",
-      "views7d": 140,
-      "weekOverWeek": 0.9
+      "views7d": 160,
+      "weekOverWeek": 1.0
     }
   },
   {
@@ -2688,7 +2694,7 @@
     "summary": "Good game — or the toxic cousin that gloats after a win.",
     "originStory": "'GG' is polite end-of-match etiquette. 'GG EZ' twists it into a taunt. Many communities auto-mute EZ spam.",
     "world": "Gaming",
-    "heatScore": 0.61,
+    "heatScore": 0.62,
     "lifecycle": "cooling",
     "tags": [
       "gaming",
@@ -2699,7 +2705,7 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "gg",
-      "views7d": 62,
+      "views7d": 65,
       "weekOverWeek": 1.2
     }
   },
@@ -2768,7 +2774,7 @@
     "summary": "When replies/likes dunk on the original post.",
     "originStory": "Twitter/X culture: getting ratioed means the crowd disagreed harder than they agreed. Still used beyond that app.",
     "world": "Internet culture",
-    "heatScore": 0.46,
+    "heatScore": 0.45,
     "lifecycle": "cooling",
     "tags": [
       "social",
@@ -2780,8 +2786,8 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "ratio",
-      "views7d": 270,
-      "weekOverWeek": 1.0
+      "views7d": 250,
+      "weekOverWeek": 0.9
     }
   },
   {
@@ -2819,8 +2825,8 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "gyatt",
-      "views7d": 98,
-      "weekOverWeek": 0.9
+      "views7d": 100,
+      "weekOverWeek": 1.0
     }
   },
   {
@@ -2889,8 +2895,8 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "nah",
-      "views7d": 120,
-      "weekOverWeek": 0.8
+      "views7d": 130,
+      "weekOverWeek": 0.9
     }
   },
   {
@@ -2981,8 +2987,8 @@
     "radar": {
       "source": "wiktionary-pageviews",
       "term": "live",
-      "views7d": 280,
-      "weekOverWeek": 1.0
+      "views7d": 260,
+      "weekOverWeek": 0.9
     }
   },
   {
