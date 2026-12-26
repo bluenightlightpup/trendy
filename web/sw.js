@@ -1,5 +1,5 @@
 /* Trendy PWA — network-first for app/data so Decode lexicon updates stick */
-const CACHE = "trendy-v31";
+const CACHE = "trendy-v32";
 const PRECACHE = [
   "./",
   "./index.html",
