@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "candidates": [
     {
       "term": "gigaquote",
@@ -13,13 +13,24 @@
       "score": 2.25
     },
     {
+      "term": "pleccative",
+      "kind": "slang",
+      "sources": [
+        "wiktionary"
+      ],
+      "url": "https://en.wiktionary.org/wiki/pleccative",
+      "views7d": 1398,
+      "firstSeen": "2026-12-27",
+      "score": 2.25
+    },
+    {
       "term": "pord",
       "kind": "slang",
       "sources": [
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/pord",
-      "views7d": 1252,
+      "views7d": 1227,
       "firstSeen": "2026-12-17",
       "score": 2.25
     },
@@ -30,7 +41,7 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/sicnorp",
-      "views7d": 744,
+      "views7d": 705,
       "firstSeen": "2026-12-17",
       "score": 2.25
     },
@@ -41,9 +52,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/trian",
-      "views7d": 263,
+      "views7d": 267,
       "firstSeen": "2026-12-17",
-      "score": 2.211
+      "score": 2.214
     },
     {
       "term": "kirk",
@@ -52,9 +63,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/kirk",
-      "views7d": 196,
+      "views7d": 166,
       "firstSeen": "2026-12-17",
-      "score": 2.147
+      "score": 2.111
     },
     {
       "term": "puve",
@@ -63,31 +74,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/puve",
-      "views7d": 158,
+      "views7d": 144,
       "firstSeen": "2026-12-17",
-      "score": 2.101
-    },
-    {
-      "term": "gay fanfiction problem",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/gay_fanfiction_problem",
-      "views7d": 157,
-      "firstSeen": "2026-12-17",
-      "score": 2.099
-    },
-    {
-      "term": "gwip",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/gwip",
-      "views7d": 130,
-      "firstSeen": "2026-12-17",
-      "score": 2.059
+      "score": 2.081
     },
     {
       "term": "nurse",
@@ -101,15 +90,48 @@
       "score": 2.055
     },
     {
+      "term": "gwip",
+      "kind": "slang",
+      "sources": [
+        "wiktionary"
+      ],
+      "url": "https://en.wiktionary.org/wiki/gwip",
+      "views7d": 118,
+      "firstSeen": "2026-12-17",
+      "score": 2.038
+    },
+    {
+      "term": "oomf",
+      "kind": "slang",
+      "sources": [
+        "wiktionary"
+      ],
+      "url": "https://en.wiktionary.org/wiki/oomf",
+      "views7d": 106,
+      "firstSeen": "2026-12-21",
+      "score": 2.015
+    },
+    {
       "term": "TFD",
       "kind": "slang",
       "sources": [
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/TFD",
-      "views7d": 123,
+      "views7d": 106,
       "firstSeen": "2026-12-17",
-      "score": 2.047
+      "score": 2.015
+    },
+    {
+      "term": "gay fanfiction problem",
+      "kind": "slang",
+      "sources": [
+        "wiktionary"
+      ],
+      "url": "https://en.wiktionary.org/wiki/gay_fanfiction_problem",
+      "views7d": 105,
+      "firstSeen": "2026-12-17",
+      "score": 2.013
     },
     {
       "term": "euphoria boner",
@@ -123,15 +145,15 @@
       "score": 2.009
     },
     {
-      "term": "gigabait",
+      "term": "dogwater",
       "kind": "slang",
       "sources": [
         "wiktionary"
       ],
-      "url": "https://en.wiktionary.org/wiki/gigabait",
-      "views7d": 98,
-      "firstSeen": "2026-12-17",
-      "score": 1.998
+      "url": "https://en.wiktionary.org/wiki/dogwater",
+      "views7d": 102,
+      "firstSeen": "2026-12-27",
+      "score": 2.006
     },
     {
       "term": "giga",
@@ -145,15 +167,15 @@
       "score": 1.996
     },
     {
-      "term": "zull",
+      "term": "gigabait",
       "kind": "slang",
       "sources": [
         "wiktionary"
       ],
-      "url": "https://en.wiktionary.org/wiki/zull",
-      "views7d": 93,
+      "url": "https://en.wiktionary.org/wiki/gigabait",
+      "views7d": 97,
       "firstSeen": "2026-12-17",
-      "score": 1.987
+      "score": 1.996
     },
     {
       "term": "nothinguationship",
@@ -162,20 +184,20 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/nothinguationship",
-      "views7d": 89,
+      "views7d": 96,
       "firstSeen": "2026-12-21",
-      "score": 1.977
+      "score": 1.993
     },
     {
-      "term": "oomf",
+      "term": "zull",
       "kind": "slang",
       "sources": [
         "wiktionary"
       ],
-      "url": "https://en.wiktionary.org/wiki/oomf",
-      "views7d": 82,
-      "firstSeen": "2026-12-21",
-      "score": 1.96
+      "url": "https://en.wiktionary.org/wiki/zull",
+      "views7d": 88,
+      "firstSeen": "2026-12-17",
+      "score": 1.975
     },
     {
       "term": "roach",
@@ -184,42 +206,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/roach",
-      "views7d": 79,
+      "views7d": 87,
       "firstSeen": "2026-12-17",
-      "score": 1.952
-    },
-    {
-      "term": "rabbit holing",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/rabbit_holing",
-      "views7d": 59,
-      "firstSeen": "2026-12-24",
-      "score": 1.889
-    },
-    {
-      "term": "boaner",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/boaner",
-      "views7d": 54,
-      "firstSeen": "2026-12-25",
-      "score": 1.87
-    },
-    {
-      "term": "GLMV",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/GLMV",
-      "views7d": 53,
-      "firstSeen": "2026-12-23",
-      "score": 1.866
+      "score": 1.972
     },
     {
       "term": "chud out",
@@ -228,9 +217,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/chud_out",
-      "views7d": 50,
+      "views7d": 64,
       "firstSeen": "2026-12-26",
-      "score": 1.854
+      "score": 1.906
     },
     {
       "term": "AI Saberspark Raised Fist",
@@ -250,6 +239,16 @@
       ],
       "url": "https://knowyourmeme.com/memes/chud-fatigue",
       "firstSeen": "2026-12-20",
+      "score": 0.8
+    },
+    {
+      "term": "Evil Gotham Chess",
+      "kind": "meme",
+      "sources": [
+        "knowyourmeme"
+      ],
+      "url": "https://knowyourmeme.com/memes/evil-gotham-chess",
+      "firstSeen": "2026-12-27",
       "score": 0.8
     },
     {
