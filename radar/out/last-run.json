@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "timestamp": "2026-12-27T17:25:15Z",
+  "timestamp": "2026-12-28T21:33:15Z",
   "signals": 246,
-  "requests": 292,
+  "requests": 291,
   "adapters": [
     {
       "source": "google_trends",
@@ -20,7 +20,7 @@
       "skipped": false,
       "signal_count": 130,
       "error": "sp-superteam: HTTP 429",
-      "notes": "249 requests so far; 1 errors"
+      "notes": "248 requests so far; 1 errors"
     },
     {
       "source": "wiktionary_new",
@@ -97,14 +97,12 @@
   ],
   "trends": {
     "added": 0,
-    "updated": 24,
-    "lifecycleChanged": 1,
+    "updated": 27,
+    "lifecycleChanged": 0,
     "withSignal": 48,
     "pinned": 0,
     "total": 181,
-    "rising": [
-      "Skibidi Toilet"
-    ],
+    "rising": [],
     "cooling": [],
     "validationProblems": []
   },
@@ -116,18 +114,18 @@
   },
   "candidates": {
     "total": 30,
-    "new": 3,
+    "new": 1,
     "dropped": {
-      "unsafe": 3,
+      "unsafe": 5,
       "known": 2,
-      "shape": 26
+      "shape": 24
     }
   },
   "changed": {
     "trends": true,
     "candidates": true
   },
-  "cacheVersion": 33,
+  "cacheVersion": 34,
   "paths": {
     "trends": "web/data/trends.json",
     "candidates": "radar/out/CANDIDATES.md"
