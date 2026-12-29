@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "candidates": [
     {
       "term": "gigaquote",
@@ -19,7 +19,7 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/moon",
-      "views7d": 536,
+      "views7d": 579,
       "firstSeen": "2026-12-28",
       "score": 2.25
     },
@@ -41,7 +41,7 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/pord",
-      "views7d": 1101,
+      "views7d": 837,
       "firstSeen": "2026-12-17",
       "score": 2.25
     },
@@ -52,7 +52,7 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/sicnorp",
-      "views7d": 646,
+      "views7d": 565,
       "firstSeen": "2026-12-17",
       "score": 2.25
     },
@@ -63,20 +63,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/trian",
-      "views7d": 244,
+      "views7d": 232,
       "firstSeen": "2026-12-17",
-      "score": 2.195
-    },
-    {
-      "term": "kirk",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/kirk",
-      "views7d": 149,
-      "firstSeen": "2026-12-17",
-      "score": 2.088
+      "score": 2.184
     },
     {
       "term": "oomf",
@@ -85,9 +74,31 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/oomf",
-      "views7d": 135,
+      "views7d": 150,
       "firstSeen": "2026-12-21",
-      "score": 2.067
+      "score": 2.089
+    },
+    {
+      "term": "kirk",
+      "kind": "slang",
+      "sources": [
+        "wiktionary"
+      ],
+      "url": "https://en.wiktionary.org/wiki/kirk",
+      "views7d": 146,
+      "firstSeen": "2026-12-17",
+      "score": 2.084
+    },
+    {
+      "term": "dogwater",
+      "kind": "slang",
+      "sources": [
+        "wiktionary"
+      ],
+      "url": "https://en.wiktionary.org/wiki/dogwater",
+      "views7d": 132,
+      "firstSeen": "2026-12-27",
+      "score": 2.062
     },
     {
       "term": "nurse",
@@ -107,20 +118,9 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/puve",
-      "views7d": 127,
+      "views7d": 121,
       "firstSeen": "2026-12-17",
-      "score": 2.054
-    },
-    {
-      "term": "gay fanfiction problem",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/gay_fanfiction_problem",
-      "views7d": 110,
-      "firstSeen": "2026-12-17",
-      "score": 2.023
+      "score": 2.043
     },
     {
       "term": "TFD",
@@ -129,9 +129,20 @@
         "wiktionary"
       ],
       "url": "https://en.wiktionary.org/wiki/TFD",
-      "views7d": 110,
+      "views7d": 106,
       "firstSeen": "2026-12-17",
-      "score": 2.023
+      "score": 2.015
+    },
+    {
+      "term": "gay fanfiction problem",
+      "kind": "slang",
+      "sources": [
+        "wiktionary"
+      ],
+      "url": "https://en.wiktionary.org/wiki/gay_fanfiction_problem",
+      "views7d": 105,
+      "firstSeen": "2026-12-17",
+      "score": 2.013
     },
     {
       "term": "euphoria boner",
@@ -143,28 +154,6 @@
       "views7d": 103,
       "firstSeen": "2026-12-20",
       "score": 2.009
-    },
-    {
-      "term": "dogwater",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/dogwater",
-      "views7d": 99,
-      "firstSeen": "2026-12-27",
-      "score": 2.0
-    },
-    {
-      "term": "gwip",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/gwip",
-      "views7d": 99,
-      "firstSeen": "2026-12-17",
-      "score": 2.0
     },
     {
       "term": "giga",
@@ -189,6 +178,28 @@
       "score": 1.996
     },
     {
+      "term": "chud out",
+      "kind": "slang",
+      "sources": [
+        "wiktionary"
+      ],
+      "url": "https://en.wiktionary.org/wiki/chud_out",
+      "views7d": 90,
+      "firstSeen": "2026-12-26",
+      "score": 1.98
+    },
+    {
+      "term": "gwip",
+      "kind": "slang",
+      "sources": [
+        "wiktionary"
+      ],
+      "url": "https://en.wiktionary.org/wiki/gwip",
+      "views7d": 90,
+      "firstSeen": "2026-12-17",
+      "score": 1.98
+    },
+    {
       "term": "roach",
       "kind": "slang",
       "sources": [
@@ -200,26 +211,15 @@
       "score": 1.972
     },
     {
-      "term": "chud out",
+      "term": "SNCA",
       "kind": "slang",
       "sources": [
         "wiktionary"
       ],
-      "url": "https://en.wiktionary.org/wiki/chud_out",
-      "views7d": 79,
-      "firstSeen": "2026-12-26",
-      "score": 1.952
-    },
-    {
-      "term": "nothinguationship",
-      "kind": "slang",
-      "sources": [
-        "wiktionary"
-      ],
-      "url": "https://en.wiktionary.org/wiki/nothinguationship",
-      "views7d": 75,
-      "firstSeen": "2026-12-21",
-      "score": 1.94
+      "url": "https://en.wiktionary.org/wiki/SNCA",
+      "views7d": 74,
+      "firstSeen": "2026-12-29",
+      "score": 1.938
     },
     {
       "term": "AI Saberspark Raised Fist",
