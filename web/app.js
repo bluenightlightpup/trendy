@@ -1496,7 +1496,7 @@
   }
 
   async function loadData() {
-    const bust = "v=38";
+    const bust = "v=39";
     const [trendsRes, slangRes, abbreveRes, communityRes, wotdRes] = await Promise.all([
       fetch("data/trends.json?" + bust),
       fetch("data/slang.json?" + bust),
